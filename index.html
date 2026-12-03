@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>AI4good Volunteer Projects</title>
+<meta name="description" content="Volunteer on open data and AI projects for aging and Alzheimer's research. Remote, mentored, open science.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@600;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#f4f6f5,#0c1414);--card:light-dark(#fff,#142020);--ink:light-dark(#13202b,#e6eeec);--mut:light-dark(#5a6a70,#9aadab);--line:light-dark(#dfe6e4,#24403e);--teal:#0f5c5a;--teal2:light-dark(#e3efed,#173332);--acc:#ff6b4a;--lnk:light-dark(#0f5c5a,#6fd1c9)}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Archivo,Inter,sans-serif;line-height:1.1;text-wrap:balance;margin:0}
+a{color:var(--lnk)}
+.btn{display:inline-flex;align-items:center;min-height:44px;padding:10px 18px;border-radius:10px;border:1px solid var(--line);background:var(--card);color:var(--ink);cursor:pointer;font:600 16px Inter,sans-serif;text-decoration:none}
+.btn.p{background:var(--acc);border-color:var(--acc);color:#fff}
+.btn:focus-visible,input:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+header{background:var(--teal);color:#fff;padding:clamp(28px,4vw,56px) max(5vw,16px) clamp(24px,3vw,40px)}
+header .in{max-width:1240px;margin:auto}
+.brand{font:800 18px Archivo;letter-spacing:.01em;opacity:.9;margin-bottom:18px}
+header h1{font-size:clamp(32px,5vw,48px)}header p{margin:12px 0 0;max-width:64ch;opacity:.9}
+.stats{display:flex;gap:28px;margin-top:20px}.stats b{display:block;font:800 28px Archivo}.stats span{font-size:13px;opacity:.85}
+main{max-width:1240px;margin:auto;padding:28px max(5vw,16px) 48px}
+.bar{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:20px}
+.bar input{flex:1 1 240px;min-height:44px;padding:8px 14px;border:1px solid var(--line);border-radius:10px;background:var(--card);color:var(--ink);font-size:16px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,360px),1fr));gap:18px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:22px;display:flex;flex-direction:column;gap:12px}
+.card h3{font-size:22px}.card p{margin:0}
+.lead{font-size:14px;color:var(--mut)}
+ul{margin:0;padding-left:20px}li{margin:2px 0}
+.lbl{font-size:13px;font-weight:600;color:var(--mut);margin-bottom:2px}
+.chips{display:flex;flex-wrap:wrap;gap:6px}.chip{font-size:13px;padding:3px 10px;border-radius:999px;background:var(--teal2)}
+.meta{display:flex;flex-wrap:wrap;gap:14px;font-size:14px;color:var(--mut)}
+.act{margin-top:auto;padding-top:6px}
+.closed{opacity:.65}.tag{font-size:12px;font-weight:600;padding:2px 8px;border-radius:6px;background:var(--line);margin-left:8px;vertical-align:middle}
+#signup{margin-top:40px;scroll-margin-top:16px}
+#signup h2{font-size:clamp(26px,3.5vw,34px)}
+.formbox{margin-top:16px;background:var(--card);border:1px solid var(--line);border-radius:14px;overflow:hidden}
+.formbox iframe{display:block;width:100%;height:1500px;border:0;background:#fff}
+.soon{padding:28px}
+footer{border-top:1px solid var(--line);padding:24px max(5vw,16px);font-size:14px;color:var(--mut)}
+footer .in{max-width:1240px;margin:auto}
+@media (prefers-reduced-motion:reduce){*{scroll-behavior:auto!important}}
+html{scroll-behavior:smooth}
+</style></head><body>
+<header><div class="in">
+<div class="brand">AI4good</div>
+<h1>Volunteer on open data + AI for aging and Alzheimer's research</h1>
+<p>Remote, mentored projects for students and early-career researchers. Pick a project, sign up below, and we'll be in touch. Roles are unpaid, with co-authorship and recommendation letters for strong contributions.</p>
+<div class="stats"><div><b id="sOpen">–</b><span>open projects</span></div><div><b>Remote</b><span>work from anywhere</span></div></div>
+</div></header>
+
+<main>
+<div class="bar"><input id="q" type="search" placeholder="Search projects or skills" aria-label="Search projects"></div>
+<div class="grid" id="grid"><p>Loading projects…</p></div>
+
+<section id="signup">
+<h2>Sign up</h2>
+<p id="chosen" style="margin:6px 0 0">Choose a project above, or fill in the form and tell us which one interests you.</p>
+<div class="formbox" id="formbox"></div>
+</section>
+</main>
+
+<footer><div class="in">Questions? Email <a id="mail" href="#"></a>. Your sign-up goes only to the project lead.</div></footer>
+
+<script src="config.js"></script>
+<script>
+{
+const $=s=>document.querySelector(s);
+const esc=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const cfg=window.SITE||{};
+let projects=[];
+$('#mail').textContent=cfg.contactEmail||'';$('#mail').href='mailto:'+(cfg.contactEmail||'');
+
+function formSrc(title){
+  if(!cfg.formUrl)return '';
+  const u=new URL(cfg.formUrl);u.searchParams.set('embedded','true');
+  if(title&&cfg.projectEntry){u.searchParams.set('usp','pp_url');u.searchParams.set(cfg.projectEntry,title)}
+  return u.toString();
+}
+function showForm(title){
+  const src=formSrc(title);
+  $('#chosen').innerHTML=title?`Signing up for <b>${esc(title)}</b>.`:'Choose a project above, or fill in the form and tell us which one interests you.';
+  $('#formbox').innerHTML=src?`<iframe src="${esc(src)}" title="Volunteer sign-up form" loading="lazy">Loading…</iframe>`:
+    `<div class="soon"><h3>Sign-ups open soon</h3><p>In the meantime, email <a href="mailto:${esc(cfg.contactEmail)}">${esc(cfg.contactEmail)}</a> with a few lines about yourself, the project you're interested in, and a link to your GitHub or past work.</p></div>`;
+}
+function render(){
+  const q=$('#q').value.trim().toLowerCase();
+  const list=projects.filter(p=>!q||[p.title,p.summary,(p.skills||[]).join(' '),(p.tasks||[]).join(' ')].join(' ').toLowerCase().includes(q));
+  $('#sOpen').textContent=projects.filter(p=>p.status!=='closed').length;
+  $('#grid').innerHTML=list.length?list.map(p=>`<article class="card ${p.status==='closed'?'closed':''}">
+    <h3>${esc(p.title)}${p.status==='closed'?'<span class="tag">Closed</span>':''}</h3>
+    ${p.lead?`<div class="lead">Led by ${esc(p.lead)}</div>`:''}
+    <p>${esc(p.summary)}</p>
+    ${(p.tasks||[]).length?`<div><div class="lbl">What you'll do</div><ul>${p.tasks.map(t=>`<li>${esc(t)}</li>`).join('')}</ul></div>`:''}
+    ${(p.benefits||[]).length?`<div><div class="lbl">What you'll get</div><ul>${p.benefits.map(t=>`<li>${esc(t)}</li>`).join('')}</ul></div>`:''}
+    ${(p.skills||[]).length?`<div class="chips">${p.skills.map(s=>`<span class="chip">${esc(s)}</span>`).join('')}</div>`:''}
+    <div class="meta">${p.hours?`<span>${esc(p.hours)} h/week</span>`:''}${p.remote?'<span>Remote</span>':''}</div>
+    <div class="act">${p.status==='closed'?'':`<a class="btn p" href="#signup" data-title="${esc(p.title)}">Sign up</a>`}</div>
+  </article>`).join(''):'<p>No projects match.</p>';
+}
+document.addEventListener('click',e=>{const a=e.target.closest('a[data-title]');if(a)showForm(a.dataset.title)});
+$('#q').addEventListener('input',render);
+fetch('projects.json',{cache:'no-store'}).then(r=>r.json()).then(d=>{projects=d;render()}).catch(()=>{$('#grid').innerHTML='<p>Could not load projects.</p>'});
+showForm('');
+}
+</script>
+</body></html>

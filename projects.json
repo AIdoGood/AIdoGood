@@ -1,0 +1,14 @@
+[
+  {
+    "id": "open-data-ai-aging",
+    "title": "Open data + AI for aging and Alzheimer's research",
+    "lead": "Mahdi Moqri, PhD (Harvard Medical School / Brigham and Women's Hospital)",
+    "summary": "Analyze large open datasets, build and test AI tools, and turn messy data into public dashboards that advance aging and Alzheimer's research.",
+    "tasks": ["Analyzing large open datasets", "Building and testing AI tools", "Turning messy data into public dashboards"],
+    "skills": ["Python or R", "Large datasets", "AI", "Open science"],
+    "hours": "5–10",
+    "remote": true,
+    "benefits": ["Hands-on research experience and mentorship", "Co-authorship on papers and open-source tools", "Recommendation letter for strong contributions"],
+    "status": "open"
+  }
+]
