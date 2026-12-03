@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>AI4good Volunteer Projects</title>
-<meta name="description" content="Volunteer on open data and AI projects for aging and Alzheimer's research. Remote, mentored, open science.">
+<title>AIdoGood Volunteer Projects</title>
+<meta name="description" content="AIdoGood: volunteer on mentored AI-for-good projects. Remote, open, and built with mentors.">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@600;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
@@ -42,9 +42,9 @@ footer .in{max-width:1240px;margin:auto}
 html{scroll-behavior:smooth}
 </style></head><body>
 <header><div class="in">
-<div class="brand">AI4good</div>
-<h1>Volunteer on open data + AI for aging and Alzheimer's research</h1>
-<p>Remote, mentored projects for students and early-career researchers. Pick a project, sign up below, and we'll be in touch. Roles are unpaid, with co-authorship and recommendation letters for strong contributions.</p>
+<div class="brand">AIdoGood</div>
+<h1>Volunteer with mentors on AI projects that do good</h1>
+<p>Remote, mentored projects in health, open data and AI for students and early-career researchers. Pick a project, sign up below, and we'll be in touch. Roles are unpaid, with mentorship, co-authorship and recommendation letters for strong contributions.</p>
 <div class="stats"><div><b id="sOpen">–</b><span>open projects</span></div><div><b>Remote</b><span>work from anywhere</span></div></div>
 </div></header>
 
@@ -92,6 +92,7 @@ function render(){
     <p>${esc(p.summary)}</p>
     ${(p.tasks||[]).length?`<div><div class="lbl">What you'll do</div><ul>${p.tasks.map(t=>`<li>${esc(t)}</li>`).join('')}</ul></div>`:''}
     ${(p.benefits||[]).length?`<div><div class="lbl">What you'll get</div><ul>${p.benefits.map(t=>`<li>${esc(t)}</li>`).join('')}</ul></div>`:''}
+    ${(p.links||[]).filter(l=>/^https:\/\//.test(l.url)).length?`<div class="meta">${p.links.filter(l=>/^https:\/\//.test(l.url)).map(l=>`<a href="${esc(l.url)}" target="_blank" rel="noopener">${esc(l.label)}</a>`).join('')}</div>`:''}
     ${(p.skills||[]).length?`<div class="chips">${p.skills.map(s=>`<span class="chip">${esc(s)}</span>`).join('')}</div>`:''}
     <div class="meta">${p.hours?`<span>${esc(p.hours)} h/week</span>`:''}${p.remote?'<span>Remote</span>':''}</div>
     <div class="act">${p.status==='closed'?'':`<a class="btn p" href="#signup" data-title="${esc(p.title)}">Sign up</a>`}</div>

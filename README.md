@@ -1,9 +1,9 @@
-# AI4good Volunteer Projects
+# AIdoGood Volunteer Projects
 
-A static site (GitHub Pages) listing volunteer projects in open data and AI for aging and Alzheimer's research, with a direct sign-up form.
+A static site (GitHub Pages) listing mentored AI-for-good volunteer projects, with a direct sign-up form.
 
 ## Add or edit a project
-Edit `projects.json`. Each project has: `id`, `title`, `lead`, `summary`, `tasks`, `skills`, `hours`, `remote`, `benefits`, `status` (`open` or `closed`). Commit, and the site updates in about a minute.
+Edit `projects.json`. Each project has: `id`, `title`, `lead`, `summary`, `tasks`, `skills`, `hours`, `remote`, `links`, `benefits`, `status` (`open` or `closed`). Commit, and the site updates in about a minute.
 
 ## Sign-up form
 Sign-ups go to a Google Form, so responses stay private in the owner's Google account. Set it in `config.js`:
