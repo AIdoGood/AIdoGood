@@ -2,6 +2,14 @@
 
 AIdoGood is a community resource: an open directory of AI-for-good projects where anyone can contribute. Everyone is welcome to improve it.
 
+## Roles
+
+AIdoGood has three roles.
+
+- **Mentors** are domain experts. They propose projects, set their scientific and strategic direction, and choose project leads from among the project's volunteers. They work closely with those leads.
+- **Project leads** bring the technical expertise. They triage issues, review and merge pull requests, guide the build, and grow the project's community of volunteers. Leads are usually the most active volunteers on a project.
+- **Volunteers** are the heart of AIdoGood, and anyone, anywhere in the world, is welcome. To start, [create a free GitHub account](https://github.com/signup), agree to our [principles](CODE_OF_CONDUCT.md), read these guidelines, then pick a project on the site and follow the four steps on its page.
+
 ## Ways to contribute
 
 - **List a project.** Fill in the [Propose a project](https://github.com/AIdoGood/AIdoGood/issues/new?template=propose-project.yml) form on GitHub.
