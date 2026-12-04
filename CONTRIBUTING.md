@@ -14,9 +14,9 @@ AIdoGood has three roles.
 
 - **List a project.** Fill in the [Propose a project](https://github.com/AIdoGood/AIdoGood/issues/new?template=propose-project.yml) form on GitHub.
 - **Become a mentor.** Fill in the [Become a mentor](https://github.com/AIdoGood/AIdoGood/issues/new?template=become-mentor.yml) form on GitHub.
-- **Volunteer on a project.** Pick one on the site and follow the four steps on its page: report an issue, vote on issues, suggest the best fix, then fix one with a pull request.
-- **Lead a project.** Each project has one or more project leads who triage issues and review pull requests. Open lead roles are marked on the site; apply with the "Apply to lead" form on each project's page.
-- **Improve the site.** Building this platform is itself a project. Look for issues labeled `good first issue`, or propose your own idea.
+- **Volunteer on a project.** Pick one [on the site](https://aidogood.github.io/AIdoGood/) and follow the four steps on its page: report an issue, vote on issues, suggest the best fix, then fix one with a pull request.
+- **Lead a project.** Each project has one or more project leads who triage issues and review pull requests. Open lead roles are marked [on the site](https://aidogood.github.io/AIdoGood/); apply with the [Apply to lead](https://github.com/AIdoGood/AIdoGood/issues/new?template=apply-to-lead.yml) form, also linked from each project's page.
+- **Improve the site.** [Building this platform](https://aidogood.github.io/AIdoGood/project.html#aidogood-platform) is itself a project. Look for issues labeled [`good first issue`](https://github.com/AIdoGood/AIdoGood/labels/good%20first%20issue), or [propose your own idea](https://github.com/AIdoGood/AIdoGood/issues/new?template=report-issue.yml).
 
 ## What makes a good project
 
