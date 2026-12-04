@@ -15,6 +15,7 @@ header .in,main,footer .in{max-width:1100px;margin:auto}
 .nav{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:10px;margin-bottom:12px}.nav a{color:#fff;text-decoration:none}.nav span{display:flex;gap:18px;font-weight:600;font-size:15px}.nav span a{opacity:.85}.nav span a:hover{opacity:1;text-decoration:underline}.brand{font:800 20px Archivo}
 .crumb{font-size:13px;opacity:.85;margin-bottom:4px}.crumb a{color:#fff}
 header h1{font-size:clamp(24px,3vw,32px)}header p{margin:6px 0 0;max-width:90ch;opacity:.92;font-size:15px}
+.tags{display:flex;flex-wrap:wrap;gap:4px;margin:0 0 6px}.tag-t{font-size:11.5px;font-weight:600;padding:1px 8px;border-radius:999px;background:#fff;border:0}.t-aging{color:light-dark(#0f6b4f,#6fd6b0)}.t-alzheimers{color:light-dark(#6b3fa0,#c3a3ee)}.t-health{color:light-dark(#b4441f,#ffa07f)}
 .hlinks{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
 .hlinks a{color:#fff;font-size:14px;font-weight:600;padding:5px 12px;border:1px solid rgba(255,255,255,.45);border-radius:999px;text-decoration:none}.hlinks a:hover{background:rgba(255,255,255,.12)}
 main{padding:14px max(3vw,14px) 28px;display:grid;grid-template-columns:minmax(0,1fr) 300px;gap:16px;align-items:start}
@@ -45,6 +46,7 @@ footer{border-top:1px solid var(--line);padding:14px max(3vw,14px);font-size:14p
 <header><div class="in">
 <nav class="nav"><a class="brand" href="./">AIdoGood</a><span><a href="./">Projects</a><a href="mentors.html">Mentors</a><a href="volunteers.html">Volunteers</a></span></nav>
 <div class="crumb"><a href="./">Projects</a> /</div>
+<div class="tags" id="tags"></div>
 <h1 id="title">Loading project…</h1>
 <p id="summary"></p>
 <div class="hlinks" id="hlinks"></div>
@@ -95,6 +97,7 @@ const cfg=window.SITE||{};
 const person=x=>`<div class="person">${ok(x.url)?`<a href="${esc(x.url)}" target="_blank" rel="noopener">${esc(x.name)}</a>`:esc(x.name)}${x.affiliation?`<small>${esc(x.affiliation)}</small>`:''}</div>`;
 const ext=(u,t,cls='btn')=>`<a class="${cls}" href="${esc(u)}" target="_blank" rel="noopener">${esc(t)}</a>`;
 let projects=[];
+const TAGS={aging:'Aging',alzheimers:"Alzheimer's",health:'Health'};const tagHtml=t=>(t||[]).filter(x=>TAGS[x]).map(x=>`<span class="tag-t t-${x}">${TAGS[x]}</span>`).join('');
 
 function leadUrl(title){
   if(!ok(cfg.leadFormUrl))return '';
@@ -107,6 +110,7 @@ function show(){
   const p=projects.find(x=>x.id===id);
   if(!p){$('#title').textContent='Project not found';$('#summary').innerHTML='<a href="./" style="color:#fff">See all projects</a>';$('#main').innerHTML='<p class="missing">This project isn\'t listed. <a href="./">Back to all projects</a>.</p>';return}
   document.title=p.title+' · AIdoGood';
+  $('#tags').innerHTML=tagHtml(p.tags);
   $('#title').textContent=p.title;$('#summary').textContent=p.summary||'';
   const repo=/^[\w.-]+\/[\w.-]+$/.test(p.repo||'')?'https://github.com/'+p.repo:'';
   const links=(p.links||[]).filter(l=>ok(l.url));

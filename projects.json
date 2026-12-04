@@ -42,7 +42,8 @@
     "leads": [],
     "site": "https://aidogood.github.io/AIdoGood/",
     "repo": "AIdoGood/AIdoGood",
-    "snapshot": "img/aidogood-platform.webp"
+    "snapshot": "img/aidogood-platform.webp",
+    "tags": []
   },
   {
     "id": "biolearn",
@@ -96,51 +97,10 @@
     ],
     "site": "https://bio-learn.github.io/",
     "repo": "bio-learn/biolearn",
-    "snapshot": "img/biolearn.webp"
-  },
-  {
-    "id": "hospital-price-transparency",
-    "title": "Hospital Price Transparency Hub",
-    "summary": "An open catalog of where every US hospital publishes its price transparency files: 6,166 Medicare-certified hospitals, each with its cms-hpt.txt entries, direct price-file links, and a compliance map. Help close the gaps and turn the catalog into research.",
-    "tasks": [
-      "Find and verify missing hospital websites (about 140 have no known domain) via pull requests to the registry",
-      "Review low-confidence and blocked matches (about 900 hospitals) so every hospital's price file is found",
-      "Analyze compliance and price-file formats across states, hospital types and health systems",
-      "Improve the map, filters and CSV exports on the public site"
-    ],
-    "skills": [
-      "Python",
-      "Web crawling",
-      "Data cleaning",
-      "GitHub",
-      "Health policy interest"
-    ],
-    "hours": "5–10",
-    "remote": true,
-    "links": [
-      {
-        "label": "Live site",
-        "url": "https://moqri-lab.org/hospitals/"
-      },
-      {
-        "label": "GitHub",
-        "url": "https://github.com/Moqri-Lab/hospitals"
-      }
-    ],
-    "benefits": [
-      "Contributions to a public open-source project, recorded on GitHub",
-      "Hands-on experience with real public-health data"
-    ],
-    "status": "open",
-    "mentor": {
-      "name": "Mahdi Moqri, PhD",
-      "affiliation": "Faculty, Harvard Medical School",
-      "url": "https://www.linkedin.com/in/mahdi-moqri/"
-    },
-    "leads": [],
-    "site": "https://moqri-lab.org/hospitals/",
-    "repo": "Moqri-Lab/hospitals",
-    "snapshot": "img/hospital-price-transparency.webp"
+    "snapshot": "img/biolearn.webp",
+    "tags": [
+      "aging"
+    ]
   },
   {
     "id": "human-aging-atlas",
@@ -190,7 +150,57 @@
     ],
     "site": "https://moqri-lab.org/Human-Aging-Atlas/",
     "repo": "Moqri-Lab/Human-Aging-Atlas",
-    "snapshot": "img/human-aging-atlas.webp"
+    "snapshot": "img/human-aging-atlas.webp",
+    "tags": [
+      "aging"
+    ]
+  },
+  {
+    "id": "hospital-price-transparency",
+    "title": "Hospital Price Transparency Hub",
+    "summary": "An open catalog of where every US hospital publishes its price transparency files: 6,166 Medicare-certified hospitals, each with its cms-hpt.txt entries, direct price-file links, and a compliance map. Help close the gaps and turn the catalog into research.",
+    "tasks": [
+      "Find and verify missing hospital websites (about 140 have no known domain) via pull requests to the registry",
+      "Review low-confidence and blocked matches (about 900 hospitals) so every hospital's price file is found",
+      "Analyze compliance and price-file formats across states, hospital types and health systems",
+      "Improve the map, filters and CSV exports on the public site"
+    ],
+    "skills": [
+      "Python",
+      "Web crawling",
+      "Data cleaning",
+      "GitHub",
+      "Health policy interest"
+    ],
+    "hours": "5–10",
+    "remote": true,
+    "links": [
+      {
+        "label": "Live site",
+        "url": "https://moqri-lab.org/hospitals/"
+      },
+      {
+        "label": "GitHub",
+        "url": "https://github.com/Moqri-Lab/hospitals"
+      }
+    ],
+    "benefits": [
+      "Contributions to a public open-source project, recorded on GitHub",
+      "Hands-on experience with real public-health data"
+    ],
+    "status": "open",
+    "mentor": {
+      "name": "Mahdi Moqri, PhD",
+      "affiliation": "Faculty, Harvard Medical School",
+      "url": "https://www.linkedin.com/in/mahdi-moqri/"
+    },
+    "leads": [],
+    "site": "https://moqri-lab.org/hospitals/",
+    "repo": "Moqri-Lab/hospitals",
+    "snapshot": "img/hospital-price-transparency.webp",
+    "tags": [
+      "health"
+    ]
   },
   {
     "id": "alzheimers-literature",
@@ -233,7 +243,10 @@
     "leads": [],
     "site": "https://moqri-lab.org/KnowledgeMap/ad/",
     "repo": "Moqri-Lab/KnowledgeMap",
-    "snapshot": "img/alzheimers-literature.webp"
+    "snapshot": "img/alzheimers-literature.webp",
+    "tags": [
+      "alzheimers"
+    ]
   },
   {
     "id": "ad-funding-dashboard",
@@ -276,7 +289,10 @@
     "leads": [],
     "site": "https://moqri-lab.org/grants/",
     "repo": "Moqri-Lab/grants",
-    "snapshot": "img/ad-funding-dashboard.webp"
+    "snapshot": "img/ad-funding-dashboard.webp",
+    "tags": [
+      "alzheimers"
+    ]
   },
   {
     "id": "apoe4-science",
@@ -319,7 +335,11 @@
     "status": "open",
     "site": "https://apoe4.science/",
     "repo": "Moqri-Lab/APOE4.science",
-    "snapshot": "img/apoe4-science.webp"
+    "snapshot": "img/apoe4-science.webp",
+    "tags": [
+      "alzheimers",
+      "health"
+    ]
   },
   {
     "id": "alzprevent",
@@ -362,6 +382,10 @@
     "status": "open",
     "site": "https://alzprevent.org/",
     "repo": "Moqri-Lab/AlzPrevention",
-    "snapshot": "img/alzprevent.webp"
+    "snapshot": "img/alzprevent.webp",
+    "tags": [
+      "alzheimers",
+      "health"
+    ]
   }
 ]
