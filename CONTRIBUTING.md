@@ -23,6 +23,10 @@ Projects and mentors are submitted through the two GitHub forms above. Each subm
 
 Please don't put email addresses, phone numbers or other personal contact details in public issues.
 
+## Pull requests
+
+Keep each pull request small and focused on one issue. Say `Fixes #<issue number>`, explain what you changed and how you checked it, and attach before-and-after screenshots for anything people will see.
+
 ## Review
 
 A maintainer reviews each issue and pull request. We check that the project fits the criteria above and that the information is accurate, then merge it. The site updates within a few minutes.
