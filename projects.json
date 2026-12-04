@@ -1,5 +1,48 @@
 [
   {
+    "id": "aidogood-platform",
+    "title": "Build the AIdoGood volunteer–mentor platform",
+    "summary": "AIdoGood connects volunteers with mentors on open AI-for-good projects in health and science. Hundreds of people from over 40 countries answered our first call. Help turn this site into a real open-source platform that matches each volunteer with the right project and mentor, and shows the impact of their work.",
+    "tasks": [
+      "Project pages: let mentors post and update their own projects, with goals, starter tasks and links",
+      "Volunteer profiles and matching: skills, time zone and hours, and AI-assisted suggestions of the best-fit projects",
+      "Applicant review: a simple dashboard for mentors to shortlist, accept and onboard volunteers",
+      "Onboarding: starter issues, a contributor guide and a code of conduct so volunteers can start in their first week",
+      "Impact page: track contributions, papers, tools and dashboards each project produces",
+      "Accessibility, mobile design and translations for a global volunteer community"
+    ],
+    "skills": [
+      "JavaScript / HTML / CSS",
+      "GitHub and GitHub Pages",
+      "UX and product design",
+      "LLMs for matching (a plus)",
+      "Writing and community building"
+    ],
+    "hours": "5–10",
+    "remote": true,
+    "benefits": [
+      "Contributions to a public open-source project, recorded on GitHub",
+      "Build a product used by volunteers and mentors worldwide"
+    ],
+    "status": "open",
+    "links": [
+      {
+        "label": "This site's code",
+        "url": "https://github.com/AIdoGood/AIdoGood"
+      },
+      {
+        "label": "AIdoGood on GitHub",
+        "url": "https://github.com/AIdoGood"
+      }
+    ],
+    "mentor": {
+      "name": "Mahdi Moqri, PhD",
+      "affiliation": "Faculty, Harvard Medical School",
+      "url": "https://www.linkedin.com/in/mahdi-moqri/"
+    },
+    "lead": null
+  },
+  {
     "id": "biolearn",
     "title": "Biolearn",
     "summary": "An open-source Python library for biomarkers of aging. It loads public data such as GEO, NHANES and the Framingham Heart Study, and runs reference versions of aging clocks like Horvath and DunedinPACE in a few lines of code.",
@@ -42,49 +85,6 @@
       "url": ""
     },
     "status": "open"
-  },
-  {
-    "id": "aidogood-platform",
-    "title": "Build the AIdoGood volunteer–mentor platform",
-    "summary": "AIdoGood connects volunteers with mentors on open AI-for-good projects in health and science. Hundreds of people from over 40 countries answered our first call. Help turn this site into a real open-source platform that matches each volunteer with the right project and mentor, and shows the impact of their work.",
-    "tasks": [
-      "Project pages: let mentors post and update their own projects, with goals, starter tasks and links",
-      "Volunteer profiles and matching: skills, time zone and hours, and AI-assisted suggestions of the best-fit projects",
-      "Applicant review: a simple dashboard for mentors to shortlist, accept and onboard volunteers",
-      "Onboarding: starter issues, a contributor guide and a code of conduct so volunteers can start in their first week",
-      "Impact page: track contributions, papers, tools and dashboards each project produces",
-      "Accessibility, mobile design and translations for a global volunteer community"
-    ],
-    "skills": [
-      "JavaScript / HTML / CSS",
-      "GitHub and GitHub Pages",
-      "UX and product design",
-      "LLMs for matching (a plus)",
-      "Writing and community building"
-    ],
-    "hours": "5–10",
-    "remote": true,
-    "benefits": [
-      "Contributions to a public open-source project, recorded on GitHub",
-      "Build a product used by volunteers and mentors worldwide"
-    ],
-    "status": "open",
-    "links": [
-      {
-        "label": "This site's code",
-        "url": "https://github.com/AIdoGood/AIdoGood"
-      },
-      {
-        "label": "AIdoGood on GitHub",
-        "url": "https://github.com/AIdoGood"
-      }
-    ],
-    "mentor": {
-      "name": "Mahdi Moqri, PhD",
-      "affiliation": "Faculty, Harvard Medical School",
-      "url": "https://www.linkedin.com/in/mahdi-moqri/"
-    },
-    "lead": null
   },
   {
     "id": "hospital-price-transparency",
