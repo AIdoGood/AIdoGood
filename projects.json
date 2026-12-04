@@ -1,5 +1,49 @@
 [
   {
+    "id": "biolearn",
+    "title": "Biolearn",
+    "summary": "An open-source Python library for biomarkers of aging. It loads public data such as GEO, NHANES and the Framingham Heart Study, and runs reference versions of aging clocks like Horvath and DunedinPACE in a few lines of code.",
+    "tasks": [
+      "Add new aging clocks and biomarkers, with tests against published results",
+      "Add loaders for new public datasets",
+      "Improve documentation, examples and tutorials",
+      "Fix bugs and help answer user questions on GitHub"
+    ],
+    "skills": [
+      "Python",
+      "pandas / NumPy",
+      "Testing",
+      "Bioinformatics or aging biology interest"
+    ],
+    "hours": "5–10",
+    "remote": true,
+    "links": [
+      {
+        "label": "Docs",
+        "url": "https://bio-learn.github.io/"
+      },
+      {
+        "label": "GitHub",
+        "url": "https://github.com/bio-learn/biolearn"
+      }
+    ],
+    "benefits": [
+      "Contributions to a public open-source project, recorded on GitHub",
+      "Hands-on experience with a widely used aging-biomarker library"
+    ],
+    "mentor": {
+      "name": "Mahdi Moqri, PhD",
+      "affiliation": "Faculty, Harvard Medical School",
+      "url": "https://www.linkedin.com/in/mahdi-moqri/"
+    },
+    "lead": {
+      "name": "Seth",
+      "affiliation": "",
+      "url": ""
+    },
+    "status": "open"
+  },
+  {
     "id": "aidogood-platform",
     "title": "Build the AIdoGood volunteer–mentor platform",
     "summary": "AIdoGood connects volunteers with mentors on open AI-for-good projects in health and science. Hundreds of people from over 40 countries answered our first call. Help turn this site into a real open-source platform that matches each volunteer with the right project and mentor, and shows the impact of their work.",

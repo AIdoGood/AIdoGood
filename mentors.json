@@ -3,9 +3,27 @@
     "id": "mahdi-moqri",
     "name": "Mahdi Moqri, PhD",
     "title": "Faculty, Harvard Medical School; Investigator, Brigham and Women's Hospital",
-    "roles": ["Director, Alzheimer's Risk Study (APOE4), BWH", "Founding Director, Biomarkers of Aging Consortium"],
-    "expertise": ["Biomarkers of aging", "Alzheimer's disease and APOE4", "Biomedical data science", "AI agents for science", "Multi-omics", "EHR and blood biomarkers", "Health price transparency"],
-    "projects": ["aidogood-platform", "hospital-price-transparency", "human-aging-atlas", "alzheimers-literature", "ad-funding-dashboard"],
+    "roles": [
+      "Director, Alzheimer's Risk Study (APOE4), BWH",
+      "Founding Director, Biomarkers of Aging Consortium"
+    ],
+    "expertise": [
+      "Biomarkers of aging",
+      "Alzheimer's disease and APOE4",
+      "Biomedical data science",
+      "AI agents for science",
+      "Multi-omics",
+      "EHR and blood biomarkers",
+      "Health price transparency"
+    ],
+    "projects": [
+      "biolearn",
+      "aidogood-platform",
+      "hospital-price-transparency",
+      "human-aging-atlas",
+      "alzheimers-literature",
+      "ad-funding-dashboard"
+    ],
     "url": "https://www.linkedin.com/in/mahdi-moqri/"
   }
 ]
