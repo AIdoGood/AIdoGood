@@ -8,11 +8,13 @@
    "github": "chlaw27",
    "project": "biolearn",
    "commits": 70,
-   "first": "2024-08-11",
+   "first": "2024-08-09",
    "last": "2025-11-15",
    "aliases": [
     "chancenlaw"
-   ]
+   ],
+   "issues": 5,
+   "prs": 18
   },
   {
    "name": "czc3700",
@@ -22,7 +24,9 @@
    "project": "biolearn",
    "commits": 32,
    "first": "2024-06-19",
-   "last": "2025-02-10"
+   "last": "2025-02-10",
+   "issues": 0,
+   "prs": 7
   },
   {
    "name": "Albert Ying",
@@ -32,7 +36,9 @@
    "project": "biolearn",
    "commits": 12,
    "first": "2023-06-25",
-   "last": "2024-12-19"
+   "last": "2024-12-19",
+   "issues": 2,
+   "prs": 8
   },
   {
    "name": "Antonino Libarnes",
@@ -42,7 +48,9 @@
    "project": "biolearn",
    "commits": 11,
    "first": "2025-03-04",
-   "last": "2025-08-22"
+   "last": "2025-08-22",
+   "issues": 0,
+   "prs": 3
   },
   {
    "name": "Martin Perez-Guevara",
@@ -52,7 +60,9 @@
    "project": "biolearn",
    "commits": 9,
    "first": "2023-06-15",
-   "last": "2023-06-27"
+   "last": "2023-07-16",
+   "issues": 8,
+   "prs": 1
   },
   {
    "name": "lankabelgezogen",
@@ -61,8 +71,10 @@
    "github": "lankabelgezogen",
    "project": "biolearn",
    "commits": 6,
-   "first": "2025-10-14",
-   "last": "2025-11-11"
+   "first": "2025-10-03",
+   "last": "2025-11-11",
+   "issues": 0,
+   "prs": 2
   },
   {
    "name": "Alexis Musaelyan-Blackmon",
@@ -72,7 +84,9 @@
    "project": "biolearn",
    "commits": 5,
    "first": "2025-03-03",
-   "last": "2025-11-15"
+   "last": "2025-11-15",
+   "issues": 0,
+   "prs": 3
   },
   {
    "name": "Robin Grolaux",
@@ -81,8 +95,10 @@
    "github": "fishrscale",
    "project": "biolearn",
    "commits": 5,
-   "first": "2024-10-28",
-   "last": "2024-12-05"
+   "first": "2024-10-27",
+   "last": "2024-12-05",
+   "issues": 0,
+   "prs": 1
   },
   {
    "name": "Alec Eames",
@@ -92,7 +108,9 @@
    "project": "biolearn",
    "commits": 4,
    "first": "2024-03-25",
-   "last": "2024-03-26"
+   "last": "2024-03-26",
+   "issues": 0,
+   "prs": 1
   },
   {
    "name": "Jerome Salignon",
@@ -102,7 +120,9 @@
    "project": "biolearn",
    "commits": 4,
    "first": "2025-08-11",
-   "last": "2025-08-13"
+   "last": "2025-08-13",
+   "issues": 0,
+   "prs": 1
   },
   {
    "name": "Israel Afangideh",
@@ -112,7 +132,9 @@
    "project": "biolearn",
    "commits": 3,
    "first": "2026-06-25",
-   "last": "2026-07-11"
+   "last": "2026-07-11",
+   "issues": 3,
+   "prs": 2
   },
   {
    "name": "Austin Argentieri",
@@ -122,7 +144,9 @@
    "project": "biolearn",
    "commits": 2,
    "first": "2025-06-03",
-   "last": "2025-06-03"
+   "last": "2025-06-03",
+   "issues": 0,
+   "prs": 1
   },
   {
    "name": "nicolai",
@@ -132,7 +156,9 @@
    "project": "biolearn",
    "commits": 2,
    "first": "2025-12-31",
-   "last": "2026-02-16"
+   "last": "2026-02-16",
+   "issues": 0,
+   "prs": 0
   },
   {
    "name": "Andy Reagan",
@@ -142,7 +168,9 @@
    "project": "biolearn",
    "commits": 1,
    "first": "2026-03-26",
-   "last": "2026-03-26"
+   "last": "2026-03-26",
+   "issues": 0,
+   "prs": 2
   },
   {
    "name": "Dayoon Kwon",
@@ -192,7 +220,9 @@
    "project": "undiagnosed-1",
    "commits": 25,
    "first": "2019-06-08",
-   "last": "2019-06-09"
+   "last": "2019-06-09",
+   "issues": 0,
+   "prs": 0
   },
   {
    "name": "Orion Buske",
@@ -202,7 +232,9 @@
    "project": "undiagnosed-1",
    "commits": 19,
    "first": "2019-06-09",
-   "last": "2019-06-10"
+   "last": "2019-06-10",
+   "issues": 0,
+   "prs": 5
   },
   {
    "name": "Gunjan Baid",
@@ -212,7 +244,9 @@
    "project": "undiagnosed-1",
    "commits": 17,
    "first": "2019-06-09",
-   "last": "2019-06-09"
+   "last": "2019-06-09",
+   "issues": 0,
+   "prs": 1
   },
   {
    "name": "Lakshmi Arbatti",
@@ -222,7 +256,9 @@
    "project": "undiagnosed-1",
    "commits": 9,
    "first": "2019-06-09",
-   "last": "2019-06-11"
+   "last": "2019-06-12",
+   "issues": 0,
+   "prs": 0
   },
   {
    "name": "Alivia Blount",
@@ -232,7 +268,9 @@
    "project": "undiagnosed-1",
    "commits": 7,
    "first": "2019-06-09",
-   "last": "2019-06-09"
+   "last": "2019-06-09",
+   "issues": 0,
+   "prs": 0
   },
   {
    "name": "SreeV",
@@ -242,7 +280,9 @@
    "project": "undiagnosed-1",
    "commits": 7,
    "first": "2019-06-09",
-   "last": "2019-06-09"
+   "last": "2019-06-09",
+   "issues": 0,
+   "prs": 5
   },
   {
    "name": "Nitin Pasumarthy",
@@ -252,7 +292,9 @@
    "project": "undiagnosed-1",
    "commits": 7,
    "first": "2019-06-09",
-   "last": "2019-06-11"
+   "last": "2019-06-11",
+   "issues": 0,
+   "prs": 0
   },
   {
    "name": "Jordan Wilheim",
@@ -262,7 +304,9 @@
    "project": "undiagnosed-1",
    "commits": 7,
    "first": "2019-06-09",
-   "last": "2019-06-09"
+   "last": "2019-06-09",
+   "issues": 0,
+   "prs": 0
   },
   {
    "name": "mmoss609",
@@ -272,7 +316,9 @@
    "project": "undiagnosed-1",
    "commits": 6,
    "first": "2019-06-09",
-   "last": "2019-06-09"
+   "last": "2019-06-09",
+   "issues": 0,
+   "prs": 3
   },
   {
    "name": "r0b0tsp1k3",
@@ -282,7 +328,9 @@
    "project": "undiagnosed-1",
    "commits": 5,
    "first": "2019-06-09",
-   "last": "2019-06-09"
+   "last": "2019-06-09",
+   "issues": 0,
+   "prs": 0
   },
   {
    "name": "Rene Lopez",
@@ -292,7 +340,9 @@
    "project": "undiagnosed-1",
    "commits": 5,
    "first": "2019-06-09",
-   "last": "2019-06-10"
+   "last": "2019-06-10",
+   "issues": 0,
+   "prs": 0
   },
   {
    "name": "zhewa",
@@ -302,7 +352,9 @@
    "project": "undiagnosed-1",
    "commits": 3,
    "first": "2019-06-09",
-   "last": "2019-06-09"
+   "last": "2019-06-09",
+   "issues": 0,
+   "prs": 2
   },
   {
    "name": "Andrew Sharo",
@@ -312,7 +364,9 @@
    "project": "undiagnosed-1",
    "commits": 3,
    "first": "2019-06-09",
-   "last": "2019-06-09"
+   "last": "2019-06-09",
+   "issues": 0,
+   "prs": 0
   },
   {
    "name": "Masha",
@@ -322,7 +376,9 @@
    "project": "undiagnosed-1",
    "commits": 3,
    "first": "2019-06-09",
-   "last": "2019-06-09"
+   "last": "2019-06-09",
+   "issues": 0,
+   "prs": 0
   },
   {
    "name": "Lydia",
@@ -332,7 +388,9 @@
    "project": "undiagnosed-1",
    "commits": 3,
    "first": "2019-06-09",
-   "last": "2019-06-11"
+   "last": "2019-06-12",
+   "issues": 0,
+   "prs": 4
   },
   {
    "name": "Eugene Klyshko",
@@ -342,7 +400,9 @@
    "project": "undiagnosed-1",
    "commits": 3,
    "first": "2019-06-09",
-   "last": "2019-06-09"
+   "last": "2019-06-09",
+   "issues": 0,
+   "prs": 0
   },
   {
    "name": "manasa-surakala",
@@ -351,8 +411,10 @@
    "github": "manasa-surakala",
    "project": "undiagnosed-1",
    "commits": 2,
-   "first": "2019-06-10",
-   "last": "2019-06-10"
+   "first": "2019-06-09",
+   "last": "2019-06-10",
+   "issues": 0,
+   "prs": 0
   },
   {
    "name": "Rilson",
@@ -372,7 +434,9 @@
    "project": "undiagnosed-1",
    "commits": 2,
    "first": "2019-06-09",
-   "last": "2019-06-09"
+   "last": "2019-06-09",
+   "issues": 0,
+   "prs": 0
   },
   {
    "name": "Anil Kemisetti",
@@ -382,7 +446,9 @@
    "project": "undiagnosed-1",
    "commits": 2,
    "first": "2019-06-09",
-   "last": "2019-06-09"
+   "last": "2019-06-09",
+   "issues": 0,
+   "prs": 0
   },
   {
    "name": "Alex Li",
@@ -392,7 +458,9 @@
    "project": "undiagnosed-1",
    "commits": 1,
    "first": "2019-06-09",
-   "last": "2019-06-09"
+   "last": "2019-06-09",
+   "issues": 0,
+   "prs": 1
   },
   {
    "name": "Jiajia Chen",
@@ -402,7 +470,9 @@
    "project": "undiagnosed-1",
    "commits": 1,
    "first": "2019-06-09",
-   "last": "2019-06-09"
+   "last": "2019-06-09",
+   "issues": 0,
+   "prs": 1
   },
   {
    "name": "Jared Bennett",
@@ -412,7 +482,9 @@
    "project": "undiagnosed-1",
    "commits": 1,
    "first": "2019-06-09",
-   "last": "2019-06-09"
+   "last": "2019-06-09",
+   "issues": 0,
+   "prs": 2
   },
   {
    "name": "Fernando Avalos",
@@ -422,7 +494,9 @@
    "project": "undiagnosed-1",
    "commits": 1,
    "first": "2019-06-09",
-   "last": "2019-06-09"
+   "last": "2019-06-09",
+   "issues": 0,
+   "prs": 0
   },
   {
    "name": "Daniel Uribe",
@@ -432,7 +506,9 @@
    "project": "undiagnosed-1",
    "commits": 1,
    "first": "2019-06-09",
-   "last": "2019-06-09"
+   "last": "2019-06-09",
+   "issues": 0,
+   "prs": 1
   },
   {
    "name": "Aryan Jagani",
@@ -489,8 +565,8 @@
    "github": "ahmetbarisdurak",
    "project": "biolearn",
    "commits": 0,
-   "issues": 1,
-   "prs": 0,
+   "issues": 0,
+   "prs": 1,
    "first": "2026-12-04",
    "last": "2026-12-04"
   },
@@ -505,6 +581,318 @@
    "prs": 0,
    "first": "2026-11-28",
    "last": "2026-12-04"
+  },
+  {
+   "name": "Nabeel A.",
+   "affiliation": "GitHub contributor",
+   "url": "",
+   "github": "Nabeel-akk",
+   "project": "biolearn",
+   "commits": 0,
+   "issues": 0,
+   "prs": 1,
+   "first": "2026-11-27",
+   "last": "2026-11-27"
+  },
+  {
+   "name": "ethan402",
+   "affiliation": "GitHub contributor",
+   "url": "",
+   "github": "ethan402",
+   "project": "biolearn",
+   "commits": 0,
+   "issues": 0,
+   "prs": 1,
+   "first": "2026-11-23",
+   "last": "2026-11-23"
+  },
+  {
+   "name": "Euge",
+   "affiliation": "GitHub contributor",
+   "url": "",
+   "github": "eugenerdiana",
+   "project": "biolearn",
+   "commits": 0,
+   "issues": 2,
+   "prs": 0,
+   "first": "2026-11-22",
+   "last": "2026-11-22"
+  },
+  {
+   "name": "Rick",
+   "affiliation": "GitHub contributor",
+   "url": "",
+   "github": "Rick-Houser",
+   "project": "biolearn",
+   "commits": 0,
+   "issues": 0,
+   "prs": 1,
+   "first": "2026-11-15",
+   "last": "2026-11-15"
+  },
+  {
+   "name": "Benjamin",
+   "affiliation": "GitHub contributor",
+   "url": "",
+   "github": "benjamin-asdf",
+   "project": "biolearn",
+   "commits": 0,
+   "issues": 1,
+   "prs": 0,
+   "first": "2026-10-24",
+   "last": "2026-10-24"
+  },
+  {
+   "name": "Adam",
+   "affiliation": "GitHub contributor",
+   "url": "",
+   "github": "adam-episodic",
+   "project": "biolearn",
+   "commits": 0,
+   "issues": 1,
+   "prs": 0,
+   "first": "2026-10-06",
+   "last": "2026-10-06"
+  },
+  {
+   "name": "Govind Pratap Singh",
+   "affiliation": "GitHub contributor",
+   "url": "",
+   "github": "hackergovind",
+   "project": "biolearn",
+   "commits": 0,
+   "issues": 0,
+   "prs": 1,
+   "first": "2026-09-23",
+   "last": "2026-09-23"
+  },
+  {
+   "name": "daradocaj",
+   "affiliation": "GitHub contributor",
+   "url": "",
+   "github": "daradocaj",
+   "project": "biolearn",
+   "commits": 0,
+   "issues": 0,
+   "prs": 1,
+   "first": "2026-08-10",
+   "last": "2026-08-10"
+  },
+  {
+   "name": "Ilpo",
+   "affiliation": "GitHub contributor",
+   "url": "",
+   "github": "ipezygj",
+   "project": "biolearn",
+   "commits": 0,
+   "issues": 0,
+   "prs": 1,
+   "first": "2026-08-08",
+   "last": "2026-08-08"
+  },
+  {
+   "name": "Stalin",
+   "affiliation": "GitHub contributor",
+   "url": "",
+   "github": "0x5t4l1n",
+   "project": "biolearn",
+   "commits": 0,
+   "issues": 0,
+   "prs": 1,
+   "first": "2026-08-02",
+   "last": "2026-08-02"
+  },
+  {
+   "name": "Anne Bozack",
+   "affiliation": "GitHub contributor",
+   "url": "",
+   "github": "annebozack",
+   "project": "biolearn",
+   "commits": 0,
+   "issues": 1,
+   "prs": 0,
+   "first": "2026-04-07",
+   "last": "2026-04-07"
+  },
+  {
+   "name": "Pedro Baldoni",
+   "affiliation": "GitHub contributor",
+   "url": "",
+   "github": "plbaldoni",
+   "project": "biolearn",
+   "commits": 0,
+   "issues": 1,
+   "prs": 0,
+   "first": "2026-02-19",
+   "last": "2026-02-19"
+  },
+  {
+   "name": "Ted Robertson",
+   "affiliation": "GitHub contributor",
+   "url": "",
+   "github": "tredondo",
+   "project": "biolearn",
+   "commits": 0,
+   "issues": 2,
+   "prs": 0,
+   "first": "2026-02-04",
+   "last": "2026-02-04"
+  },
+  {
+   "name": "Sprengmeister-dev",
+   "affiliation": "GitHub contributor",
+   "url": "",
+   "github": "Sprengmeister-dev",
+   "project": "biolearn",
+   "commits": 0,
+   "issues": 0,
+   "prs": 3,
+   "first": "2026-01-01",
+   "last": "2026-01-01"
+  },
+  {
+   "name": "Sanzida Akhter Anee",
+   "affiliation": "GitHub contributor",
+   "url": "",
+   "github": "sanzidaanee",
+   "project": "biolearn",
+   "commits": 0,
+   "issues": 0,
+   "prs": 1,
+   "first": "2025-10-04",
+   "last": "2025-10-04"
+  },
+  {
+   "name": "Audrey Kelly",
+   "affiliation": "GitHub contributor",
+   "url": "",
+   "github": "audreylk",
+   "project": "biolearn",
+   "commits": 0,
+   "issues": 2,
+   "prs": 0,
+   "first": "2024-10-09",
+   "last": "2025-09-10"
+  },
+  {
+   "name": "Taka Yamaguchi",
+   "affiliation": "GitHub contributor",
+   "url": "",
+   "github": "tnyamaguchi",
+   "project": "biolearn",
+   "commits": 0,
+   "issues": 1,
+   "prs": 0,
+   "first": "2025-07-13",
+   "last": "2025-07-13"
+  },
+  {
+   "name": "zhaochen-13",
+   "affiliation": "GitHub contributor",
+   "url": "",
+   "github": "zhaochen-13",
+   "project": "biolearn",
+   "commits": 0,
+   "issues": 1,
+   "prs": 0,
+   "first": "2025-06-02",
+   "last": "2025-06-02"
+  },
+  {
+   "name": "Michael C. Chase",
+   "affiliation": "GitHub contributor",
+   "url": "",
+   "github": "mcc5635",
+   "project": "biolearn",
+   "commits": 0,
+   "issues": 0,
+   "prs": 1,
+   "first": "2025-02-04",
+   "last": "2025-02-04"
+  },
+  {
+   "name": "yiqiansun",
+   "affiliation": "GitHub contributor",
+   "url": "",
+   "github": "yiqiansun",
+   "project": "biolearn",
+   "commits": 0,
+   "issues": 1,
+   "prs": 0,
+   "first": "2024-11-22",
+   "last": "2024-11-22"
+  },
+  {
+   "name": "Kozo Nishida",
+   "affiliation": "GitHub contributor",
+   "url": "",
+   "github": "kozo2",
+   "project": "biolearn",
+   "commits": 0,
+   "issues": 1,
+   "prs": 0,
+   "first": "2024-08-17",
+   "last": "2024-08-17"
+  },
+  {
+   "name": "Siyuan Li",
+   "affiliation": "GitHub contributor",
+   "url": "",
+   "github": "ApolloLSY",
+   "project": "biolearn",
+   "commits": 0,
+   "issues": 1,
+   "prs": 0,
+   "first": "2024-05-06",
+   "last": "2024-05-06"
+  },
+  {
+   "name": "jeremymchacon",
+   "affiliation": "GitHub contributor",
+   "url": "",
+   "github": "jeremymchacon",
+   "project": "biolearn",
+   "commits": 0,
+   "issues": 1,
+   "prs": 0,
+   "first": "2024-03-04",
+   "last": "2024-03-04"
+  },
+  {
+   "name": "RPMohanty",
+   "affiliation": "GitHub contributor",
+   "url": "",
+   "github": "RPMohanty",
+   "project": "biolearn",
+   "commits": 0,
+   "issues": 1,
+   "prs": 0,
+   "first": "2024-01-21",
+   "last": "2024-01-21"
+  },
+  {
+   "name": "Julie Vaughn",
+   "affiliation": "GitHub contributor",
+   "url": "",
+   "github": "juliev42",
+   "project": "biolearn",
+   "commits": 0,
+   "issues": 1,
+   "prs": 0,
+   "first": "2023-12-20",
+   "last": "2023-12-20"
+  },
+  {
+   "name": "MattMossCSHL",
+   "affiliation": "GitHub contributor",
+   "url": "",
+   "github": "MattMossCSHL",
+   "project": "undiagnosed-1",
+   "commits": 6,
+   "issues": 0,
+   "prs": 0,
+   "first": "2019-06-09",
+   "last": "2019-06-09"
   }
  ]
 }
