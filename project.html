@@ -117,11 +117,12 @@ function show(){
   $('#hlinks').innerHTML=links.map(l=>`<a href="${esc(l.url)}" target="_blank" rel="noopener">${esc(l.label)}</a>`).join('');
   const site=ok(p.site)?p.site:'';
   const sn=/^img\/[\w-]+\.webp$/.test(p.snapshot||'');$('#snap').hidden=!sn;if(sn){$('#snapImg').src=p.snapshot;$('#snapImg').alt='Screenshot of '+p.title;$('#snap').href=site||'#'}
-  const issues=repo+'/issues', newIssue=repo+'/issues/new', vote=repo+'/issues?q=is%3Aissue+is%3Aopen+sort%3Areactions-%2B1-desc', pulls=repo+'/pulls', contrib=repo+'#readme';
-  const propose=newIssue+'?title='+encodeURIComponent('Proposal: ')+'&labels=enhancement';
+  const issues=repo+'/issues', newIssue=repo+'/issues/new'+(p.issueForm?'?template='+encodeURIComponent(p.issueForm):''), compare=repo+'/compare', vote=repo+'/issues?q=is%3Aissue+is%3Aopen+sort%3Areactions-%2B1-desc', pulls=repo+'/pulls', contrib=repo+'#readme';
+  const dataUrl=repo+'/issues/new'+(p.dataForm?'?template='+encodeURIComponent(p.dataForm):'?title='+encodeURIComponent('Data suggestion: ')+'&labels=data');
+  const propose=repo+'/issues/new?title='+encodeURIComponent('Proposal: ')+'&labels=enhancement';
   $('#steps').innerHTML=repo?`
    <li><h3>Find and report an issue</h3>
-     <p>Use ${site?`<a href="${esc(site)}" target="_blank" rel="noopener">the project's site</a>`:'the project'} the way a new user would and look for what's broken, confusing, wrong or missing. Search the open issues first. If it's new, report the <b>one</b> that matters most: what you did, what you expected, what happened, and a screenshot or link.</p>
+     <p>Use ${site?`<a href="${esc(site)}" target="_blank" rel="noopener">the project's site</a>`:'the project'} the way a new user would and look for what's broken, confusing, wrong or missing, including problems in the source data (wrong, missing, duplicated or outdated records). Search the open issues first. If it's new, report the <b>one</b> that matters most: what you did, what you expected, what happened, and a screenshot or link.</p>
      ${site?ext(site,'Open the site'):''}${ext(newIssue,'Report an issue','btn p')}</li>
    <li><h3>Vote on issues</h3>
      <p>Read the open issues and add a 👍 to the ones that matter most to users. Comment when you can add something useful: steps to reproduce it, another example, or a suggested fix. Votes decide what gets fixed first.</p>
@@ -133,8 +134,8 @@ function show(){
      <p>Pick an issue with an agreed fix and comment that you're taking it. Fork the repository, make a small focused change, and open a pull request that says <code>Fixes&nbsp;#123</code> with the issue number. Explain what you changed and how you checked it, and <b>attach before-and-after screenshots</b> (you can paste them straight into the pull request). A lead will review it with you.</p>
      ${ext(pulls,'Pull requests','btn p')}${ext(contrib,'Repository and setup')}</li>
    <li><h3>Think and improve</h3>
-     <p>Step back and ask what would make this project more useful: a new feature, a better data source, a clearer explanation, or a faster workflow. Write it up as a proposal: the problem, your idea, why it matters, and how you'd build it. Discuss it with the leads, then build it.</p>
-     ${ext(propose,'Propose an improvement','btn p')}</li>`
+     <p>Step back and ask what would make this project more useful: a new feature, new or better data, a clearer explanation, or a faster workflow. Write it up as a proposal: the problem, your idea, why it matters, and how you'd build it. Discuss it with the leads, then build it.</p>
+     ${ext(propose,'Propose an improvement','btn p')}${ext(dataUrl,'Suggest data')}</li>`
    :'<li><p>This project has no GitHub repository listed yet.</p></li>';
   const t=p.tasks||[];$('#moreBox').hidden=!t.length;$('#tasks').innerHTML=t.map(x=>`<li>${esc(x)}</li>`).join('');
   $('#mentor').innerHTML=p.mentor&&p.mentor.name?person(p.mentor):'—';

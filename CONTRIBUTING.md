@@ -23,6 +23,10 @@ Projects and mentors are submitted through the two GitHub forms above. Each subm
 
 Please don't put email addresses, phone numbers or other personal contact details in public issues.
 
+## Issue and pull request templates
+
+This repo includes ready-made forms you can copy into any AIdoGood project's repo: `.github/ISSUE_TEMPLATE/report-issue.yml` (report a problem, including source-data problems), `.github/ISSUE_TEMPLATE/suggest-data.yml` (suggest a dataset) and `.github/pull_request_template.md` (fix an issue). Once a project's repo has them, set `issueForm` and `dataForm` for that project in `projects.json` so the site opens the right form.
+
 ## Pull requests
 
 Keep each pull request small and focused on one issue. Say `Fixes #<issue number>`, explain what you changed and how you checked it, and attach before-and-after screenshots for anything people will see.

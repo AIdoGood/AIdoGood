@@ -156,7 +156,9 @@
     "site": "https://aidogood.github.io/AIdoGood/",
     "repo": "AIdoGood/AIdoGood",
     "snapshot": "img/aidogood-platform.webp",
-    "tags": []
+    "tags": [],
+    "issueForm": "report-issue.yml",
+    "dataForm": "suggest-data.yml"
   },
   {
     "id": "hospital-price-transparency",

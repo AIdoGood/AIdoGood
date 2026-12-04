@@ -1,0 +1,77 @@
+name: Report an issue
+description: Something on the site or in the code is broken, wrong, confusing or missing.
+title: "[Issue] "
+labels: ["needs triage"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for helping improve this project. Please [search the open issues](../issues) first; if your issue is already there, add a 👍 and a comment instead.
+        This issue is public, so don't include email addresses, phone numbers or any personal or health data.
+  - type: dropdown
+    id: type
+    attributes:
+      label: Type
+      options:
+        - Something is broken (error, crash, wrong result)
+        - Problem with the source data (wrong, missing, duplicated, outdated or mis-matched records)
+        - Information is wrong or out of date
+        - Confusing or hard to use
+        - Missing feature or content
+        - Accessibility or mobile problem
+        - Other
+    validations: {required: true}
+  - type: input
+    id: where
+    attributes:
+      label: Where
+      description: The page URL, file, function, dataset, or the record ID / row in the source data.
+      placeholder: https://… or path/to/file.py
+    validations: {required: true}
+  - type: textarea
+    id: steps
+    attributes:
+      label: What you did
+      description: Steps someone else can follow to see the problem.
+      placeholder: |
+        1. Go to …
+        2. Click …
+        3. See …
+    validations: {required: true}
+  - type: textarea
+    id: expected
+    attributes: {label: What you expected}
+    validations: {required: true}
+  - type: textarea
+    id: actual
+    attributes: {label: What happened instead, description: Include any error message.}
+    validations: {required: true}
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Screenshots, links or sources
+      description: Paste screenshots here. For wrong information or a data problem, link the original source that shows the correct value, and name the affected records.
+  - type: dropdown
+    id: impact
+    attributes:
+      label: How much does this matter to users?
+      options:
+        - High (blocks people or shows wrong information)
+        - Medium (annoying, but there's a workaround)
+        - Low (polish)
+    validations: {required: true}
+  - type: input
+    id: env
+    attributes: {label: Browser, device or environment, placeholder: "Chrome 130 on Windows 11 / iPhone Safari / Python 3.11"}
+  - type: textarea
+    id: fix
+    attributes: {label: Suggested fix (optional), description: If you have an idea of the cause or the fix, describe it.}
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Checks
+      options:
+        - label: I searched the open issues and this isn't a duplicate.
+          required: true
+        - label: This report contains no personal or health data.
+          required: true
