@@ -4,24 +4,98 @@
     "title": "Build the AIdoGood volunteer–mentor platform",
     "lead": "Mahdi Moqri, PhD",
     "summary": "Help build the platform you're looking at: a simple, open site that matches volunteers with mentors and AI-for-good projects.",
-    "tasks": ["Improve the project listing and sign-up flow", "Build tools to match volunteers with projects and mentors", "Write documentation and onboarding guides for new volunteers"],
-    "skills": ["Web development", "JavaScript / HTML / CSS", "GitHub", "UX design"],
+    "tasks": [
+      "Improve the project listing and sign-up flow",
+      "Build tools to match volunteers with projects and mentors",
+      "Write documentation and onboarding guides for new volunteers"
+    ],
+    "skills": [
+      "Web development",
+      "JavaScript / HTML / CSS",
+      "GitHub",
+      "UX design"
+    ],
     "hours": "5–10",
     "remote": true,
-    "benefits": ["Mentorship from a Harvard Medical School researcher", "Credit as a contributor to an open-source platform", "Recommendation letter for strong contributions"],
+    "benefits": [
+      "Mentorship from a Harvard Medical School researcher",
+      "Credit as a contributor to an open-source platform",
+      "Recommendation letter for strong contributions"
+    ],
     "status": "open"
   },
   {
     "id": "hospital-price-transparency",
     "title": "Hospital Price Transparency Hub",
     "lead": "Mahdi Moqri, PhD",
-    "summary": "Extend an open database of US hospital prices so patients, researchers and policymakers can compare what hospitals charge.",
-    "tasks": ["Collect and clean hospitals' published price files", "Analyze price variation across hospitals and services", "Improve the public dashboards and search"],
-    "skills": ["Python or R", "Large datasets", "Data cleaning", "Health policy interest"],
+    "summary": "An open catalog of where every US hospital publishes its price transparency files: 6,166 Medicare-certified hospitals, each with its cms-hpt.txt entries, direct price-file links, and a compliance map. Help close the gaps and turn the catalog into research.",
+    "tasks": [
+      "Find and verify missing hospital websites (about 140 have no known domain) via pull requests to the registry",
+      "Review low-confidence and blocked matches (about 900 hospitals) so every hospital's price file is found",
+      "Analyze compliance and price-file formats across states, hospital types and health systems",
+      "Improve the map, filters and CSV exports on the public site"
+    ],
+    "skills": [
+      "Python",
+      "Web crawling",
+      "Data cleaning",
+      "GitHub",
+      "Health policy interest"
+    ],
     "hours": "5–10",
     "remote": true,
-    "links": [{"label": "Live site", "url": "https://moqri.bwh.harvard.edu/hospitals"}],
-    "benefits": ["Hands-on experience with real public-health data", "Co-authorship on papers and open-source tools", "Recommendation letter for strong contributions"],
+    "links": [
+      {
+        "label": "Live site",
+        "url": "https://moqri-lab.org/hospitals/"
+      },
+      {
+        "label": "GitHub",
+        "url": "https://github.com/Moqri-Lab/hospitals"
+      }
+    ],
+    "benefits": [
+      "Hands-on experience with real public-health data",
+      "Co-authorship on papers and open-source tools",
+      "Recommendation letter for strong contributions"
+    ],
+    "status": "open"
+  },
+  {
+    "id": "human-aging-atlas",
+    "title": "Human Aging Atlas",
+    "lead": "Mahdi Moqri, PhD",
+    "summary": "A source-traceable reference for human aging evidence across biological layers: about 2,000 genes, 984 CpG sites, 575 proteins, 270 metabolites and 1,154 Reactome pathways in one searchable site, with the source behind every record.",
+    "tasks": [
+      "Add new aging evidence sources while keeping every record traceable to its source",
+      "Make filtered views shareable as links and improve search",
+      "Design a backend and public API from the Atlas's data model",
+      "Validate releases and check records against the underlying studies"
+    ],
+    "skills": [
+      "Python",
+      "JavaScript",
+      "Bioinformatics",
+      "Omics data",
+      "Aging biology interest"
+    ],
+    "hours": "5–10",
+    "remote": true,
+    "links": [
+      {
+        "label": "Live site",
+        "url": "https://moqri-lab.org/Human-Aging-Atlas/"
+      },
+      {
+        "label": "GitHub",
+        "url": "https://github.com/Moqri-Lab/Human-Aging-Atlas"
+      }
+    ],
+    "benefits": [
+      "Hands-on experience with multi-omics aging data and mentorship",
+      "Co-authorship on papers and open-source tools",
+      "Recommendation letter for strong contributions"
+    ],
     "status": "open"
   },
   {
@@ -29,11 +103,24 @@
     "title": "Alzheimer's literature project",
     "lead": "Mahdi Moqri, PhD",
     "summary": "Use AI to organize and summarize the Alzheimer's research literature into an open, searchable resource for researchers and the public.",
-    "tasks": ["Collect and curate Alzheimer's research papers", "Build AI tools to extract and summarize key findings", "Turn the results into a public, searchable resource"],
-    "skills": ["Python", "LLMs / NLP", "Biomedical literature", "Neuroscience interest"],
+    "tasks": [
+      "Collect and curate Alzheimer's research papers",
+      "Build AI tools to extract and summarize key findings",
+      "Turn the results into a public, searchable resource"
+    ],
+    "skills": [
+      "Python",
+      "LLMs / NLP",
+      "Biomedical literature",
+      "Neuroscience interest"
+    ],
     "hours": "5–10",
     "remote": true,
-    "benefits": ["Hands-on research experience and mentorship", "Co-authorship on papers and open-source tools", "Recommendation letter for strong contributions"],
+    "benefits": [
+      "Hands-on research experience and mentorship",
+      "Co-authorship on papers and open-source tools",
+      "Recommendation letter for strong contributions"
+    ],
     "status": "open"
   }
 ]
