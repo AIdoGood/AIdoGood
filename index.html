@@ -15,7 +15,7 @@ a{color:var(--lnk)}
 .btn:focus-visible,input:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
 header{background:var(--teal);color:#fff;padding:clamp(28px,4vw,56px) max(5vw,16px) clamp(24px,3vw,40px)}
 header .in{max-width:1240px;margin:auto}
-.brand{font:800 18px Archivo;letter-spacing:.01em;opacity:.9;margin-bottom:18px}
+.nav{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:12px;margin-bottom:22px}.nav a{color:#fff;text-decoration:none}.nav span{display:flex;gap:18px;font-weight:600;font-size:15px}.nav span a{opacity:.85}.nav span a:hover{opacity:1;text-decoration:underline}.brand{font:800 20px Archivo;letter-spacing:.01em}
 header h1{font-size:clamp(32px,5vw,48px)}header p{margin:12px 0 0;max-width:64ch;opacity:.9}
 .stats{display:flex;gap:28px;margin-top:20px}.stats b{display:block;font:800 28px Archivo}.stats span{font-size:13px;opacity:.85}
 main{max-width:1240px;margin:auto;padding:28px max(5vw,16px) 48px}
@@ -42,7 +42,7 @@ footer .in{max-width:1240px;margin:auto}
 html{scroll-behavior:smooth}
 </style></head><body>
 <header><div class="in">
-<div class="brand">AIdoGood</div>
+<nav class="nav"><a class="brand" href="./">AIdoGood</a><span><a href="./">Projects</a><a href="mentors.html">Mentors</a><a href="#signup">Sign up</a></span></nav>
 <h1>Volunteer with mentors on AI projects that do good</h1>
 <p>Remote, mentored projects in health, open data and AI for students and early-career researchers. Pick a project, sign up below, and we'll be in touch. Roles are unpaid, with mentorship, co-authorship and recommendation letters for strong contributions.</p>
 <div class="stats"><div><b id="sOpen">–</b><span>open projects</span></div><div><b>Remote</b><span>work from anywhere</span></div></div>

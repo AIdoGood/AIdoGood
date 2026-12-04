@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Mentors · AIdoGood</title>
+<meta name="description" content="AIdoGood mentors: researchers who guide volunteers on open AI-for-good projects.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@600;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#f4f6f5,#0c1414);--card:light-dark(#fff,#142020);--ink:light-dark(#13202b,#e6eeec);--mut:light-dark(#5a6a70,#9aadab);--line:light-dark(#dfe6e4,#24403e);--teal:#0f5c5a;--teal2:light-dark(#e3efed,#173332);--acc:#ff6b4a;--lnk:light-dark(#0f5c5a,#6fd1c9)}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2{font-family:Archivo,Inter,sans-serif;line-height:1.1;text-wrap:balance;margin:0}
+a{color:var(--lnk)}
+header{background:var(--teal);color:#fff;padding:clamp(28px,4vw,56px) max(5vw,16px) clamp(24px,3vw,40px)}
+header .in,main,footer .in{max-width:1240px;margin:auto}
+.nav{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:12px;margin-bottom:22px}.nav a{color:#fff;text-decoration:none}.nav span{display:flex;gap:18px;font-weight:600;font-size:15px}.nav span a{opacity:.85}.nav span a:hover,.nav span a[aria-current]{opacity:1;text-decoration:underline}.brand{font:800 20px Archivo}
+header h1{font-size:clamp(32px,5vw,48px)}header p{margin:12px 0 0;max-width:64ch;opacity:.9}
+main{padding:28px max(5vw,16px) 48px}
+.bar{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:16px}
+.bar input{flex:1 1 240px;min-height:44px;padding:8px 14px;border:1px solid var(--line);border-radius:10px;background:var(--card);color:var(--ink);font-size:16px}
+.bar input:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+.tbl{background:var(--card);border:1px solid var(--line);border-radius:14px;overflow:hidden}
+table{width:100%;border-collapse:collapse;font-size:15px}
+th,td{text-align:left;padding:14px 16px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-size:13px;font-weight:600;color:var(--mut);background:var(--teal2)}
+tr:last-child td{border-bottom:0}
+.name{font:600 17px Archivo,Inter,sans-serif}
+.sub{font-size:14px;color:var(--mut);margin-top:4px}
+ul{margin:0;padding-left:18px}li{margin:2px 0}
+.chips{display:flex;flex-wrap:wrap;gap:6px}.chip{font-size:13px;padding:3px 10px;border-radius:999px;background:var(--teal2)}
+.join{margin-top:28px;padding:22px;background:var(--card);border:1px solid var(--line);border-radius:14px}
+.join h2{font-size:24px;margin-bottom:6px}.join p{margin:0}
+footer{border-top:1px solid var(--line);padding:24px max(5vw,16px);font-size:14px;color:var(--mut)}
+@media(max-width:700px){table{font-size:14px}thead{display:none}tr{display:grid;padding:12px 0;border-bottom:1px solid var(--line)}tr:last-child{border-bottom:0}td{border:0;padding:4px 16px}td::before{content:attr(data-l);display:block;font-size:12px;font-weight:600;color:var(--mut)}td:first-child::before{display:none}}
+</style></head><body>
+<header><div class="in">
+<nav class="nav"><a class="brand" href="./">AIdoGood</a><span><a href="./">Projects</a><a href="mentors.html" aria-current="page">Mentors</a><a href="./#signup">Sign up</a></span></nav>
+<h1>Mentors</h1>
+<p>Researchers who guide AIdoGood volunteers. Each mentor leads one or more projects and meets volunteers regularly to review their work.</p>
+</div></header>
+
+<main>
+<div class="bar"><input id="q" type="search" placeholder="Search by name, expertise or project" aria-label="Search mentors"></div>
+<div class="tbl"><table>
+<thead><tr><th>Mentor</th><th>Roles</th><th>Expertise</th><th>Projects</th></tr></thead>
+<tbody id="rows"><tr><td colspan="4">Loading mentors…</td></tr></tbody>
+</table></div>
+
+<section class="join">
+<h2>Become a mentor</h2>
+<p>Lead an AI-for-good project and guide volunteers a few hours a month. Email <a id="mail" href="#"></a> with your project idea and a link to your work.</p>
+</section>
+</main>
+
+<footer><div class="in"><a href="./">Back to projects</a></div></footer>
+
+<script src="config.js"></script>
+<script>
+{
+const $=s=>document.querySelector(s);
+const esc=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const mail=(window.SITE||{}).contactEmail||'';$('#mail').textContent=mail;$('#mail').href='mailto:'+mail;
+let mentors=[],titles={};
+function render(){
+  const q=$('#q').value.trim().toLowerCase();
+  const list=mentors.filter(m=>!q||[m.name,m.title,(m.roles||[]).join(' '),(m.expertise||[]).join(' '),(m.projects||[]).map(id=>titles[id]||id).join(' ')].join(' ').toLowerCase().includes(q));
+  $('#rows').innerHTML=list.length?list.map(m=>{const u=/^https:\/\//.test(m.url||'')?m.url:'';
+    return `<tr><td><div class="name">${u?`<a href="${esc(u)}" target="_blank" rel="noopener">${esc(m.name)}</a>`:esc(m.name)}</div><div class="sub">${esc(m.title)}</div></td>
+    <td data-l="Roles">${(m.roles||[]).length?`<ul>${m.roles.map(r=>`<li>${esc(r)}</li>`).join('')}</ul>`:''}</td>
+    <td data-l="Expertise"><div class="chips">${(m.expertise||[]).map(e=>`<span class="chip">${esc(e)}</span>`).join('')}</div></td>
+    <td data-l="Projects"><ul>${(m.projects||[]).map(id=>`<li><a href="./">${esc(titles[id]||id)}</a></li>`).join('')}</ul></td></tr>`}).join(''):'<tr><td colspan="4">No mentors match.</td></tr>';
+}
+$('#q').addEventListener('input',render);
+Promise.all([fetch('mentors.json',{cache:'no-store'}).then(r=>r.json()),fetch('projects.json',{cache:'no-store'}).then(r=>r.json()).catch(()=>[])])
+ .then(([m,p])=>{mentors=m;p.forEach(x=>titles[x.id]=x.title);render()})
+ .catch(()=>{$('#rows').innerHTML='<tr><td colspan="4">Could not load mentors.</td></tr>'});
+}
+</script>
+</body></html>

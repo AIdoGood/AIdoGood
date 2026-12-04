@@ -5,6 +5,9 @@ AIdoGood connects volunteers with mentors on open AI-for-good projects. This rep
 ## Add or edit a project
 Edit `projects.json`. Each project has: `id`, `title`, `mentor` (`name`, `affiliation`, `url`), `summary`, `tasks`, `skills`, `hours`, `remote`, `links`, `benefits`, `status` (`open` or `closed`). Commit, and the site updates in about a minute.
 
+## Mentors
+Edit `mentors.json` (`name`, `title`, `roles`, `expertise`, `projects` as project ids, `url`). The Mentors page lists them.
+
 ## Sign-up form
 Sign-ups go to a Google Form, so responses stay private in the owner's Google account. Set it in `config.js`:
 - `formUrl`: the form's `viewform` link.
