@@ -38,6 +38,7 @@ ol.steps h3{font-size:16px;margin-bottom:3px}ol.steps p{margin:0 0 8px;font-size
 .btn:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
 
 .note{font-size:13px;color:var(--mut);margin:6px 0 0}
+.snap{display:block;position:relative;margin-bottom:12px;border:1px solid var(--line);border-radius:12px;overflow:hidden;background:var(--teal2);aspect-ratio:8/5}.snap img{display:block;width:100%;height:100%;object-fit:cover;object-position:top}.snap span{position:absolute;right:10px;bottom:10px;background:var(--teal);color:#fff;font-size:13px;font-weight:600;padding:5px 10px;border-radius:999px}.snap:hover{border-color:var(--teal)}
 .missing{padding:40px 0;text-align:center}
 footer{border-top:1px solid var(--line);padding:14px max(3vw,14px);font-size:14px;color:var(--mut)}
 </style></head><body>
@@ -51,6 +52,7 @@ footer{border-top:1px solid var(--line);padding:14px max(3vw,14px);font-size:14p
 
 <main id="main">
 <div>
+<a class="snap" id="snap" target="_blank" rel="noopener" hidden><img id="snapImg" alt="" width="960" height="600"><span>Open the site ↗</span></a>
 <section class="box">
 <h2>Start here: your first three tasks</h2>
 <p class="note" style="margin:0 0 8px">Every volunteer starts the same way. Each step happens on the project's GitHub, so your work is public and credited to you. You'll need a free GitHub account.</p>
@@ -110,6 +112,7 @@ function show(){
   const links=(p.links||[]).filter(l=>ok(l.url));
   $('#hlinks').innerHTML=links.map(l=>`<a href="${esc(l.url)}" target="_blank" rel="noopener">${esc(l.label)}</a>`).join('');
   const site=ok(p.site)?p.site:'';
+  const sn=/^img\/[\w-]+\.webp$/.test(p.snapshot||'');$('#snap').hidden=!sn;if(sn){$('#snapImg').src=p.snapshot;$('#snapImg').alt='Screenshot of '+p.title;$('#snap').href=site||'#'}
   const issues=repo+'/issues', newIssue=repo+'/issues/new', vote=repo+'/issues?q=is%3Aissue+is%3Aopen+sort%3Areactions-%2B1-desc', pulls=repo+'/pulls', contrib=repo+'#readme';
   $('#steps').innerHTML=repo?`
    <li><h3>Review the site and report its most important issue</h3>
