@@ -56,8 +56,8 @@ footer{border-top:1px solid var(--line);padding:14px max(3vw,14px);font-size:14p
 <div>
 <a class="snap" id="snap" target="_blank" rel="noopener" hidden><img id="snapImg" alt="" width="960" height="600"><span>Open the site ↗</span></a>
 <section class="box">
-<h2>Start here: your first three tasks</h2>
-<p class="note" style="margin:0 0 8px">Every volunteer starts the same way. Each step happens on the project's GitHub, so your work is public and credited to you. You'll need a free GitHub account.</p>
+<h2>How to contribute</h2>
+<p class="note" style="margin:0 0 8px">Four steps, in order. Each happens on the project's GitHub, so your work is public and credited to you. You'll need a free GitHub account.</p>
 <ol class="steps" id="steps"></ol>
 </section>
 
@@ -68,7 +68,7 @@ footer{border-top:1px solid var(--line);padding:14px max(3vw,14px);font-size:14p
 
 <section class="box" id="apply">
 <h2>Apply to lead this project</h2>
-<p style="margin:0 0 8px">Project leads coordinate volunteers day to day with the mentor: they triage issues, review pull requests and keep the project moving. Most leads are volunteers who did good work on the three tasks above, so finish those first and link them in your application.</p>
+<p style="margin:0 0 8px">Project leads coordinate volunteers day to day with the mentor: they triage issues, review pull requests and keep the project moving. Most leads are volunteers who did good work on the steps above, so do those first and link them in your application.</p>
 <div id="applyBtn"></div>
 <p class="note">One short form for all projects. Your answers go only to the mentor and current leads.</p>
 </section>
@@ -118,16 +118,20 @@ function show(){
   const site=ok(p.site)?p.site:'';
   const sn=/^img\/[\w-]+\.webp$/.test(p.snapshot||'');$('#snap').hidden=!sn;if(sn){$('#snapImg').src=p.snapshot;$('#snapImg').alt='Screenshot of '+p.title;$('#snap').href=site||'#'}
   const issues=repo+'/issues', newIssue=repo+'/issues/new', vote=repo+'/issues?q=is%3Aissue+is%3Aopen+sort%3Areactions-%2B1-desc', pulls=repo+'/pulls', contrib=repo+'#readme';
+  const propose=newIssue+'?title='+encodeURIComponent('Proposal: ')+'&labels=enhancement';
   $('#steps').innerHTML=repo?`
-   <li><h3>Review the site and report its most important issue</h3>
-     <p>Use ${site?`<a href="${esc(site)}" target="_blank" rel="noopener">the project's site</a>`:'the project'} as a new user would. Note what's broken, confusing or missing, pick the <b>single most important</b> problem, and report it as a GitHub issue: what you did, what you expected, and what happened, with a screenshot if you can. Check the open issues first so you don't post a duplicate.</p>
+   <li><h3>Find and report an issue</h3>
+     <p>Use ${site?`<a href="${esc(site)}" target="_blank" rel="noopener">the project's site</a>`:'the project'} the way a new user would and look for what's broken, confusing, wrong or missing. Search the open issues first. If it's new, report the <b>one</b> that matters most: what you did, what you expected, what happened, and a screenshot or link.</p>
      ${site?ext(site,'Open the site'):''}${ext(newIssue,'Report an issue','btn p')}</li>
-   <li><h3>Review reported issues and vote on the most important</h3>
-     <p>Read the open issues. Add a 👍 reaction to the one you think matters most, and comment if you can add detail or a way to reproduce it. Issues with the most votes rise to the top.</p>
+   <li><h3>Vote on issues</h3>
+     <p>Read the open issues and add a 👍 to the ones that matter most to users. Comment when you can add something useful: steps to reproduce it, another example, or a suggested fix. Votes decide what gets fixed first.</p>
      ${ext(vote,'Open issues, most voted first','btn p')}${ext(issues,'All open issues')}</li>
-   <li><h3>Open a pull request that fixes an issue</h3>
-     <p>Pick an open issue, ideally a highly voted one, and comment that you're working on it. Fork the repository, make the change, and open a pull request that says <code>Fixes #</code> and the issue number. The leads will review it with you.</p>
-     ${ext(pulls,'Pull requests','btn p')}${ext(contrib,'Repository and setup')}</li>`
+   <li><h3>Fix an issue: submit a pull request</h3>
+     <p>Pick an open issue, ideally a highly voted one, and comment that you're taking it. Fork the repository, make a small focused change, and open a pull request that says <code>Fixes&nbsp;#123</code> with the issue number. Explain what you changed and how you checked it. A lead will review it with you.</p>
+     ${ext(pulls,'Pull requests','btn p')}${ext(contrib,'Repository and setup')}</li>
+   <li><h3>Think and improve</h3>
+     <p>Step back and ask what would make this project more useful: a new feature, a better data source, a clearer explanation, or a faster workflow. Write it up as a proposal: the problem, your idea, why it matters, and how you'd build it. Discuss it with the leads, then build it.</p>
+     ${ext(propose,'Propose an improvement','btn p')}</li>`
    :'<li><p>This project has no GitHub repository listed yet.</p></li>';
   const t=p.tasks||[];$('#moreBox').hidden=!t.length;$('#tasks').innerHTML=t.map(x=>`<li>${esc(x)}</li>`).join('');
   $('#mentor').innerHTML=p.mentor&&p.mentor.name?person(p.mentor):'—';
@@ -137,7 +141,7 @@ function show(){
   $('#time').textContent=[p.hours?p.hours+' h/week':'',p.remote?'Remote':''].filter(Boolean).join(' · ');
   $('#benefits').innerHTML=(p.benefits||[]).map(x=>`<li>${esc(x)}</li>`).join('');
   const lu=leadUrl(p.title);
-  $('#applyBtn').innerHTML=lu?ext(lu,'Apply to lead','btn p'):'<p style="margin:0"><b>Lead applications open soon.</b> Start with task 1 above in the meantime.</p>';
+  $('#applyBtn').innerHTML=lu?ext(lu,'Apply to lead','btn p'):'<p style="margin:0"><b>Lead applications open soon.</b> Start with step 1 above in the meantime.</p>';
 }
 fetch('projects.json',{cache:'no-store'}).then(r=>r.json()).then(d=>{projects=d;show()}).catch(()=>{$('#title').textContent='Could not load the project'});
 addEventListener('hashchange',show);
