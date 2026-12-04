@@ -13,4 +13,4 @@ Sign-ups go to a Google Form, so responses stay private in the owner's Google ac
 Until `formUrl` is set, the site shows an email fallback.
 
 ## Hosting
-Settings → Pages → Deploy from branch → `main` / root.
+Live at https://aidogood.github.io/AIdoGood/ (Settings → Pages → Deploy from branch → `main` / root).
