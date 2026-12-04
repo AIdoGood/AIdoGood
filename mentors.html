@@ -7,29 +7,29 @@
 <style>
 :root{color-scheme:light dark;--bg:light-dark(#f4f6f5,#0c1414);--card:light-dark(#fff,#142020);--ink:light-dark(#13202b,#e6eeec);--mut:light-dark(#5a6a70,#9aadab);--line:light-dark(#dfe6e4,#24403e);--teal:#0f5c5a;--teal2:light-dark(#e3efed,#173332);--acc:#ff6b4a;--lnk:light-dark(#0f5c5a,#6fd1c9)}
 *{box-sizing:border-box;min-width:0}
-body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.5 Inter,system-ui,sans-serif;overflow-x:clip}
 h1,h2{font-family:Archivo,Inter,sans-serif;line-height:1.1;text-wrap:balance;margin:0}
 a{color:var(--lnk)}
-header{background:var(--teal);color:#fff;padding:clamp(28px,4vw,56px) max(5vw,16px) clamp(24px,3vw,40px)}
-header .in,main,footer .in{max-width:1240px;margin:auto}
-.nav{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:12px;margin-bottom:22px}.nav a{color:#fff;text-decoration:none}.nav span{display:flex;gap:18px;font-weight:600;font-size:15px}.nav span a{opacity:.85}.nav span a:hover,.nav span a[aria-current]{opacity:1;text-decoration:underline}.brand{font:800 20px Archivo}
-header h1{font-size:clamp(32px,5vw,48px)}header p{margin:12px 0 0;max-width:64ch;opacity:.9}
-main{padding:28px max(5vw,16px) 48px}
-.bar{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:16px}
+header{background:var(--teal);color:#fff;padding:14px max(3vw,14px) 18px}
+header .in,main,footer .in{max-width:1400px;margin:auto}
+.nav{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:10px;margin-bottom:12px}.nav a{color:#fff;text-decoration:none}.nav span{display:flex;gap:18px;font-weight:600;font-size:15px}.nav span a{opacity:.85}.nav span a:hover,.nav span a[aria-current]{opacity:1;text-decoration:underline}.brand{font:800 20px Archivo}
+header h1{font-size:clamp(24px,3vw,32px)}header p{margin:6px 0 0;max-width:100ch;opacity:.9;font-size:15px}
+main{padding:14px max(3vw,14px) 28px}
+.bar{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:10px}
 .bar input{flex:1 1 240px;min-height:44px;padding:8px 14px;border:1px solid var(--line);border-radius:10px;background:var(--card);color:var(--ink);font-size:16px}
 .bar input:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
 .tbl{background:var(--card);border:1px solid var(--line);border-radius:14px;overflow:hidden}
 table{width:100%;border-collapse:collapse;font-size:15px}
-th,td{text-align:left;padding:14px 16px;border-bottom:1px solid var(--line);vertical-align:top}
+th,td{text-align:left;padding:9px 12px;border-bottom:1px solid var(--line);vertical-align:top}
 th{font-size:13px;font-weight:600;color:var(--mut);background:var(--teal2)}
 tr:last-child td{border-bottom:0}
-.name{font:600 17px Archivo,Inter,sans-serif}
+.name{font:600 16px Archivo,Inter,sans-serif}
 .sub{font-size:14px;color:var(--mut);margin-top:4px}
-ul{margin:0;padding-left:18px}li{margin:2px 0}
-.chips{display:flex;flex-wrap:wrap;gap:6px}.chip{font-size:13px;padding:3px 10px;border-radius:999px;background:var(--teal2)}
-.join{margin-top:28px;padding:22px;background:var(--card);border:1px solid var(--line);border-radius:14px}
+ul{margin:0;padding-left:16px;line-height:1.4}li{margin:1px 0}
+.chips{display:flex;flex-wrap:wrap;gap:4px}.chip{font-size:12.5px;padding:2px 8px;border-radius:999px;background:var(--teal2)}
+.join{margin-top:16px;padding:16px;background:var(--card);border:1px solid var(--line);border-radius:14px}
 .join h2{font-size:24px;margin-bottom:6px}.join p{margin:0}
-footer{border-top:1px solid var(--line);padding:24px max(5vw,16px);font-size:14px;color:var(--mut)}
+footer{border-top:1px solid var(--line);padding:14px max(3vw,14px);font-size:14px;color:var(--mut)}
 @media(max-width:700px){table{font-size:14px}thead{display:none}tr{display:grid;padding:12px 0;border-bottom:1px solid var(--line)}tr:last-child{border-bottom:0}td{border:0;padding:4px 16px}td::before{content:attr(data-l);display:block;font-size:12px;font-weight:600;color:var(--mut)}td:first-child::before{display:none}}
 </style></head><body>
 <header><div class="in">
