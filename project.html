@@ -36,7 +36,7 @@ ol.steps h3{font-size:16px;margin-bottom:3px}ol.steps p{margin:0 0 8px;font-size
 .btn{display:inline-flex;align-items:center;min-height:38px;padding:7px 13px;border-radius:9px;border:1px solid var(--line);background:var(--card);color:var(--ink);font:600 14px Inter,sans-serif;text-decoration:none;white-space:nowrap;margin:0 6px 4px 0}
 .btn.p{background:var(--acc);border-color:var(--acc);color:#fff}
 .btn:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
-.formbox{margin-top:8px;border:1px solid var(--line);border-radius:10px;overflow:hidden}.formbox iframe{display:block;width:100%;height:1200px;border:0;background:#fff}
+
 .note{font-size:13px;color:var(--mut);margin:6px 0 0}
 .missing{padding:40px 0;text-align:center}
 footer{border-top:1px solid var(--line);padding:14px max(3vw,14px);font-size:14px;color:var(--mut)}
@@ -62,9 +62,11 @@ footer{border-top:1px solid var(--line);padding:14px max(3vw,14px);font-size:14p
 <ul id="tasks"></ul>
 </section>
 
-<section class="box" id="join">
-<h2>Tell us you've joined</h2>
-<div id="formbox"></div>
+<section class="box" id="apply">
+<h2>Apply to lead this project</h2>
+<p style="margin:0 0 8px">Project leads coordinate volunteers day to day with the mentor: they triage issues, review pull requests and keep the project moving. Most leads are volunteers who did good work on the three tasks above, so finish those first and link them in your application.</p>
+<div id="applyBtn"></div>
+<p class="note">One short form for all projects. Your answers go only to the mentor and current leads.</p>
 </section>
 </div>
 
@@ -92,10 +94,10 @@ const person=x=>`<div class="person">${ok(x.url)?`<a href="${esc(x.url)}" target
 const ext=(u,t,cls='btn')=>`<a class="${cls}" href="${esc(u)}" target="_blank" rel="noopener">${esc(t)}</a>`;
 let projects=[];
 
-function formSrc(title){
-  if(!ok(cfg.formUrl))return '';
-  const u=new URL(cfg.formUrl);u.searchParams.set('embedded','true');
-  if(title&&cfg.projectEntry){u.searchParams.set('usp','pp_url');u.searchParams.set(cfg.projectEntry,title)}
+function leadUrl(title){
+  if(!ok(cfg.leadFormUrl))return '';
+  const u=new URL(cfg.leadFormUrl);
+  if(title&&cfg.leadProjectEntry){u.searchParams.set('usp','pp_url');u.searchParams.set(cfg.leadProjectEntry,title)}
   return u.toString();
 }
 function show(){
@@ -123,16 +125,16 @@ function show(){
   const t=p.tasks||[];$('#moreBox').hidden=!t.length;$('#tasks').innerHTML=t.map(x=>`<li>${esc(x)}</li>`).join('');
   $('#mentor').innerHTML=p.mentor&&p.mentor.name?person(p.mentor):'—';
   const L=(p.leads||[]).filter(l=>l&&l.name);
-  $('#leads').innerHTML=L.length?L.map(person).join(''):'<span class="open">Open role</span>Interested? Say so in the form below.';
+  $('#leads').innerHTML=L.length?L.map(person).join(''):'<span class="open">Open role</span><a href="#" data-apply>Apply to lead</a>';
   $('#skills').innerHTML=(p.skills||[]).map(x=>`<span class="chip">${esc(x)}</span>`).join('');
   $('#time').textContent=[p.hours?p.hours+' h/week':'',p.remote?'Remote':''].filter(Boolean).join(' · ');
   $('#benefits').innerHTML=(p.benefits||[]).map(x=>`<li>${esc(x)}</li>`).join('');
-  const src=formSrc(p.title);
-  $('#formbox').innerHTML=src?`<iframe src="${esc(src)}" title="Volunteer form for ${esc(p.title)}" loading="lazy">Loading…</iframe>`:
-   `<p style="margin:0">The volunteer form opens soon. You don't need to wait: start with task 1 above. Your GitHub issues and pull requests are how the leads get to know your work.</p>`;
+  const lu=leadUrl(p.title);
+  $('#applyBtn').innerHTML=lu?ext(lu,'Apply to lead','btn p'):'<p style="margin:0"><b>Lead applications open soon.</b> Start with task 1 above in the meantime.</p>';
 }
 fetch('projects.json',{cache:'no-store'}).then(r=>r.json()).then(d=>{projects=d;show()}).catch(()=>{$('#title').textContent='Could not load the project'});
 addEventListener('hashchange',show);
+document.addEventListener('click',e=>{if(e.target.closest('[data-apply]')){e.preventDefault();$('#apply').scrollIntoView({behavior:'smooth'})}});
 }
 </script>
 </body></html>

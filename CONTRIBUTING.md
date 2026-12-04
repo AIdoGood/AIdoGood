@@ -6,8 +6,8 @@ AIdoGood is a community resource: an open directory of AI-for-good projects wher
 
 - **List a project.** Fill in the [Propose a project](https://github.com/AIdoGood/AIdoGood/issues/new?template=propose-project.yml) form on GitHub.
 - **Become a mentor.** Fill in the [Become a mentor](https://github.com/AIdoGood/AIdoGood/issues/new?template=become-mentor.yml) form on GitHub.
-- **Volunteer on a project.** Pick one on the site and use the volunteer form.
-- **Lead a project.** Each project has a project lead who coordinates volunteers day to day with the mentor. Open lead roles are marked on the site; apply through the volunteer form.
+- **Volunteer on a project.** Pick one on the site and start with the three tasks on its page.
+- **Lead a project.** Each project has a project lead who coordinates volunteers day to day with the mentor. Open lead roles are marked on the site; apply with the "Apply to lead" form on each project's page.
 - **Improve the site.** Building this platform is itself a project. Look for issues labeled `good first issue`, or propose your own idea.
 
 ## What makes a good project
@@ -19,7 +19,7 @@ AIdoGood is a community resource: an open directory of AI-for-good projects wher
 
 ## How listings are updated
 
-Projects and mentors are submitted through the two GitHub forms above. Each submission becomes a public issue, so the community can see it and comment. A maintainer reviews it and adds it to the site. Volunteer applications are different: they go through a private form on the site, because they include personal details.
+Projects and mentors are submitted through the two GitHub forms above. Each submission becomes a public issue, so the community can see it and comment. A maintainer reviews it and adds it to the site. Project-lead applications are different: they go through a private Google Form, because they include personal details.
 
 Please don't put email addresses, phone numbers or other personal contact details in public issues.
 

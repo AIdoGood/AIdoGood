@@ -37,11 +37,9 @@ ul{margin:0;padding-left:16px;font-size:14px;line-height:1.4}li{margin:1px 0}
 .c-proj{width:28%}.c-tasks{width:28%}
 @media(max-width:820px){table{font-size:14px}thead{display:none}tr{display:grid;padding:8px 0;border-bottom:1px solid var(--line)}tbody tr:last-child{border-bottom:0}td{border:0;padding:3px 12px}td::before{content:attr(data-l);display:block;font-size:12px;font-weight:600;color:var(--mut);margin-bottom:2px}td.c-proj::before{display:none}.c-proj,.c-tasks,.c-ment,.c-lead{width:auto;min-width:0}}
 .closed{opacity:.65}tr.hl td{background:var(--teal2)}tr[id]{scroll-margin-top:12px}.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}.tag{font-size:12px;font-weight:600;padding:2px 8px;border-radius:6px;background:var(--line);margin-left:8px;vertical-align:middle}
-#volunteer,#contribute{margin-top:22px;scroll-margin-top:16px}
-#volunteer h2,#contribute h2{font-size:clamp(22px,3vw,28px)}
+#contribute{margin-top:22px;scroll-margin-top:16px}
+#contribute h2{font-size:clamp(22px,3vw,28px)}
 .ways{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:10px;margin-top:10px}.way{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px}.way h3{font:600 16px Archivo,Inter,sans-serif;margin:0 0 4px}.way p{margin:0 0 8px;font-size:14px}
-.formbox{margin-top:16px;background:var(--card);border:1px solid var(--line);border-radius:14px;overflow:hidden}
-.formbox iframe{display:block;width:100%;height:1500px;border:0;background:#fff}
 .soon{padding:28px}
 footer{border-top:1px solid var(--line);padding:14px max(3vw,14px);font-size:14px;color:var(--mut)}
 footer .in{max-width:1400px;margin:auto}
@@ -62,12 +60,6 @@ html{scroll-behavior:smooth}
 <tbody id="rows"><tr><td colspan="6">Loading projects…</td></tr></tbody>
 </table></div>
 
-<section id="volunteer">
-<h2>Volunteer</h2>
-<p id="chosen" style="margin:6px 0 0">Pick a project above to see its page and your first three tasks. You can also tell us about yourself here.</p>
-<div class="formbox" id="formbox"></div>
-</section>
-
 <section id="contribute">
 <h2>Contribute</h2>
 <p style="margin:4px 0 0">AIdoGood is maintained by its community on GitHub. Everything here, from projects to mentors to the site itself, is open to contributions.</p>
@@ -79,7 +71,7 @@ html{scroll-behavior:smooth}
 </section>
 </main>
 
-<footer><div class="in">Questions? <a id="mail" href="https://github.com/AIdoGood/AIdoGood/issues" target="_blank" rel="noopener">Ask on GitHub</a>. Your application goes only to the project mentor. AIdoGood is a community resource: <a href="https://github.com/AIdoGood/AIdoGood/blob/main/CONTRIBUTING.md" target="_blank" rel="noopener">contribute on GitHub</a>.</div></footer>
+<footer><div class="in">Questions? <a id="mail" href="https://github.com/AIdoGood/AIdoGood/issues" target="_blank" rel="noopener">Ask on GitHub</a>. AIdoGood is a community resource: <a href="https://github.com/AIdoGood/AIdoGood/blob/main/CONTRIBUTING.md" target="_blank" rel="noopener">contribute on GitHub</a>.</div></footer>
 
 <script src="config.js"></script>
 <script>
@@ -90,18 +82,6 @@ const cfg=window.SITE||{};
 let projects=[];
 const contact=/^https:\/\//.test(cfg.contactUrl||'')?cfg.contactUrl:'https://github.com/AIdoGood/AIdoGood/issues';$('#mail').href=contact;
 
-function formSrc(title){
-  if(!cfg.formUrl)return '';
-  const u=new URL(cfg.formUrl);u.searchParams.set('embedded','true');
-  if(title&&cfg.projectEntry){u.searchParams.set('usp','pp_url');u.searchParams.set(cfg.projectEntry,title)}
-  return u.toString();
-}
-function showForm(title){
-  const src=formSrc(title);
-  $('#chosen').innerHTML=title?`Volunteering for <b>${esc(title)}</b>.`:'Pick a project above to see its page and your first three tasks. You can also tell us about yourself here.';
-  $('#formbox').innerHTML=src?`<iframe src="${esc(src)}" title="Volunteer form" loading="lazy">Loading…</iframe>`:
-    `<div class="soon"><h3>Volunteer applications open soon</h3><p>The volunteer form is coming shortly. Please check back soon. Questions? <a href="${esc(contact)}" target="_blank" rel="noopener">Ask on GitHub</a>.</p></div>`;
-}
 function render(){
   const q=$('#q').value.trim().toLowerCase();
   const list=projects.filter(p=>!q||[p.title,p.summary,(p.skills||[]).join(' '),(p.tasks||[]).join(' ')].join(' ').toLowerCase().includes(q));
@@ -119,10 +99,8 @@ function render(){
     <td>${p.status==='closed'?'':`<a class="btn p" href="project.html#${esc(p.id)}">Volunteer</a>`}</td>
   </tr>`}).join(''):'<tr><td colspan="6">No projects match.</td></tr>';
 }
-document.addEventListener('click',e=>{const a=e.target.closest('a[data-title]');if(a)showForm(a.dataset.title)});
 $('#q').addEventListener('input',render);
 fetch('projects.json',{cache:'no-store'}).then(r=>r.json()).then(d=>{projects=d;render();if(location.hash.startsWith('#p-')){const t=document.querySelector(location.hash);if(t){t.scrollIntoView();t.classList.add('hl')}}}).catch(()=>{$('#rows').innerHTML='<tr><td colspan="6">Could not load projects.</td></tr>'});
-showForm('');
 }
 </script>
 </body></html>
