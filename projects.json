@@ -140,12 +140,12 @@
     "status": "open",
     "links": [
       {
-        "label": "This site's code",
-        "url": "https://github.com/AIdoGood/AIdoGood"
+        "label": "Live site",
+        "url": "https://aidogood.github.io/AIdoGood/"
       },
       {
-        "label": "AIdoGood on GitHub",
-        "url": "https://github.com/AIdoGood"
+        "label": "GitHub",
+        "url": "https://github.com/AIdoGood/AIdoGood"
       }
     ],
     "mentor": {
