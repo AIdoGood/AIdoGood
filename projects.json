@@ -11,11 +11,13 @@
       "Improve accessibility, mobile design and translations"
     ],
     "skills": [
-      "JavaScript / HTML / CSS",
-      "GitHub and GitHub Pages",
-      "UX and product design",
-      "LLMs for matching (a plus)",
-      "Writing and community building"
+      "JavaScript",
+      "HTML / CSS",
+      "GitHub",
+      "UX design",
+      "LLMs / NLP",
+      "Writing",
+      "Community building"
     ],
     "hours": "5–10",
     "remote": true,
@@ -59,7 +61,8 @@
       "Python",
       "pandas / NumPy",
       "Testing",
-      "Bioinformatics or aging biology interest"
+      "Bioinformatics",
+      "Aging biology"
     ],
     "hours": "5–10",
     "remote": true,
@@ -116,8 +119,8 @@
       "Python",
       "JavaScript",
       "Bioinformatics",
-      "Omics data",
-      "Aging biology interest"
+      "Multi-omics",
+      "Aging biology"
     ],
     "hours": "5–10",
     "remote": true,
@@ -170,7 +173,7 @@
       "Web crawling",
       "Data cleaning",
       "GitHub",
-      "Health policy interest"
+      "Health policy"
     ],
     "hours": "5–10",
     "remote": true,
@@ -214,7 +217,7 @@
     ],
     "skills": [
       "Biomedical literature",
-      "Neuroscience / AD biology",
+      "Neuroscience",
       "Python",
       "LLMs / NLP"
     ],
@@ -262,7 +265,7 @@
       "Python",
       "Large datasets",
       "Data visualization",
-      "Research funding interest"
+      "Research funding"
     ],
     "hours": "5–10",
     "remote": true,
@@ -353,7 +356,8 @@
     ],
     "skills": [
       "Science writing",
-      "Epidemiology / clinical trials",
+      "Epidemiology",
+      "Clinical trials",
       "Python",
       "HTML / CSS"
     ],
@@ -399,10 +403,12 @@
       "Write up open questions and candidate leads for clinicians and geneticists to review"
     ],
     "skills": [
-      "Genomics / bioinformatics",
-      "Python or R",
+      "Genomics",
+      "Bioinformatics",
+      "Python",
+      "R",
       "Variant interpretation",
-      "Rare disease interest"
+      "Rare disease"
     ],
     "hours": "5–10",
     "remote": true,

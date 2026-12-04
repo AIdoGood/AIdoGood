@@ -38,7 +38,8 @@ details{margin-top:4px;font-size:14px}summary{cursor:pointer;color:var(--lnk);fo
 ul{margin:0;padding-left:16px;font-size:14px;line-height:1.4}li{margin:1px 0}
 .chips{display:flex;flex-wrap:wrap;gap:4px}.chip{font-size:12.5px;padding:2px 8px;border-radius:999px;background:var(--teal2);white-space:nowrap}
 .nw{white-space:nowrap}.c-ment,.c-lead{min-width:125px;width:125px}.time{font-size:13px;color:var(--mut);margin-top:6px;white-space:nowrap}.open{display:block;font-size:12px;font-weight:600;color:var(--acc)}.c-ment .lead,.c-lead .lead{line-height:1.3}.c-lead .lead+.lead{margin-top:6px}.c-ment small{font-size:12px}.btn{white-space:nowrap}
-.c-proj{width:26%}.c-tasks{width:25%}.c-skill{width:170px}.c-skill .chip{white-space:normal;border-radius:7px;line-height:1.3;padding:2px 7px}
+.c-proj{width:26%}.c-tasks{width:25%}.c-skill{width:170px}button.chip{font-family:inherit;border:1px solid transparent;cursor:pointer;color:var(--ink);text-align:left}button.chip:hover{border-color:var(--teal)}button.chip[aria-pressed=true]{background:var(--teal);color:#fff}.filters .skf{background:var(--teal2);border-color:var(--teal)}
+.c-skill .chip{white-space:normal;border-radius:7px;line-height:1.3;padding:2px 7px}
 @media(max-width:820px){table{font-size:14px}thead{display:none}tr{display:grid;padding:8px 0;border-bottom:1px solid var(--line)}tbody tr:last-child{border-bottom:0}td{border:0;padding:3px 12px}td::before{content:attr(data-l);display:block;font-size:12px;font-weight:600;color:var(--mut);margin-bottom:2px}td.c-proj::before{display:none}.c-proj,.c-tasks,.c-ment,.c-lead,.c-shot,.c-skill{width:auto;min-width:0}.c-shot{padding-top:6px}.shot{width:100%;max-width:340px}}
 .closed{opacity:.65}tr.hl td{background:var(--teal2)}tr[id]{scroll-margin-top:12px}.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}.tag{font-size:12px;font-weight:600;padding:2px 8px;border-radius:6px;background:var(--line);margin-left:8px;vertical-align:middle}
 #contribute{margin-top:22px;scroll-margin-top:16px}
@@ -83,13 +84,13 @@ html{scroll-behavior:smooth}
 const $=s=>document.querySelector(s);
 const esc=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const cfg=window.SITE||{};
-let projects=[],tag='';
+let projects=[],tag='',skill=new URLSearchParams(location.search).get('skill')||'';
 const TAGS={aging:'Aging',alzheimers:"Alzheimer's",health:'Health'};const tagHtml=t=>(t||[]).filter(x=>TAGS[x]).map(x=>`<span class="tag-t t-${x}">${TAGS[x]}</span>`).join('');
 const contact=/^https:\/\//.test(cfg.contactUrl||'')?cfg.contactUrl:'https://github.com/AIdoGood/AIdoGood/issues';$('#mail').href=contact;
 
 function render(){
   const q=$('#q').value.trim().toLowerCase();
-  const list=projects.filter(p=>(!tag||(p.tags||[]).includes(tag))).filter(p=>!q||[p.title,p.summary,(p.skills||[]).join(' '),(p.tasks||[]).join(' '),(p.tags||[]).map(x=>TAGS[x]).join(' ')].join(' ').toLowerCase().includes(q));
+  const list=projects.filter(p=>(!tag||(p.tags||[]).includes(tag))&&(!skill||(p.skills||[]).includes(skill))).filter(p=>!q||[p.title,p.summary,(p.skills||[]).join(' '),(p.tasks||[]).join(' '),(p.tags||[]).map(x=>TAGS[x]).join(' ')].join(' ').toLowerCase().includes(q));
   $('#sOpen').textContent=projects.filter(p=>p.status!=='closed').length;
   const L=l=>/^https:\/\//.test(l.url||'');
   $('#rows').innerHTML=list.length?list.map(p=>{const m=p.mentor||{};return `<tr id="p-${esc(p.id)}" class="${p.status==='closed'?'closed':''}">
@@ -99,15 +100,17 @@ function render(){
       ${(p.links||[]).filter(L).length?`<div class="links">${p.links.filter(L).map(l=>`<a href="${esc(l.url)}" target="_blank" rel="noopener">${esc(l.label)}</a>`).join('')}</div>`:''}
       ${(p.benefits||[]).length?`<details><summary>What you'll get</summary><ul>${p.benefits.map(t=>`<li>${esc(t)}</li>`).join('')}</ul></details>`:''}</td>
     <td class="c-tasks" data-l="What you'll do">${(p.tasks||[]).length?`<ul>${p.tasks.map(t=>`<li>${esc(t)}</li>`).join('')}</ul>`:''}</td>
-    <td class="c-skill" data-l="Skills and time"><div class="chips">${(p.skills||[]).map(x=>`<span class="chip">${esc(x)}</span>`).join('')}</div><div class="time">${p.hours?`${esc(p.hours)} h/week`:''}${p.remote?' · Remote':''}</div></td>
+    <td class="c-skill" data-l="Skills and time"><div class="chips">${(p.skills||[]).map(x=>`<button type="button" class="chip sk" data-skill="${esc(x)}" aria-pressed="${skill===x}" title="Show projects needing ${esc(x)}">${esc(x)}</button>`).join('')}</div><div class="time">${p.hours?`${esc(p.hours)} h/week`:''}${p.remote?' · Remote':''}</div></td>
     <td class="c-ment" data-l="Mentor"><div class="lead">${/^https:\/\//.test(m.url||'')?`<a href="${esc(m.url)}" target="_blank" rel="noopener">${esc(m.name)}</a>`:esc(m.name||'')}${m.affiliation?`<small>${esc(m.affiliation)}</small>`:''}</div></td>
     <td class="c-lead" data-l="Project leads">${(p.leads||[]).filter(l=>l&&l.name).map(l=>`<div class="lead">${/^https:\/\//.test(l.url||'')?`<a href="${esc(l.url)}" target="_blank" rel="noopener">${esc(l.name)}</a>`:esc(l.name)}${l.affiliation?`<small>${esc(l.affiliation)}</small>`:''}</div>`).join('')||`<div class="lead"><span class="open">Open role</span><a href="project.html#${esc(p.id)}">Apply to lead</a></div>`}</td>
   </tr>`}).join(''):'<tr><td colspan="6">No projects match.</td></tr>';
 }
 $('#q').addEventListener('input',render);
 function drawFilters(){const c=k=>k?projects.filter(p=>(p.tags||[]).includes(k)).length:projects.length;
- $('#filters').innerHTML=[['','All'],...Object.entries(TAGS)].map(([k,l])=>`<button type="button" data-tag="${k}" aria-pressed="${tag===k}">${l}<small>${c(k)}</small></button>`).join('')}
-$('#filters').addEventListener('click',e=>{const b=e.target.closest('button[data-tag]');if(!b)return;tag=b.dataset.tag;drawFilters();render()});
+ $('#filters').innerHTML=[['','All'],...Object.entries(TAGS)].map(([k,l])=>`<button type="button" data-tag="${k}" aria-pressed="${tag===k}">${l}<small>${c(k)}</small></button>`).join('')+(skill?`<button type="button" class="skf" data-clear-skill aria-label="Clear skill filter">Skill: ${esc(skill)} ✕</button>`:'')}
+$('#filters').addEventListener('click',e=>{const x=e.target.closest('[data-clear-skill]');if(x){setSkill('');return}const b=e.target.closest('button[data-tag]');if(!b)return;tag=b.dataset.tag;drawFilters();render()});
+function setSkill(v){skill=skill===v?'':v;try{const u=new URL(location.href);skill?u.searchParams.set('skill',skill):u.searchParams.delete('skill');history.replaceState(null,'',u)}catch(e){}drawFilters();render()}
+document.addEventListener('click',e=>{const b=e.target.closest('button.sk');if(b)setSkill(b.dataset.skill)});
 fetch('projects.json',{cache:'no-store'}).then(r=>r.json()).then(d=>{projects=d;drawFilters();render();if(location.hash.startsWith('#p-')){const t=document.querySelector(location.hash);if(t){t.scrollIntoView();t.classList.add('hl')}}}).catch(()=>{$('#rows').innerHTML='<tr><td colspan="6">Could not load projects.</td></tr>'});
 }
 </script>
