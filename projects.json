@@ -427,7 +427,9 @@
     "tags": [
       "aging",
       "alzheimers"
-    ]
+    ],
+    "issueForm": "report-issue.yml",
+    "dataForm": "suggest-data.yml"
   },
   {
     "id": "simplelaw-wiki",
@@ -468,7 +470,9 @@
     "site": "https://simplelaw.wiki/",
     "repo": "moqri/crimes-explained",
     "snapshot": "img/simplelaw-wiki.webp",
-    "tags": []
+    "tags": [],
+    "issueForm": "report-issue.yml",
+    "dataForm": "suggest-data.yml"
   },
   {
     "id": "undiagnosed-1",
