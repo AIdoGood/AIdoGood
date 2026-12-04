@@ -72,8 +72,8 @@ html{scroll-behavior:smooth}
 <h2>Contribute</h2>
 <p style="margin:4px 0 0">AIdoGood is maintained by its community on GitHub. Everything here, from projects to mentors to the site itself, is open to contributions.</p>
 <div class="ways">
-<div class="way"><h3>List a project</h3><p>Have an AI-for-good project that volunteers could help with? Propose it and we'll add it to the table.</p><a class="btn" data-propose href="https://github.com/AIdoGood/AIdoGood/issues/new?template=propose-project.yml" target="_blank" rel="noopener">Propose a project</a></div>
-<div class="way"><h3>Become a mentor</h3><p>Guide volunteers a few hours a month on your own project or an existing one.</p><a class="btn" data-propose href="https://github.com/AIdoGood/AIdoGood/issues/new?template=become-mentor.yml" target="_blank" rel="noopener">Join as a mentor</a></div>
+<div class="way"><h3>List a project</h3><p>Have an AI-for-good project that volunteers could help with? Propose it and we'll add it to the table.</p><a class="btn" href="https://github.com/AIdoGood/AIdoGood/issues/new?template=propose-project.yml" target="_blank" rel="noopener">Propose a project</a></div>
+<div class="way"><h3>Become a mentor</h3><p>Guide volunteers a few hours a month on your own project or an existing one.</p><a class="btn" href="https://github.com/AIdoGood/AIdoGood/issues/new?template=become-mentor.yml" target="_blank" rel="noopener">Join as a mentor</a></div>
 <div class="way"><h3>Improve the site</h3><p>Fix a bug, add a feature or improve the wording. Read the contributor guide and code of conduct.</p><a class="btn" href="https://github.com/AIdoGood/AIdoGood/blob/main/CONTRIBUTING.md" target="_blank" rel="noopener">Contributor guide</a></div>
 </div>
 </section>
@@ -119,7 +119,6 @@ function render(){
     <td>${p.status==='closed'?'':`<a class="btn p" href="#volunteer" data-title="${esc(p.title)}">Volunteer</a>`}</td>
   </tr>`}).join(''):'<tr><td colspan="6">No projects match.</td></tr>';
 }
-if(/^https:\/\//.test(cfg.proposeFormUrl||''))document.querySelectorAll('[data-propose]').forEach(a=>a.href=cfg.proposeFormUrl);
 document.addEventListener('click',e=>{const a=e.target.closest('a[data-title]');if(a)showForm(a.dataset.title)});
 $('#q').addEventListener('input',render);
 fetch('projects.json',{cache:'no-store'}).then(r=>r.json()).then(d=>{projects=d;render();if(location.hash.startsWith('#p-')){const t=document.querySelector(location.hash);if(t){t.scrollIntoView();t.classList.add('hl')}}}).catch(()=>{$('#rows').innerHTML='<tr><td colspan="6">Could not load projects.</td></tr>'});

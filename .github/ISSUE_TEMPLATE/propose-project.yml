@@ -5,7 +5,7 @@ labels: ["new project"]
 body:
   - type: markdown
     attributes:
-      value: Thanks for adding a project to AIdoGood. A maintainer will review it and add it to the site, or you can open a pull request that edits `projects.json` yourself.
+      value: Thanks for adding a project to AIdoGood. A maintainer will review it and add it to the site. This issue is public, so please don't include email addresses or phone numbers.
   - type: input
     id: title
     attributes: {label: Project title}

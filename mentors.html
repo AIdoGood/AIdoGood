@@ -48,7 +48,7 @@ footer{border-top:1px solid var(--line);padding:14px max(3vw,14px);font-size:14p
 
 <section class="join">
 <h2>Become a mentor</h2>
-<p>Lead an AI-for-good project and guide volunteers a few hours a month. <a data-propose href="https://github.com/AIdoGood/AIdoGood/issues/new?template=become-mentor.yml" target="_blank" rel="noopener">Join as a mentor</a>. Have a project too? <a data-propose href="https://github.com/AIdoGood/AIdoGood/issues/new?template=propose-project.yml" target="_blank" rel="noopener">Propose it</a>.</p>
+<p>Lead an AI-for-good project and guide volunteers a few hours a month. <a href="https://github.com/AIdoGood/AIdoGood/issues/new?template=become-mentor.yml" target="_blank" rel="noopener">Join as a mentor on GitHub</a>. Have a project too? <a href="https://github.com/AIdoGood/AIdoGood/issues/new?template=propose-project.yml" target="_blank" rel="noopener">Propose it</a>.</p>
 </section>
 </main>
 
@@ -71,7 +71,6 @@ function render(){
     <td data-l="Projects"><div class="plist">${(m.projects||[]).map(id=>`<a class="proj" href="./#p-${esc(id)}">${esc(titles[id]||id)}</a>`).join('')}</div></td></tr>`}).join(''):'<tr><td colspan="4">No mentors match.</td></tr>';
 }
 $('#q').addEventListener('input',render);
-const pf=(window.SITE||{}).proposeFormUrl||'';if(/^https:\/\//.test(pf))document.querySelectorAll('[data-propose]').forEach(a=>a.href=pf);
 Promise.all([fetch('mentors.json',{cache:'no-store'}).then(r=>r.json()),fetch('projects.json',{cache:'no-store'}).then(r=>r.json()).catch(()=>[])])
  .then(([m,p])=>{mentors=m;p.forEach(x=>titles[x.id]=x.title);render()})
  .catch(()=>{$('#rows').innerHTML='<tr><td colspan="4">Could not load mentors.</td></tr>'});

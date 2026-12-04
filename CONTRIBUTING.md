@@ -4,8 +4,8 @@ AIdoGood is a community resource: an open directory of AI-for-good projects wher
 
 ## Ways to contribute
 
-- **List a project.** Use the "Propose a project" form on the site.
-- **Become a mentor.** Use the "Join as a mentor" form on the site.
+- **List a project.** Fill in the [Propose a project](https://github.com/AIdoGood/AIdoGood/issues/new?template=propose-project.yml) form on GitHub.
+- **Become a mentor.** Fill in the [Become a mentor](https://github.com/AIdoGood/AIdoGood/issues/new?template=become-mentor.yml) form on GitHub.
 - **Volunteer on a project.** Pick one on the site and use the volunteer form.
 - **Lead a project.** Each project has a project lead who coordinates volunteers day to day with the mentor. Open lead roles are marked on the site; apply through the volunteer form.
 - **Improve the site.** Building this platform is itself a project. Look for issues labeled `good first issue`, or propose your own idea.
@@ -19,10 +19,12 @@ AIdoGood is a community resource: an open directory of AI-for-good projects wher
 
 ## How listings are updated
 
-Projects and mentors are submitted through a short Google Form linked from the site ("Propose a project" and "Join as a mentor"). A maintainer reviews each submission and adds it to the site. Please don't include personal contact details such as phone numbers in public descriptions.
+Projects and mentors are submitted through the two GitHub forms above. Each submission becomes a public issue, so the community can see it and comment. A maintainer reviews it and adds it to the site. Volunteer applications are different: they go through a private form on the site, because they include personal details.
+
+Please don't put email addresses, phone numbers or other personal contact details in public issues.
 
 ## Review
 
-A maintainer reviews each submission and pull request. We check that the project fits the criteria above and that the information is accurate, then merge it. The site updates within a few minutes.
+A maintainer reviews each issue and pull request. We check that the project fits the criteria above and that the information is accurate, then merge it. The site updates within a few minutes.
 
 By contributing you agree to follow our [Code of Conduct](CODE_OF_CONDUCT.md).
