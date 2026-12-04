@@ -68,7 +68,7 @@ html{scroll-behavior:smooth}
 </section>
 </main>
 
-<footer><div class="in">Questions? Email <a id="mail" href="#"></a>. Your sign-up goes only to the project lead.</div></footer>
+<footer><div class="in">Questions? <a id="mail" href="https://github.com/AIdoGood/AIdoGood/issues" target="_blank" rel="noopener">Ask on GitHub</a>. Your sign-up goes only to the project mentor.</div></footer>
 
 <script src="config.js"></script>
 <script>
@@ -77,7 +77,7 @@ const $=s=>document.querySelector(s);
 const esc=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const cfg=window.SITE||{};
 let projects=[];
-$('#mail').textContent=cfg.contactEmail||'';$('#mail').href='mailto:'+(cfg.contactEmail||'');
+const contact=/^https:\/\//.test(cfg.contactUrl||'')?cfg.contactUrl:'https://github.com/AIdoGood/AIdoGood/issues';$('#mail').href=contact;
 
 function formSrc(title){
   if(!cfg.formUrl)return '';
@@ -89,7 +89,7 @@ function showForm(title){
   const src=formSrc(title);
   $('#chosen').innerHTML=title?`Signing up for <b>${esc(title)}</b>.`:'Choose a project above, or fill in the form and tell us which one interests you.';
   $('#formbox').innerHTML=src?`<iframe src="${esc(src)}" title="Volunteer sign-up form" loading="lazy">Loading…</iframe>`:
-    `<div class="soon"><h3>Sign-ups open soon</h3><p>In the meantime, email <a href="mailto:${esc(cfg.contactEmail)}">${esc(cfg.contactEmail)}</a> with a few lines about yourself, the project you're interested in, and a link to your GitHub or past work.</p></div>`;
+    `<div class="soon"><h3>Sign-ups open soon</h3><p>The sign-up form is coming shortly. Please check back soon. Questions? <a href="${esc(contact)}" target="_blank" rel="noopener">Ask on GitHub</a>.</p></div>`;
 }
 function render(){
   const q=$('#q').value.trim().toLowerCase();

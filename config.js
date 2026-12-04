@@ -5,5 +5,6 @@
 window.SITE = {
   formUrl: "",
   projectEntry: "",
-  contactEmail: "mmoqri@bwh.harvard.edu"
+  // Where people can reach the team (no email address is shown on the site).
+  contactUrl: "https://github.com/AIdoGood/AIdoGood/issues"
 };

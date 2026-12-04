@@ -47,7 +47,7 @@ footer{border-top:1px solid var(--line);padding:24px max(5vw,16px);font-size:14p
 
 <section class="join">
 <h2>Become a mentor</h2>
-<p>Lead an AI-for-good project and guide volunteers a few hours a month. Email <a id="mail" href="#"></a> with your project idea and a link to your work.</p>
+<p>Lead an AI-for-good project and guide volunteers a few hours a month. <a id="mail" href="https://github.com/AIdoGood/AIdoGood/issues" target="_blank" rel="noopener">Open an issue on GitHub</a> with your project idea and a link to your work.</p>
 </section>
 </main>
 
@@ -58,7 +58,7 @@ footer{border-top:1px solid var(--line);padding:24px max(5vw,16px);font-size:14p
 {
 const $=s=>document.querySelector(s);
 const esc=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
-const mail=(window.SITE||{}).contactEmail||'';$('#mail').textContent=mail;$('#mail').href='mailto:'+mail;
+const cu=(window.SITE||{}).contactUrl||'';if(/^https:\/\//.test(cu))$('#mail').href=cu;
 let mentors=[],titles={};
 function render(){
   const q=$('#q').value.trim().toLowerCase();

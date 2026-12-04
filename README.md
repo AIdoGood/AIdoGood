@@ -13,7 +13,7 @@ Sign-ups go to a Google Form, so responses stay private in the owner's Google ac
 - `formUrl`: the form's `viewform` link.
 - `projectEntry`: the entry ID of the form's "Project" question (found via the form's *Get pre-filled link*), so the chosen project fills in automatically.
 
-Until `formUrl` is set, the site shows an email fallback.
+Until `formUrl` is set, the site says sign-ups open soon. `contactUrl` is where people ask questions (GitHub issues by default); no email address is published.
 
 ## Hosting
 Live at https://aidogood.github.io/AIdoGood/ (Settings → Pages → Deploy from branch → `main` / root).
