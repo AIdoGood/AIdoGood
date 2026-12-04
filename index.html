@@ -29,6 +29,7 @@ tbody tr:last-child td{border-bottom:0}
 .tags{display:flex;flex-wrap:wrap;gap:4px;margin:0 0 4px}.tag-t{font-size:11.5px;font-weight:600;padding:1px 8px;border-radius:999px;border:1px solid currentColor}.t-aging{color:light-dark(#0f6b4f,#6fd6b0)}.t-alzheimers{color:light-dark(#6b3fa0,#c3a3ee)}.t-health{color:light-dark(#b4441f,#ffa07f)}
 .filters{display:flex;flex-wrap:wrap;gap:6px;align-items:center}.filters button{min-height:36px;padding:4px 12px;border-radius:999px;border:1px solid var(--line);background:var(--card);color:var(--ink);font:600 14px Inter,sans-serif;cursor:pointer}.filters button[aria-pressed=true]{background:var(--teal);border-color:var(--teal);color:#fff}.filters small{font-weight:500;opacity:.75;margin-left:3px}
 .c-shot{width:180px;padding-right:4px}.shot{display:block;margin:0;border:1px solid var(--line);border-radius:8px;overflow:hidden;width:170px;aspect-ratio:8/5;background:var(--teal2)}.shot img{display:block;width:100%;height:100%;object-fit:cover;object-position:top}.shot:hover{border-color:var(--teal)}
+.pt a:hover{text-decoration:underline!important}
 .pt{font:600 16px/1.25 Archivo,Inter,sans-serif;margin:0 0 4px}
 .sum{margin:0 0 6px;font-size:14px;line-height:1.45}
 .links{display:flex;flex-wrap:wrap;gap:12px;font-size:14px}
@@ -59,8 +60,8 @@ html{scroll-behavior:smooth}
 <main>
 <div class="bar"><input id="q" type="search" placeholder="Search projects, tasks or skills" aria-label="Search projects"><div class="filters" id="filters" role="group" aria-label="Filter by topic"></div></div>
 <div class="tbl"><table>
-<thead><tr><th class="c-shot"><span class="sr">Snapshot</span></th><th class="c-proj">Project</th><th class="c-tasks">What you'll do</th><th class="c-skill">Skills and time</th><th class="c-ment">Mentor</th><th class="c-lead">Project leads</th><th><span class="sr">Volunteer</span></th></tr></thead>
-<tbody id="rows"><tr><td colspan="7">Loading projects…</td></tr></tbody>
+<thead><tr><th class="c-shot"><span class="sr">Snapshot</span></th><th class="c-proj">Project</th><th class="c-tasks">What you'll do</th><th class="c-skill">Skills and time</th><th class="c-ment">Mentor</th><th class="c-lead">Project leads</th></tr></thead>
+<tbody id="rows"><tr><td colspan="6">Loading projects…</td></tr></tbody>
 </table></div>
 
 <section id="contribute">
@@ -101,14 +102,13 @@ function render(){
     <td class="c-skill" data-l="Skills and time"><div class="chips">${(p.skills||[]).map(x=>`<span class="chip">${esc(x)}</span>`).join('')}</div><div class="time">${p.hours?`${esc(p.hours)} h/week`:''}${p.remote?' · Remote':''}</div></td>
     <td class="c-ment" data-l="Mentor"><div class="lead">${/^https:\/\//.test(m.url||'')?`<a href="${esc(m.url)}" target="_blank" rel="noopener">${esc(m.name)}</a>`:esc(m.name||'')}${m.affiliation?`<small>${esc(m.affiliation)}</small>`:''}</div></td>
     <td class="c-lead" data-l="Project leads">${(p.leads||[]).filter(l=>l&&l.name).map(l=>`<div class="lead">${/^https:\/\//.test(l.url||'')?`<a href="${esc(l.url)}" target="_blank" rel="noopener">${esc(l.name)}</a>`:esc(l.name)}${l.affiliation?`<small>${esc(l.affiliation)}</small>`:''}</div>`).join('')||`<div class="lead"><span class="open">Open role</span><a href="project.html#${esc(p.id)}">Apply to lead</a></div>`}</td>
-    <td>${p.status==='closed'?'':`<a class="btn p" href="project.html#${esc(p.id)}">Volunteer</a>`}</td>
-  </tr>`}).join(''):'<tr><td colspan="7">No projects match.</td></tr>';
+  </tr>`}).join(''):'<tr><td colspan="6">No projects match.</td></tr>';
 }
 $('#q').addEventListener('input',render);
 function drawFilters(){const c=k=>k?projects.filter(p=>(p.tags||[]).includes(k)).length:projects.length;
  $('#filters').innerHTML=[['','All'],...Object.entries(TAGS)].map(([k,l])=>`<button type="button" data-tag="${k}" aria-pressed="${tag===k}">${l}<small>${c(k)}</small></button>`).join('')}
 $('#filters').addEventListener('click',e=>{const b=e.target.closest('button[data-tag]');if(!b)return;tag=b.dataset.tag;drawFilters();render()});
-fetch('projects.json',{cache:'no-store'}).then(r=>r.json()).then(d=>{projects=d;drawFilters();render();if(location.hash.startsWith('#p-')){const t=document.querySelector(location.hash);if(t){t.scrollIntoView();t.classList.add('hl')}}}).catch(()=>{$('#rows').innerHTML='<tr><td colspan="7">Could not load projects.</td></tr>'});
+fetch('projects.json',{cache:'no-store'}).then(r=>r.json()).then(d=>{projects=d;drawFilters();render();if(location.hash.startsWith('#p-')){const t=document.querySelector(location.hash);if(t){t.scrollIntoView();t.classList.add('hl')}}}).catch(()=>{$('#rows').innerHTML='<tr><td colspan="6">Could not load projects.</td></tr>'});
 }
 </script>
 </body></html>
