@@ -5,6 +5,9 @@ AIdoGood is an open, community-run directory of AI-for-good projects where volun
 ## Add or edit a project
 Edit `projects.json`. Each project has: `id`, `title`, `mentor` (`name`, `affiliation`, `url`), `leads` (list of the same fields; empty while open), `summary`, `tasks`, `skills`, `hours`, `remote`, `links`, `benefits`, `status` (`open` or `closed`). Commit, and the site updates in about a minute.
 
+## Project pages
+Each project has its own page (`project.html#<id>`) with its details and three starter tasks that link to the project's GitHub repo: report the most important issue on its site, vote on open issues, and open a pull request. Each project needs `site` (its live URL) and `repo` (`owner/name` on GitHub) in `projects.json`.
+
 ## Mentors
 Edit `mentors.json` (`name`, `title`, `roles`, `expertise`, `projects` as project ids, `url`). The Mentors page lists them.
 

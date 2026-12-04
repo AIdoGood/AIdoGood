@@ -68,7 +68,7 @@ function render(){
     return `<tr><td><div class="name">${u?`<a href="${esc(u)}" target="_blank" rel="noopener">${esc(m.name)}</a>`:esc(m.name)}</div><div class="sub">${esc(m.title)}</div></td>
     <td data-l="Roles">${(m.roles||[]).length?`<ul>${m.roles.map(r=>`<li>${esc(r)}</li>`).join('')}</ul>`:''}</td>
     <td data-l="Expertise"><div class="chips">${(m.expertise||[]).map(e=>`<span class="chip">${esc(e)}</span>`).join('')}</div></td>
-    <td data-l="Projects"><div class="plist">${(m.projects||[]).map(id=>`<a class="proj" href="./#p-${esc(id)}">${esc(titles[id]||id)}</a>`).join('')}</div></td></tr>`}).join(''):'<tr><td colspan="4">No mentors match.</td></tr>';
+    <td data-l="Projects"><div class="plist">${(m.projects||[]).map(id=>`<a class="proj" href="project.html#${esc(id)}">${esc(titles[id]||id)}</a>`).join('')}</div></td></tr>`}).join(''):'<tr><td colspan="4">No mentors match.</td></tr>';
 }
 $('#q').addEventListener('input',render);
 Promise.all([fetch('mentors.json',{cache:'no-store'}).then(r=>r.json()),fetch('projects.json',{cache:'no-store'}).then(r=>r.json()).catch(()=>[])])

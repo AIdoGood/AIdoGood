@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Project · AIdoGood</title>
+<meta name="description" content="An AIdoGood volunteer project: what it is, who leads it, and how to start contributing on GitHub.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@600;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#f4f6f5,#0c1414);--card:light-dark(#fff,#142020);--ink:light-dark(#13202b,#e6eeec);--mut:light-dark(#5a6a70,#9aadab);--line:light-dark(#dfe6e4,#24403e);--teal:#0f5c5a;--teal2:light-dark(#e3efed,#173332);--acc:#ff6b4a;--lnk:light-dark(#0f5c5a,#6fd1c9)}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.5 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Archivo,Inter,sans-serif;line-height:1.15;text-wrap:balance;margin:0}
+a{color:var(--lnk)}
+header{background:var(--teal);color:#fff;padding:14px max(3vw,14px) 18px}
+header .in,main,footer .in{max-width:1100px;margin:auto}
+.nav{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:10px;margin-bottom:12px}.nav a{color:#fff;text-decoration:none}.nav span{display:flex;gap:18px;font-weight:600;font-size:15px}.nav span a{opacity:.85}.nav span a:hover{opacity:1;text-decoration:underline}.brand{font:800 20px Archivo}
+.crumb{font-size:13px;opacity:.85;margin-bottom:4px}.crumb a{color:#fff}
+header h1{font-size:clamp(24px,3vw,32px)}header p{margin:6px 0 0;max-width:90ch;opacity:.92;font-size:15px}
+.hlinks{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
+.hlinks a{color:#fff;font-size:14px;font-weight:600;padding:5px 12px;border:1px solid rgba(255,255,255,.45);border-radius:999px;text-decoration:none}.hlinks a:hover{background:rgba(255,255,255,.12)}
+main{padding:14px max(3vw,14px) 28px;display:grid;grid-template-columns:minmax(0,1fr) 300px;gap:16px;align-items:start}
+@media(max-width:860px){main{grid-template-columns:1fr}}
+.box{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px 16px}
+.box+.box{margin-top:12px}
+.box h2{font-size:19px;margin-bottom:6px}
+.lbl{font-size:12px;font-weight:600;color:var(--mut);margin:10px 0 3px}.lbl:first-child{margin-top:0}
+ul{margin:0;padding-left:18px;line-height:1.4}li{margin:2px 0}
+.chips{display:flex;flex-wrap:wrap;gap:4px}.chip{font-size:12.5px;padding:2px 8px;border-radius:999px;background:var(--teal2)}
+.person{line-height:1.3}.person small{display:block;color:var(--mut);font-size:12.5px}.person+.person{margin-top:6px}
+.open{display:block;font-size:12px;font-weight:600;color:var(--acc)}
+ol.steps{list-style:none;margin:0;padding:0;counter-reset:s}
+ol.steps li{counter-increment:s;position:relative;padding:12px 0 12px 44px;border-top:1px solid var(--line);margin:0}
+ol.steps li:first-child{border-top:0;padding-top:4px}
+ol.steps li::before{content:counter(s);position:absolute;left:0;top:10px;width:30px;height:30px;border-radius:50%;background:var(--teal);color:#fff;font:700 15px/30px Archivo;text-align:center}
+ol.steps li:first-child::before{top:2px}
+ol.steps h3{font-size:16px;margin-bottom:3px}ol.steps p{margin:0 0 8px;font-size:14px}
+.btn{display:inline-flex;align-items:center;min-height:38px;padding:7px 13px;border-radius:9px;border:1px solid var(--line);background:var(--card);color:var(--ink);font:600 14px Inter,sans-serif;text-decoration:none;white-space:nowrap;margin:0 6px 4px 0}
+.btn.p{background:var(--acc);border-color:var(--acc);color:#fff}
+.btn:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+.formbox{margin-top:8px;border:1px solid var(--line);border-radius:10px;overflow:hidden}.formbox iframe{display:block;width:100%;height:1200px;border:0;background:#fff}
+.note{font-size:13px;color:var(--mut);margin:6px 0 0}
+.missing{padding:40px 0;text-align:center}
+footer{border-top:1px solid var(--line);padding:14px max(3vw,14px);font-size:14px;color:var(--mut)}
+</style></head><body>
+<header><div class="in">
+<nav class="nav"><a class="brand" href="./">AIdoGood</a><span><a href="./">Projects</a><a href="mentors.html">Mentors</a><a href="./#volunteer">Volunteer</a><a href="./#contribute">Contribute</a></span></nav>
+<div class="crumb"><a href="./">Projects</a> /</div>
+<h1 id="title">Loading project…</h1>
+<p id="summary"></p>
+<div class="hlinks" id="hlinks"></div>
+</div></header>
+
+<main id="main">
+<div>
+<section class="box">
+<h2>Start here: your first three tasks</h2>
+<p class="note" style="margin:0 0 8px">Every volunteer starts the same way. Each step happens on the project's GitHub, so your work is public and credited to you. You'll need a free GitHub account.</p>
+<ol class="steps" id="steps"></ol>
+</section>
+
+<section class="box" id="moreBox">
+<h2>More tasks on this project</h2>
+<ul id="tasks"></ul>
+</section>
+
+<section class="box" id="join">
+<h2>Tell us you've joined</h2>
+<div id="formbox"></div>
+</section>
+</div>
+
+<aside>
+<section class="box">
+<div class="lbl">Mentor</div><div id="mentor"></div>
+<div class="lbl">Project leads</div><div id="leads"></div>
+<div class="lbl">Skills</div><div class="chips" id="skills"></div>
+<div class="lbl">Time</div><div id="time"></div>
+<div class="lbl">What you'll get</div><ul id="benefits"></ul>
+</section>
+</aside>
+</main>
+
+<footer><div class="in"><a href="./">All projects</a> · Questions? <a href="https://github.com/AIdoGood/AIdoGood/issues" target="_blank" rel="noopener">Ask on GitHub</a></div></footer>
+
+<script src="config.js"></script>
+<script>
+{
+const $=s=>document.querySelector(s);
+const esc=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const ok=u=>/^https:\/\//.test(u||'');
+const cfg=window.SITE||{};
+const person=x=>`<div class="person">${ok(x.url)?`<a href="${esc(x.url)}" target="_blank" rel="noopener">${esc(x.name)}</a>`:esc(x.name)}${x.affiliation?`<small>${esc(x.affiliation)}</small>`:''}</div>`;
+const ext=(u,t,cls='btn')=>`<a class="${cls}" href="${esc(u)}" target="_blank" rel="noopener">${esc(t)}</a>`;
+let projects=[];
+
+function formSrc(title){
+  if(!ok(cfg.formUrl))return '';
+  const u=new URL(cfg.formUrl);u.searchParams.set('embedded','true');
+  if(title&&cfg.projectEntry){u.searchParams.set('usp','pp_url');u.searchParams.set(cfg.projectEntry,title)}
+  return u.toString();
+}
+function show(){
+  const id=decodeURIComponent((location.hash||'').slice(1))||new URLSearchParams(location.search).get('id')||'';
+  const p=projects.find(x=>x.id===id);
+  if(!p){$('#title').textContent='Project not found';$('#summary').innerHTML='<a href="./" style="color:#fff">See all projects</a>';$('#main').innerHTML='<p class="missing">This project isn\'t listed. <a href="./">Back to all projects</a>.</p>';return}
+  document.title=p.title+' · AIdoGood';
+  $('#title').textContent=p.title;$('#summary').textContent=p.summary||'';
+  const repo=/^[\w.-]+\/[\w.-]+$/.test(p.repo||'')?'https://github.com/'+p.repo:'';
+  const links=(p.links||[]).filter(l=>ok(l.url));
+  $('#hlinks').innerHTML=links.map(l=>`<a href="${esc(l.url)}" target="_blank" rel="noopener">${esc(l.label)}</a>`).join('');
+  const site=ok(p.site)?p.site:'';
+  const issues=repo+'/issues', newIssue=repo+'/issues/new', vote=repo+'/issues?q=is%3Aissue+is%3Aopen+sort%3Areactions-%2B1-desc', pulls=repo+'/pulls', contrib=repo+'#readme';
+  $('#steps').innerHTML=repo?`
+   <li><h3>Review the site and report its most important issue</h3>
+     <p>Use ${site?`<a href="${esc(site)}" target="_blank" rel="noopener">the project's site</a>`:'the project'} as a new user would. Note what's broken, confusing or missing, pick the <b>single most important</b> problem, and report it as a GitHub issue: what you did, what you expected, and what happened, with a screenshot if you can. Check the open issues first so you don't post a duplicate.</p>
+     ${site?ext(site,'Open the site'):''}${ext(newIssue,'Report an issue','btn p')}</li>
+   <li><h3>Review reported issues and vote on the most important</h3>
+     <p>Read the open issues. Add a 👍 reaction to the one you think matters most, and comment if you can add detail or a way to reproduce it. Issues with the most votes rise to the top.</p>
+     ${ext(vote,'Open issues, most voted first','btn p')}${ext(issues,'All open issues')}</li>
+   <li><h3>Open a pull request that fixes an issue</h3>
+     <p>Pick an open issue, ideally a highly voted one, and comment that you're working on it. Fork the repository, make the change, and open a pull request that says <code>Fixes #</code> and the issue number. The leads will review it with you.</p>
+     ${ext(pulls,'Pull requests','btn p')}${ext(contrib,'Repository and setup')}</li>`
+   :'<li><p>This project has no GitHub repository listed yet.</p></li>';
+  const t=p.tasks||[];$('#moreBox').hidden=!t.length;$('#tasks').innerHTML=t.map(x=>`<li>${esc(x)}</li>`).join('');
+  $('#mentor').innerHTML=p.mentor&&p.mentor.name?person(p.mentor):'—';
+  const L=(p.leads||[]).filter(l=>l&&l.name);
+  $('#leads').innerHTML=L.length?L.map(person).join(''):'<span class="open">Open role</span>Interested? Say so in the form below.';
+  $('#skills').innerHTML=(p.skills||[]).map(x=>`<span class="chip">${esc(x)}</span>`).join('');
+  $('#time').textContent=[p.hours?p.hours+' h/week':'',p.remote?'Remote':''].filter(Boolean).join(' · ');
+  $('#benefits').innerHTML=(p.benefits||[]).map(x=>`<li>${esc(x)}</li>`).join('');
+  const src=formSrc(p.title);
+  $('#formbox').innerHTML=src?`<iframe src="${esc(src)}" title="Volunteer form for ${esc(p.title)}" loading="lazy">Loading…</iframe>`:
+   `<p style="margin:0">The volunteer form opens soon. You don't need to wait: start with task 1 above. Your GitHub issues and pull requests are how the leads get to know your work.</p>`;
+}
+fetch('projects.json',{cache:'no-store'}).then(r=>r.json()).then(d=>{projects=d;show()}).catch(()=>{$('#title').textContent='Could not load the project'});
+addEventListener('hashchange',show);
+}
+</script>
+</body></html>

@@ -64,7 +64,7 @@ html{scroll-behavior:smooth}
 
 <section id="volunteer">
 <h2>Volunteer</h2>
-<p id="chosen" style="margin:6px 0 0">Choose a project above, or fill in the form and tell us which one interests you.</p>
+<p id="chosen" style="margin:6px 0 0">Pick a project above to see its page and your first three tasks. You can also tell us about yourself here.</p>
 <div class="formbox" id="formbox"></div>
 </section>
 
@@ -98,7 +98,7 @@ function formSrc(title){
 }
 function showForm(title){
   const src=formSrc(title);
-  $('#chosen').innerHTML=title?`Volunteering for <b>${esc(title)}</b>.`:'Choose a project above, or fill in the form and tell us which one interests you.';
+  $('#chosen').innerHTML=title?`Volunteering for <b>${esc(title)}</b>.`:'Pick a project above to see its page and your first three tasks. You can also tell us about yourself here.';
   $('#formbox').innerHTML=src?`<iframe src="${esc(src)}" title="Volunteer form" loading="lazy">Loading…</iframe>`:
     `<div class="soon"><h3>Volunteer applications open soon</h3><p>The volunteer form is coming shortly. Please check back soon. Questions? <a href="${esc(contact)}" target="_blank" rel="noopener">Ask on GitHub</a>.</p></div>`;
 }
@@ -108,15 +108,15 @@ function render(){
   $('#sOpen').textContent=projects.filter(p=>p.status!=='closed').length;
   const L=l=>/^https:\/\//.test(l.url||'');
   $('#rows').innerHTML=list.length?list.map(p=>{const m=p.mentor||{};return `<tr id="p-${esc(p.id)}" class="${p.status==='closed'?'closed':''}">
-    <td class="c-proj"><h3 class="pt">${esc(p.title)}${p.status==='closed'?'<span class="tag">Closed</span>':''}</h3>
+    <td class="c-proj"><h3 class="pt"><a href="project.html#${esc(p.id)}" style="color:inherit;text-decoration:none">${esc(p.title)}</a>${p.status==='closed'?'<span class="tag">Closed</span>':''}</h3>
       <p class="sum">${esc(p.summary)}</p>
       ${(p.links||[]).filter(L).length?`<div class="links">${p.links.filter(L).map(l=>`<a href="${esc(l.url)}" target="_blank" rel="noopener">${esc(l.label)}</a>`).join('')}</div>`:''}
       ${(p.benefits||[]).length?`<details><summary>What you'll get</summary><ul>${p.benefits.map(t=>`<li>${esc(t)}</li>`).join('')}</ul></details>`:''}</td>
     <td class="c-tasks" data-l="What you'll do">${(p.tasks||[]).length?`<ul>${p.tasks.map(t=>`<li>${esc(t)}</li>`).join('')}</ul>`:''}</td>
     <td data-l="Skills and time"><div class="chips">${(p.skills||[]).map(x=>`<span class="chip">${esc(x)}</span>`).join('')}</div><div class="time">${p.hours?`${esc(p.hours)} h/week`:''}${p.remote?' · Remote':''}</div></td>
     <td class="c-ment" data-l="Mentor"><div class="lead">${/^https:\/\//.test(m.url||'')?`<a href="${esc(m.url)}" target="_blank" rel="noopener">${esc(m.name)}</a>`:esc(m.name||'')}${m.affiliation?`<small>${esc(m.affiliation)}</small>`:''}</div></td>
-    <td class="c-lead" data-l="Project leads">${(p.leads||[]).filter(l=>l&&l.name).map(l=>`<div class="lead">${/^https:\/\//.test(l.url||'')?`<a href="${esc(l.url)}" target="_blank" rel="noopener">${esc(l.name)}</a>`:esc(l.name)}${l.affiliation?`<small>${esc(l.affiliation)}</small>`:''}</div>`).join('')||`<div class="lead"><span class="open">Open role</span><a href="#volunteer" data-title="${esc(p.title)} (project lead)">Apply to lead</a></div>`}</td>
-    <td>${p.status==='closed'?'':`<a class="btn p" href="#volunteer" data-title="${esc(p.title)}">Volunteer</a>`}</td>
+    <td class="c-lead" data-l="Project leads">${(p.leads||[]).filter(l=>l&&l.name).map(l=>`<div class="lead">${/^https:\/\//.test(l.url||'')?`<a href="${esc(l.url)}" target="_blank" rel="noopener">${esc(l.name)}</a>`:esc(l.name)}${l.affiliation?`<small>${esc(l.affiliation)}</small>`:''}</div>`).join('')||`<div class="lead"><span class="open">Open role</span><a href="project.html#${esc(p.id)}">Apply to lead</a></div>`}</td>
+    <td>${p.status==='closed'?'':`<a class="btn p" href="project.html#${esc(p.id)}">Volunteer</a>`}</td>
   </tr>`}).join(''):'<tr><td colspan="6">No projects match.</td></tr>';
 }
 document.addEventListener('click',e=>{const a=e.target.closest('a[data-title]');if(a)showForm(a.dataset.title)});
