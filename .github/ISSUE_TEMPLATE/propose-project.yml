@@ -1,45 +1,71 @@
 name: Propose a project
 description: List an AI-for-good project that volunteers can join.
 title: "[Project] "
-labels: ["new project"]
+labels:
+  - new project
 body:
   - type: markdown
     attributes:
-      value: Thanks for adding a project to AIdoGood. A maintainer will review it and add it to the site. This issue is public, so please don't include email addresses or phone numbers.
+      value: "Thanks for adding a project to AIdoGood. A maintainer will review it and add it to the site. This issue is public, so please don't include email addresses or phone numbers."
   - type: input
     id: title
-    attributes: {label: Project title}
-    validations: {required: true}
+    attributes:
+      label: Project title
+    validations:
+      required: true
   - type: textarea
     id: summary
-    attributes: {label: Summary, description: Two or three sentences on what the project does and why it matters.}
-    validations: {required: true}
+    attributes:
+      label: Summary
+      description: "Two or three sentences on what the project does and why it matters."
+    validations:
+      required: true
   - type: textarea
     id: tasks
-    attributes: {label: What volunteers will do, description: One task per line.}
-    validations: {required: true}
+    attributes:
+      label: What volunteers will do
+      description: "One task per line. List testing, checking and fixing first, and adding new things last."
+    validations:
+      required: true
   - type: input
     id: skills
-    attributes: {label: Skills, description: Comma-separated, e.g. Python, data cleaning, UX design}
+    attributes:
+      label: Skills
+      description: "Comma-separated, for example: Python, data cleaning, UX design."
   - type: input
     id: hours
-    attributes: {label: Hours per week, placeholder: "5–10"}
+    attributes:
+      label: Hours per week
+      placeholder: "5–10"
   - type: input
-    id: links
-    attributes: {label: Links, description: Live site, GitHub repo or paper (https only)}
+    id: site
+    attributes:
+      label: Live site
+      description: "The project's public site (https)."
+  - type: input
+    id: repo
+    attributes:
+      label: GitHub repository
+      description: "Where volunteers report issues and send pull requests (https://github.com/owner/name)."
+    validations:
+      required: true
   - type: input
     id: mentor
-    attributes: {label: Mentor name and affiliation}
-    validations: {required: true}
+    attributes:
+      label: Mentor name and affiliation
+    validations:
+      required: true
   - type: input
     id: mentor_url
-    attributes: {label: Mentor profile link, description: LinkedIn, lab or personal page}
+    attributes:
+      label: Mentor profile link
+      description: "LinkedIn, lab or personal page (https)."
   - type: checkboxes
     id: agree
     attributes:
       label: Commitments
       options:
-        - label: The project's outputs will be open (open-source code, open data or open-access writing) where possible.
+        - label: "The project's outputs will be open (open-source code, open data or open-access writing) where possible."
           required: true
         - label: I will follow the AIdoGood code of conduct.
           required: true
