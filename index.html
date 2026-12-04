@@ -55,7 +55,7 @@ html{scroll-behavior:smooth}
 <nav class="nav"><a class="brand" href="./">AIdoGood</a><span><a href="./">Projects</a><a href="volunteers.html">Volunteers</a><a href="mentors.html">Mentors</a></span></nav>
 <h1>Volunteer on AI projects that do good</h1>
 <p>AIdoGood is an open, community-run directory of AI-for-good projects in health, science and open data. Anyone can volunteer, and any researcher can list a project or join as a mentor.</p>
-<div class="stats"><span><b id="sOpen">–</b>open projects</span></div>
+
 </div></header>
 
 <main>
@@ -91,7 +91,6 @@ const contact=/^https:\/\//.test(cfg.contactUrl||'')?cfg.contactUrl:'https://git
 function render(){
   const q=$('#q').value.trim().toLowerCase();
   const list=projects.filter(p=>(!tag||(p.tags||[]).includes(tag))&&(!skill||(p.skills||[]).includes(skill))).filter(p=>!q||[p.title,p.summary,(p.skills||[]).join(' '),(p.tasks||[]).join(' '),(p.tags||[]).map(x=>TAGS[x]).join(' ')].join(' ').toLowerCase().includes(q));
-  $('#sOpen').textContent=projects.filter(p=>p.status!=='closed').length;
   const L=l=>/^https:\/\//.test(l.url||'');
   $('#rows').innerHTML=list.length?list.map(p=>{const m=p.mentor||{};return `<tr id="p-${esc(p.id)}" class="${p.status==='closed'?'closed':''}">
     <td class="c-shot">${/^img\/[\w-]+\.webp$/.test(p.snapshot||'')?`<a class="shot" href="project.html#${esc(p.id)}"><img src="${esc(p.snapshot)}" alt="Screenshot of ${esc(p.title)}" loading="lazy" width="480" height="300"></a>`:''}</td>
