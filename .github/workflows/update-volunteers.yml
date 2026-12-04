@@ -1,0 +1,36 @@
+name: Update volunteers
+on:
+  schedule:
+    # GitHub cron runs in UTC. 12:00 UTC is 8 AM in New York during daylight time and
+    # 13:00 UTC is 8 AM during standard time; the check below keeps one run per day.
+    - cron: "0 12 * * *"
+    - cron: "0 13 * * *"
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Run once a day, from 8 AM New York time
+        id: gate
+        run: |
+          today=$(TZ=America/New_York date +%F); hour=$(TZ=America/New_York date +%H)
+          asof=$(python3 -c "import json;print(json.load(open('volunteers.json')).get('asOf',''))")
+          if [ "${{ github.event_name }}" = "schedule" ] && { [ "$hour" -lt 8 ] || [ "$asof" = "$today" ]; }; then
+            echo "run=no" >> "$GITHUB_OUTPUT"; else echo "run=yes" >> "$GITHUB_OUTPUT"; fi
+      - if: steps.gate.outputs.run == 'yes'
+        run: python3 scripts/update_volunteers.py
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          TZ: America/New_York
+      - name: Commit if changed
+        if: steps.gate.outputs.run == 'yes'
+        run: |
+          if git diff --quiet volunteers.json; then echo "No changes"; exit 0; fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add volunteers.json
+          git commit -m "Update volunteers from GitHub activity"
+          git push

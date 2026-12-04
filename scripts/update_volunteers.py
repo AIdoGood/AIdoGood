@@ -1,0 +1,129 @@
+"""Refresh volunteers.json from each project's public GitHub activity.
+
+For every project in projects.json that has a repo, counts each person's
+commits, issues and pull requests, and their first and last activity dates.
+Names, affiliations and profile links already in volunteers.json are kept;
+new contributors are added with their GitHub name. Leads, mentors and bots
+listed in EXCLUDE are skipped. Run: python scripts/update_volunteers.py
+"""
+import datetime as dt
+import json
+import os
+import sys
+import time
+import urllib.error
+import urllib.request
+
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+API = "https://api.github.com"
+TOKEN = os.environ.get("GITHUB_TOKEN", "")
+# project leads, mentors, maintainers' AI agents and bots: not listed as volunteers
+EXCLUDE = {
+    "moqri", "claude", "sarudak", "marcbal77", "rey-zafarnejad", "abdullah-al-bashit",
+    "github-actions[bot]", "dependabot[bot]", "copilot", "web-flow",
+}
+APPLICATIONS = ("[Lead application]", "[Mentor]", "[Project]")
+
+
+def get(path):
+    """GET an API path, following pagination. Returns a list (or dict)."""
+    url, out = f"{API}/{path}", []
+    while url:
+        req = urllib.request.Request(url, headers={"Accept": "application/vnd.github+json",
+                                                   "User-Agent": "aidogood-volunteers"})
+        if TOKEN:
+            req.add_header("Authorization", f"Bearer {TOKEN}")
+        for attempt in range(3):
+            try:
+                with urllib.request.urlopen(req, timeout=60) as r:
+                    data = json.load(r)
+                    link = r.headers.get("Link", "")
+                break
+            except urllib.error.HTTPError as e:
+                if e.code in (403, 429, 502, 503) and attempt < 2:
+                    time.sleep(10 * (attempt + 1))
+                    continue
+                raise
+        if not isinstance(data, list):
+            return data
+        out += data
+        url = next((p.split(";")[0].strip()[1:-1] for p in link.split(",") if 'rel="next"' in p), None)
+    return out
+
+
+def main():
+    projects = json.load(open(os.path.join(ROOT, "projects.json")))
+    path = os.path.join(ROOT, "volunteers.json")
+    data = json.load(open(path))
+    vols = data["volunteers"]
+    # (login, project) -> entry; aliases let one person use several logins
+    index = {}
+    for v in vols:
+        for login in [v.get("github")] + v.get("aliases", []):
+            if login:
+                index[(login.lower(), v["project"])] = v
+    stats = {}  # (entry-key) -> counts
+
+    def bump(login, project, kind, date):
+        if not login or login.lower() in EXCLUDE or login.endswith("[bot]"):
+            return
+        key = (login.lower(), project)
+        s = stats.setdefault(key, {"login": login, "project": project, "commits": 0,
+                                   "issues": 0, "prs": 0, "dates": []})
+        if kind:
+            s[kind] += 1
+        s["dates"].append(date[:10])
+
+    for p in projects:
+        repo = p.get("repo")
+        if not repo:
+            continue
+        try:
+            for c in get(f"repos/{repo}/commits?per_page=100"):
+                login = (c.get("author") or {}).get("login")
+                bump(login, p["id"], "commits", c["commit"]["author"]["date"])
+            for i in get(f"repos/{repo}/issues?state=all&per_page=100"):
+                if i["title"].startswith(APPLICATIONS):
+                    continue  # applications to lead or mentor are not contributions
+                bump(i["user"]["login"], p["id"], "prs" if i.get("pull_request") else "issues", i["created_at"])
+        except urllib.error.HTTPError as e:
+            print(f"skip {repo}: HTTP {e.code}", file=sys.stderr)
+            continue
+
+    added = 0
+    merged = {}
+    for key, s in stats.items():
+        v = index.get(key)
+        if v is None:
+            try:
+                u = get(f"users/{s['login']}")
+                name = u.get("name") or s["login"]
+            except urllib.error.HTTPError:
+                name = s["login"]
+            v = {"name": name, "affiliation": "GitHub contributor", "url": "", "github": s["login"],
+                 "project": s["project"], "commits": 0}
+            vols.append(v)
+            index[key] = v
+            added += 1
+        m = merged.setdefault(id(v), {"v": v, "commits": 0, "issues": 0, "prs": 0, "dates": []})
+        for k in ("commits", "issues", "prs"):
+            m[k] += s[k]
+        m["dates"] += s["dates"]
+
+    for m in merged.values():
+        v = m["v"]
+        # keep a higher hand-checked commit count (commits under unmatched emails)
+        v["commits"] = max(v.get("commits") or 0, m["commits"])
+        v["issues"], v["prs"] = m["issues"], m["prs"]
+        d = sorted(m["dates"] + [x for x in (v.get("first"), v.get("last")) if x])
+        if d:
+            v["first"], v["last"] = d[0], d[-1]
+
+    data["asOf"] = dt.date.today().isoformat()
+    json.dump(data, open(path, "w"), indent=1, ensure_ascii=False)
+    open(path, "a").write("\n")
+    print(f"{len(vols)} volunteer rows, {added} new")
+
+
+if __name__ == "__main__":
+    main()
