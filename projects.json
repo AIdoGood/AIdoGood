@@ -115,20 +115,19 @@
   {
     "id": "aidogood-platform",
     "title": "Build the AIdoGood volunteer–mentor platform",
-    "summary": "AIdoGood connects volunteers with mentors on open AI-for-good projects in health and science. Hundreds of people from over 40 countries answered our first call. Help turn this site into a real open-source platform that matches each volunteer with the right project and mentor, and shows the impact of their work.",
+    "summary": "AIdoGood is an open, community-run directory of AI-for-good projects in health and science. Hundreds of people from over 40 countries answered our first call. Help make this site clear, reliable and easy to contribute to.",
     "tasks": [
       "Test the site on phones, browsers and screen readers, and report problems",
+      "Check project details, links and volunteer counts for errors",
       "Improve accessibility, mobile design and translations",
       "Write onboarding guides and starter issues",
-      "Build a dashboard for reviewing applicants",
-      "Add new features: mentor-posted projects and volunteer matching"
+      "Add new features that help volunteers find and start on projects"
     ],
     "skills": [
       "JavaScript",
       "HTML / CSS",
       "GitHub",
       "UX design",
-      "LLMs / NLP",
       "Writing",
       "Community building"
     ],
