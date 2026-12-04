@@ -39,14 +39,14 @@ footer{border-top:1px solid var(--line);padding:14px max(3vw,14px);font-size:14p
 <header><div class="in">
 <nav class="nav"><a class="brand" href="./">AIdoGood</a><span><a href="./">Projects</a><a href="volunteers.html" aria-current="page">Volunteers</a><a href="mentors.html">Mentors</a></span></nav>
 <h1>Volunteers</h1>
-<p>The people building AIdoGood projects, ranked by their public contributions on GitHub. Want to be on this list? <a href="./" style="color:#fff">Pick a project</a> and follow the four steps on its page.</p>
+<p>The people building AIdoGood projects, sorted by their most recent contribution on GitHub. Want to be on this list? <a href="./" style="color:#fff">Pick a project</a> and follow the four steps on its page.</p>
 <div class="stats" id="stats"></div>
 </div></header>
 
 <main>
 <div class="bar"><input id="q" type="search" placeholder="Search volunteers" aria-label="Search volunteers"><select id="proj" aria-label="Filter by project"><option value="">All projects</option></select></div>
 <div class="tbl"><table>
-<thead><tr><th class="rk">#</th><th>Volunteer</th><th>Project</th><th>Commits</th><th>Active</th><th>Profiles</th></tr></thead>
+<thead><tr><th class="rk">#</th><th>Volunteer</th><th>Project</th><th>Contributions</th><th>Last active</th><th>Profiles</th></tr></thead>
 <tbody id="rows"><tr><td colspan="6">Loading volunteers…</td></tr></tbody>
 </table></div>
 <p class="note" id="note"></p>
@@ -59,7 +59,7 @@ footer{border-top:1px solid var(--line);padding:14px max(3vw,14px);font-size:14p
 const $=s=>document.querySelector(s);
 const esc=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const ok=u=>/^https:\/\//.test(u||'');
-const fmt=d=>{if(!d)return '';const [y,m]=d.split('-');return new Date(+y,+m-1,1).toLocaleDateString('en-US',{month:'short',year:'numeric'})};
+const fmt=d=>{if(!d)return '';const [y,m,dd]=d.split('-');return new Date(+y,+m-1,+dd||1).toLocaleDateString('en-US',dd?{month:'short',day:'numeric',year:'numeric'}:{month:'short',year:'numeric'})};
 let vols=[],titles={},repos={},asOf='';
 function render(){
   const q=$('#q').value.trim().toLowerCase(),pf=$('#proj').value;
@@ -68,23 +68,25 @@ function render(){
   $('#rows').innerHTML=list.length?list.map((v,i)=>{
     const prof=[ok(v.url)?`<a class="chip" href="${esc(v.url)}" target="_blank" rel="noopener">Profile</a>`:'',/^[\w-]+$/.test(v.github||'')?`<a class="chip" href="https://github.com/${esc(v.github)}" target="_blank" rel="noopener">GitHub</a>`:''].join(' ');
     const repo=repos[v.project];
-    const commits=v.commits?`<a href="${esc(repo&&v.github?`https://github.com/${repo}/commits?author=${v.github}`:repo?`https://github.com/${repo}/graphs/contributors`:'#')}" target="_blank" rel="noopener" style="color:inherit;text-decoration:none"><div class="meter"><span><i style="width:${Math.max(2,Math.round(100*v.commits/max))}%"></i></span><b>${v.commits}</b></div></a>`:'<span class="muted">Non-code</span>';
+    const ip=[v.issues?`${v.issues} issue${v.issues>1?'s':''}`:'',v.prs?`${v.prs} PR${v.prs>1?'s':''}`:''].filter(Boolean).join(' · ');
+    const ipl=ip&&repo&&v.github?`<small><a href="https://github.com/${esc(repo)}/issues?q=author%3A${esc(v.github)}" target="_blank" rel="noopener">${ip}</a></small>`:ip?`<small>${ip}</small>`:'';
+    const commits=v.commits?`<a href="${esc(repo&&v.github?`https://github.com/${repo}/commits?author=${v.github}`:repo?`https://github.com/${repo}/graphs/contributors`:'#')}" target="_blank" rel="noopener" style="color:inherit;text-decoration:none"><div class="meter"><span><i style="width:${Math.max(2,Math.round(100*v.commits/max))}%"></i></span><b>${v.commits}</b></div></a>${ipl}`:ipl?ipl.replace('<small>','<span>').replace('</small>','</span>'):'<span class="muted">Non-code</span>';
     return `<tr><td class="rk">${i+1}</td>
      <td class="nm">${esc(v.name)}${v.affiliation?`<small>${esc(v.affiliation)}</small>`:''}</td>
      <td data-l="Project"><a href="project.html#${esc(v.project)}">${esc(titles[v.project]||v.project)}</a></td>
-     <td data-l="Commits">${commits}</td>
-     <td data-l="Active" class="nw">${v.first?(fmt(v.first)===fmt(v.last)?fmt(v.first):`${fmt(v.first)} – ${fmt(v.last)}`):'<span class="muted">—</span>'}</td>
+     <td data-l="Contributions">${commits}</td>
+     <td data-l="Last active" class="nw">${v.last?fmt(v.last):'<span class="muted">—</span>'}</td>
      <td data-l="Profiles">${prof||'<span class="muted">—</span>'}</td></tr>`}).join(''):'<tr><td colspan="6">No volunteers match.</td></tr>';
 }
 Promise.all([fetch('volunteers.json',{cache:'no-store'}).then(r=>r.json()),fetch('projects.json',{cache:'no-store'}).then(r=>r.json()).catch(()=>[])])
  .then(([v,p])=>{
-   vols=(v.volunteers||v).slice().sort((a,b)=>(b.commits||0)-(a.commits||0)||a.name.localeCompare(b.name));asOf=v.asOf||'';
+   vols=(v.volunteers||v).slice().sort((a,b)=>(b.last||'').localeCompare(a.last||'')||((b.commits||0)+(b.issues||0)+(b.prs||0))-((a.commits||0)+(a.issues||0)+(a.prs||0))||a.name.localeCompare(b.name));asOf=v.asOf||'';
    p.forEach(x=>{titles[x.id]=x.title;repos[x.id]=x.repo});
-   const used=[...new Set(vols.map(x=>x.project))];
+   const used=[...new Set(vols.map(x=>x.project))];const people=new Set(vols.map(x=>x.github||x.name)).size;
    $('#proj').insertAdjacentHTML('beforeend',used.map(id=>`<option value="${esc(id)}">${esc(titles[id]||id)}</option>`).join(''));
    const total=vols.reduce((s,x)=>s+(x.commits||0),0);
-   $('#stats').innerHTML=`<span><b>${vols.length}</b>volunteers</span><span><b>${total.toLocaleString()}</b>commits</span><span><b>${used.length}</b>project${used.length>1?'s':''}</span>`;
-   $('#note').textContent=`Commits are counted from each project's public GitHub history${asOf?` as of ${asOf}`:''}. "Non-code" means the person is credited by the project but has no commits under a name or email we could match; their work may be in data, testing, writing or review.`;
+   $('#stats').innerHTML=`<span><b>${people}</b>volunteers</span><span><b>${total.toLocaleString()}</b>commits</span><span><b>${used.length}</b>project${used.length>1?'s':''}</span>`;
+   $('#note').textContent=`Contributions (commits, issues and pull requests) are counted from each project's public GitHub history${asOf?` as of ${asOf}`:''}, sorted by the most recent. Project leads and mentors are listed on their project pages. "Non-code" means the person is credited by the project but has no commits under a name or email we could match; their work may be in data, testing, writing or review.`;
    render()})
  .catch(()=>{$('#rows').innerHTML='<tr><td colspan="6">Could not load volunteers.</td></tr>'});
 $('#q').addEventListener('input',render);$('#proj').addEventListener('change',render);

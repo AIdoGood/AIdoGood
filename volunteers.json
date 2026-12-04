@@ -1,435 +1,507 @@
 {
-  "asOf": "December 3, 2026",
-  "volunteers": [
-    {
-      "name": "Chancen Law",
-      "affiliation": "Harvard University",
-      "url": "https://www.linkedin.com/in/chancenlaw/",
-      "github": "chlaw27",
-      "project": "biolearn",
-      "commits": 70,
-      "first": "2024-08-11",
-      "last": "2025-11-15"
-    },
-    {
-      "name": "czc3700",
-      "affiliation": "GitHub contributor",
-      "url": "",
-      "github": "mtc1386",
-      "project": "biolearn",
-      "commits": 32,
-      "first": "2024-06-19",
-      "last": "2025-02-10"
-    },
-    {
-      "name": "Albert Ying",
-      "affiliation": "Harvard University",
-      "url": "https://scholar.google.com/citations?user=JS7AdkcAAAAJ",
-      "github": "albert-ying",
-      "project": "biolearn",
-      "commits": 12,
-      "first": "2023-06-25",
-      "last": "2024-12-19"
-    },
-    {
-      "name": "Antonino Libarnes",
-      "affiliation": "Harvard University",
-      "url": "https://www.linkedin.com/in/anjolib/",
-      "github": "anjolib",
-      "project": "biolearn",
-      "commits": 11,
-      "first": "2025-03-04",
-      "last": "2025-08-22"
-    },
-    {
-      "name": "Martin Perez-Guevara",
-      "affiliation": "Machine Learning Engineer",
-      "url": "https://www.linkedin.com/in/martin-perez-guevara/",
-      "github": "MartinPerez",
-      "project": "biolearn",
-      "commits": 9,
-      "first": "2023-06-15",
-      "last": "2023-06-27"
-    },
-    {
-      "name": "lankabelgezogen",
-      "affiliation": "GitHub contributor (TUM)",
-      "url": "",
-      "github": "lankabelgezogen",
-      "project": "biolearn",
-      "commits": 6,
-      "first": "2025-10-14",
-      "last": "2025-11-11"
-    },
-    {
-      "name": "Alexis Musaelyan-Blackmon",
-      "affiliation": "Harvard University",
-      "url": "https://www.linkedin.com/in/alexis-musaelyan-blackmon/",
-      "github": "alexiszxcv",
-      "project": "biolearn",
-      "commits": 5,
-      "first": "2025-03-03",
-      "last": "2025-11-15"
-    },
-    {
-      "name": "Robin Grolaux",
-      "affiliation": "GitHub contributor",
-      "url": "",
-      "github": "fishrscale",
-      "project": "biolearn",
-      "commits": 5,
-      "first": "2024-10-28",
-      "last": "2024-12-05"
-    },
-    {
-      "name": "Alec Eames",
-      "affiliation": "Harvard University",
-      "url": "https://www.linkedin.com/in/alec-eames-589a3917a/",
-      "github": "aleceames",
-      "project": "biolearn",
-      "commits": 4,
-      "first": "2024-03-25",
-      "last": "2024-03-26"
-    },
-    {
-      "name": "Jerome Salignon",
-      "affiliation": "GitHub contributor",
-      "url": "",
-      "github": "jsalignon",
-      "project": "biolearn",
-      "commits": 4,
-      "first": "2025-08-11",
-      "last": "2025-08-13"
-    },
-    {
-      "name": "Israel Afangideh",
-      "affiliation": "GitHub contributor",
-      "url": "",
-      "github": "IsraelAfangideh",
-      "project": "biolearn",
-      "commits": 3,
-      "first": "2026-06-25",
-      "last": "2026-07-11"
-    },
-    {
-      "name": "Austin Argentieri",
-      "affiliation": "GitHub contributor",
-      "url": "",
-      "github": "miargentieri",
-      "project": "biolearn",
-      "commits": 2,
-      "first": "2025-06-03",
-      "last": "2025-06-03"
-    },
-    {
-      "name": "nicolai",
-      "affiliation": "GitHub contributor",
-      "url": "",
-      "github": "NicolaiKilian",
-      "project": "biolearn",
-      "commits": 2,
-      "first": "2025-12-31",
-      "last": "2026-02-16"
-    },
-    {
-      "name": "Andy Reagan",
-      "affiliation": "GitHub contributor",
-      "url": "",
-      "github": "andyreagan",
-      "project": "biolearn",
-      "commits": 1,
-      "first": "2026-03-26",
-      "last": "2026-03-26"
-    },
-    {
-      "name": "Dayoon Kwon",
-      "affiliation": "University of California",
-      "url": "https://scholar.google.com/citations?user=5L9djqsAAAAJ",
-      "github": "",
-      "project": "biolearn",
-      "commits": 0,
-      "first": "",
-      "last": ""
-    },
-    {
-      "name": "Nureldin Mohamed",
-      "affiliation": "Harvard University",
-      "url": "https://www.linkedin.com/in/nureldin-m-19738625b/",
-      "github": "",
-      "project": "biolearn",
-      "commits": 0,
-      "first": "",
-      "last": ""
-    },
-    {
-      "name": "Yasamin Jodat",
-      "affiliation": "Ginkgo Bioworks",
-      "url": "https://www.linkedin.com/in/yasamin-jodat/",
-      "github": "",
-      "project": "biolearn",
-      "commits": 0,
-      "first": "",
-      "last": ""
-    },
-    {
-      "name": "Aneesh Mazumder",
-      "affiliation": "Harvard University",
-      "url": "https://www.linkedin.com/in/aneesh-mazumder/",
-      "github": "",
-      "project": "biolearn",
-      "commits": 0,
-      "first": "",
-      "last": ""
-    },
-    {
-      "name": "Ben Busby",
-      "affiliation": "Undiagnosed-1 hackathon, 2019",
-      "url": "",
-      "github": "DCGenomics",
-      "project": "undiagnosed-1",
-      "commits": 25,
-      "first": "2019-06-08",
-      "last": "2019-06-09"
-    },
-    {
-      "name": "Orion Buske",
-      "affiliation": "Undiagnosed-1 hackathon, 2019",
-      "url": "",
-      "github": "buske",
-      "project": "undiagnosed-1",
-      "commits": 19,
-      "first": "2019-06-09",
-      "last": "2019-06-10"
-    },
-    {
-      "name": "Gunjan Baid",
-      "affiliation": "Undiagnosed-1 hackathon, 2019",
-      "url": "",
-      "github": "gunjanbaid",
-      "project": "undiagnosed-1",
-      "commits": 17,
-      "first": "2019-06-09",
-      "last": "2019-06-09"
-    },
-    {
-      "name": "Lakshmi Arbatti",
-      "affiliation": "Undiagnosed-1 hackathon, 2019",
-      "url": "",
-      "github": "lakarbatti",
-      "project": "undiagnosed-1",
-      "commits": 9,
-      "first": "2019-06-09",
-      "last": "2019-06-11"
-    },
-    {
-      "name": "Alivia Blount",
-      "affiliation": "Undiagnosed-1 hackathon, 2019",
-      "url": "",
-      "github": "amblount",
-      "project": "undiagnosed-1",
-      "commits": 7,
-      "first": "2019-06-09",
-      "last": "2019-06-09"
-    },
-    {
-      "name": "SreeV",
-      "affiliation": "Undiagnosed-1 hackathon, 2019",
-      "url": "",
-      "github": "sreev",
-      "project": "undiagnosed-1",
-      "commits": 7,
-      "first": "2019-06-09",
-      "last": "2019-06-09"
-    },
-    {
-      "name": "Nitin Pasumarthy",
-      "affiliation": "Undiagnosed-1 hackathon, 2019",
-      "url": "",
-      "github": "Nithanaroy",
-      "project": "undiagnosed-1",
-      "commits": 7,
-      "first": "2019-06-09",
-      "last": "2019-06-11"
-    },
-    {
-      "name": "Jordan Wilheim",
-      "affiliation": "Undiagnosed-1 hackathon, 2019",
-      "url": "",
-      "github": "jordwil",
-      "project": "undiagnosed-1",
-      "commits": 7,
-      "first": "2019-06-09",
-      "last": "2019-06-09"
-    },
-    {
-      "name": "mmoss609",
-      "affiliation": "Undiagnosed-1 hackathon, 2019",
-      "url": "",
-      "github": "mmoss609",
-      "project": "undiagnosed-1",
-      "commits": 6,
-      "first": "2019-06-09",
-      "last": "2019-06-09"
-    },
-    {
-      "name": "r0b0tsp1k3",
-      "affiliation": "Undiagnosed-1 hackathon, 2019",
-      "url": "",
-      "github": "r0b0tsp1k3",
-      "project": "undiagnosed-1",
-      "commits": 5,
-      "first": "2019-06-09",
-      "last": "2019-06-09"
-    },
-    {
-      "name": "Rene Lopez",
-      "affiliation": "Undiagnosed-1 hackathon, 2019",
-      "url": "",
-      "github": "rlopez765",
-      "project": "undiagnosed-1",
-      "commits": 5,
-      "first": "2019-06-09",
-      "last": "2019-06-10"
-    },
-    {
-      "name": "zhewa",
-      "affiliation": "Undiagnosed-1 hackathon, 2019",
-      "url": "",
-      "github": "zhewa",
-      "project": "undiagnosed-1",
-      "commits": 3,
-      "first": "2019-06-09",
-      "last": "2019-06-09"
-    },
-    {
-      "name": "Andrew Sharo",
-      "affiliation": "Undiagnosed-1 hackathon, 2019",
-      "url": "",
-      "github": "andrewSharo",
-      "project": "undiagnosed-1",
-      "commits": 3,
-      "first": "2019-06-09",
-      "last": "2019-06-09"
-    },
-    {
-      "name": "Masha",
-      "affiliation": "Undiagnosed-1 hackathon, 2019",
-      "url": "",
-      "github": "MashaAseeva",
-      "project": "undiagnosed-1",
-      "commits": 3,
-      "first": "2019-06-09",
-      "last": "2019-06-09"
-    },
-    {
-      "name": "Lydia",
-      "affiliation": "Undiagnosed-1 hackathon, 2019",
-      "url": "",
-      "github": "xxu26",
-      "project": "undiagnosed-1",
-      "commits": 3,
-      "first": "2019-06-09",
-      "last": "2019-06-11"
-    },
-    {
-      "name": "Eugene Klyshko",
-      "affiliation": "Undiagnosed-1 hackathon, 2019",
-      "url": "",
-      "github": "klyshko",
-      "project": "undiagnosed-1",
-      "commits": 3,
-      "first": "2019-06-09",
-      "last": "2019-06-09"
-    },
-    {
-      "name": "manasa-surakala",
-      "affiliation": "Undiagnosed-1 hackathon, 2019",
-      "url": "",
-      "github": "manasa-surakala",
-      "project": "undiagnosed-1",
-      "commits": 2,
-      "first": "2019-06-10",
-      "last": "2019-06-10"
-    },
-    {
-      "name": "Rilson",
-      "affiliation": "Undiagnosed-1 hackathon, 2019",
-      "url": "",
-      "github": "",
-      "project": "undiagnosed-1",
-      "commits": 2,
-      "first": "2019-06-09",
-      "last": "2019-06-09"
-    },
-    {
-      "name": "Arkarachai Fungtammasan",
-      "affiliation": "Undiagnosed-1 hackathon, 2019",
-      "url": "",
-      "github": "Arkarachai",
-      "project": "undiagnosed-1",
-      "commits": 2,
-      "first": "2019-06-09",
-      "last": "2019-06-09"
-    },
-    {
-      "name": "Anil Kemisetti",
-      "affiliation": "Undiagnosed-1 hackathon, 2019",
-      "url": "",
-      "github": "akemisetti",
-      "project": "undiagnosed-1",
-      "commits": 2,
-      "first": "2019-06-09",
-      "last": "2019-06-09"
-    },
-    {
-      "name": "Alex Li",
-      "affiliation": "Undiagnosed-1 hackathon, 2019",
-      "url": "",
-      "github": "findalexli",
-      "project": "undiagnosed-1",
-      "commits": 1,
-      "first": "2019-06-09",
-      "last": "2019-06-09"
-    },
-    {
-      "name": "Jiajia Chen",
-      "affiliation": "Undiagnosed-1 hackathon, 2019",
-      "url": "",
-      "github": "JiajiaChen1",
-      "project": "undiagnosed-1",
-      "commits": 1,
-      "first": "2019-06-09",
-      "last": "2019-06-09"
-    },
-    {
-      "name": "Jared Bennett",
-      "affiliation": "Undiagnosed-1 hackathon, 2019",
-      "url": "",
-      "github": "GilChrist19",
-      "project": "undiagnosed-1",
-      "commits": 1,
-      "first": "2019-06-09",
-      "last": "2019-06-09"
-    },
-    {
-      "name": "Fernando Avalos",
-      "affiliation": "Undiagnosed-1 hackathon, 2019",
-      "url": "",
-      "github": "favalos",
-      "project": "undiagnosed-1",
-      "commits": 1,
-      "first": "2019-06-09",
-      "last": "2019-06-09"
-    },
-    {
-      "name": "Daniel Uribe",
-      "affiliation": "Undiagnosed-1 hackathon, 2019",
-      "url": "",
-      "github": "duribebe",
-      "project": "undiagnosed-1",
-      "commits": 1,
-      "first": "2019-06-09",
-      "last": "2019-06-09"
-    }
-  ]
+ "asOf": "2026-12-04",
+ "volunteers": [
+  {
+   "name": "Chancen Law",
+   "affiliation": "Harvard University",
+   "url": "https://www.linkedin.com/in/chancenlaw/",
+   "github": "chlaw27",
+   "project": "biolearn",
+   "commits": 70,
+   "first": "2024-08-11",
+   "last": "2025-11-15"
+  },
+  {
+   "name": "czc3700",
+   "affiliation": "GitHub contributor",
+   "url": "",
+   "github": "mtc1386",
+   "project": "biolearn",
+   "commits": 32,
+   "first": "2024-06-19",
+   "last": "2025-02-10"
+  },
+  {
+   "name": "Albert Ying",
+   "affiliation": "Harvard University",
+   "url": "https://scholar.google.com/citations?user=JS7AdkcAAAAJ",
+   "github": "albert-ying",
+   "project": "biolearn",
+   "commits": 12,
+   "first": "2023-06-25",
+   "last": "2024-12-19"
+  },
+  {
+   "name": "Antonino Libarnes",
+   "affiliation": "Harvard University",
+   "url": "https://www.linkedin.com/in/anjolib/",
+   "github": "anjolib",
+   "project": "biolearn",
+   "commits": 11,
+   "first": "2025-03-04",
+   "last": "2025-08-22"
+  },
+  {
+   "name": "Martin Perez-Guevara",
+   "affiliation": "Machine Learning Engineer",
+   "url": "https://www.linkedin.com/in/martin-perez-guevara/",
+   "github": "MartinPerez",
+   "project": "biolearn",
+   "commits": 9,
+   "first": "2023-06-15",
+   "last": "2023-06-27"
+  },
+  {
+   "name": "lankabelgezogen",
+   "affiliation": "GitHub contributor (TUM)",
+   "url": "",
+   "github": "lankabelgezogen",
+   "project": "biolearn",
+   "commits": 6,
+   "first": "2025-10-14",
+   "last": "2025-11-11"
+  },
+  {
+   "name": "Alexis Musaelyan-Blackmon",
+   "affiliation": "Harvard University",
+   "url": "https://www.linkedin.com/in/alexis-musaelyan-blackmon/",
+   "github": "alexiszxcv",
+   "project": "biolearn",
+   "commits": 5,
+   "first": "2025-03-03",
+   "last": "2025-11-15"
+  },
+  {
+   "name": "Robin Grolaux",
+   "affiliation": "GitHub contributor",
+   "url": "",
+   "github": "fishrscale",
+   "project": "biolearn",
+   "commits": 5,
+   "first": "2024-10-28",
+   "last": "2024-12-05"
+  },
+  {
+   "name": "Alec Eames",
+   "affiliation": "Harvard University",
+   "url": "https://www.linkedin.com/in/alec-eames-589a3917a/",
+   "github": "aleceames",
+   "project": "biolearn",
+   "commits": 4,
+   "first": "2024-03-25",
+   "last": "2024-03-26"
+  },
+  {
+   "name": "Jerome Salignon",
+   "affiliation": "GitHub contributor",
+   "url": "",
+   "github": "jsalignon",
+   "project": "biolearn",
+   "commits": 4,
+   "first": "2025-08-11",
+   "last": "2025-08-13"
+  },
+  {
+   "name": "Israel Afangideh",
+   "affiliation": "GitHub contributor",
+   "url": "",
+   "github": "IsraelAfangideh",
+   "project": "biolearn",
+   "commits": 3,
+   "first": "2026-06-25",
+   "last": "2026-07-11"
+  },
+  {
+   "name": "Austin Argentieri",
+   "affiliation": "GitHub contributor",
+   "url": "",
+   "github": "miargentieri",
+   "project": "biolearn",
+   "commits": 2,
+   "first": "2025-06-03",
+   "last": "2025-06-03"
+  },
+  {
+   "name": "nicolai",
+   "affiliation": "GitHub contributor",
+   "url": "",
+   "github": "NicolaiKilian",
+   "project": "biolearn",
+   "commits": 2,
+   "first": "2025-12-31",
+   "last": "2026-02-16"
+  },
+  {
+   "name": "Andy Reagan",
+   "affiliation": "GitHub contributor",
+   "url": "",
+   "github": "andyreagan",
+   "project": "biolearn",
+   "commits": 1,
+   "first": "2026-03-26",
+   "last": "2026-03-26"
+  },
+  {
+   "name": "Dayoon Kwon",
+   "affiliation": "University of California",
+   "url": "https://scholar.google.com/citations?user=5L9djqsAAAAJ",
+   "github": "",
+   "project": "biolearn",
+   "commits": 0,
+   "first": "",
+   "last": ""
+  },
+  {
+   "name": "Nureldin Mohamed",
+   "affiliation": "Harvard University",
+   "url": "https://www.linkedin.com/in/nureldin-m-19738625b/",
+   "github": "",
+   "project": "biolearn",
+   "commits": 0,
+   "first": "",
+   "last": ""
+  },
+  {
+   "name": "Yasamin Jodat",
+   "affiliation": "Ginkgo Bioworks",
+   "url": "https://www.linkedin.com/in/yasamin-jodat/",
+   "github": "",
+   "project": "biolearn",
+   "commits": 0,
+   "first": "",
+   "last": ""
+  },
+  {
+   "name": "Aneesh Mazumder",
+   "affiliation": "Harvard University",
+   "url": "https://www.linkedin.com/in/aneesh-mazumder/",
+   "github": "",
+   "project": "biolearn",
+   "commits": 0,
+   "first": "",
+   "last": ""
+  },
+  {
+   "name": "Ben Busby",
+   "affiliation": "Undiagnosed-1 hackathon, 2019",
+   "url": "",
+   "github": "DCGenomics",
+   "project": "undiagnosed-1",
+   "commits": 25,
+   "first": "2019-06-08",
+   "last": "2019-06-09"
+  },
+  {
+   "name": "Orion Buske",
+   "affiliation": "Undiagnosed-1 hackathon, 2019",
+   "url": "",
+   "github": "buske",
+   "project": "undiagnosed-1",
+   "commits": 19,
+   "first": "2019-06-09",
+   "last": "2019-06-10"
+  },
+  {
+   "name": "Gunjan Baid",
+   "affiliation": "Undiagnosed-1 hackathon, 2019",
+   "url": "",
+   "github": "gunjanbaid",
+   "project": "undiagnosed-1",
+   "commits": 17,
+   "first": "2019-06-09",
+   "last": "2019-06-09"
+  },
+  {
+   "name": "Lakshmi Arbatti",
+   "affiliation": "Undiagnosed-1 hackathon, 2019",
+   "url": "",
+   "github": "lakarbatti",
+   "project": "undiagnosed-1",
+   "commits": 9,
+   "first": "2019-06-09",
+   "last": "2019-06-11"
+  },
+  {
+   "name": "Alivia Blount",
+   "affiliation": "Undiagnosed-1 hackathon, 2019",
+   "url": "",
+   "github": "amblount",
+   "project": "undiagnosed-1",
+   "commits": 7,
+   "first": "2019-06-09",
+   "last": "2019-06-09"
+  },
+  {
+   "name": "SreeV",
+   "affiliation": "Undiagnosed-1 hackathon, 2019",
+   "url": "",
+   "github": "sreev",
+   "project": "undiagnosed-1",
+   "commits": 7,
+   "first": "2019-06-09",
+   "last": "2019-06-09"
+  },
+  {
+   "name": "Nitin Pasumarthy",
+   "affiliation": "Undiagnosed-1 hackathon, 2019",
+   "url": "",
+   "github": "Nithanaroy",
+   "project": "undiagnosed-1",
+   "commits": 7,
+   "first": "2019-06-09",
+   "last": "2019-06-11"
+  },
+  {
+   "name": "Jordan Wilheim",
+   "affiliation": "Undiagnosed-1 hackathon, 2019",
+   "url": "",
+   "github": "jordwil",
+   "project": "undiagnosed-1",
+   "commits": 7,
+   "first": "2019-06-09",
+   "last": "2019-06-09"
+  },
+  {
+   "name": "mmoss609",
+   "affiliation": "Undiagnosed-1 hackathon, 2019",
+   "url": "",
+   "github": "mmoss609",
+   "project": "undiagnosed-1",
+   "commits": 6,
+   "first": "2019-06-09",
+   "last": "2019-06-09"
+  },
+  {
+   "name": "r0b0tsp1k3",
+   "affiliation": "Undiagnosed-1 hackathon, 2019",
+   "url": "",
+   "github": "r0b0tsp1k3",
+   "project": "undiagnosed-1",
+   "commits": 5,
+   "first": "2019-06-09",
+   "last": "2019-06-09"
+  },
+  {
+   "name": "Rene Lopez",
+   "affiliation": "Undiagnosed-1 hackathon, 2019",
+   "url": "",
+   "github": "rlopez765",
+   "project": "undiagnosed-1",
+   "commits": 5,
+   "first": "2019-06-09",
+   "last": "2019-06-10"
+  },
+  {
+   "name": "zhewa",
+   "affiliation": "Undiagnosed-1 hackathon, 2019",
+   "url": "",
+   "github": "zhewa",
+   "project": "undiagnosed-1",
+   "commits": 3,
+   "first": "2019-06-09",
+   "last": "2019-06-09"
+  },
+  {
+   "name": "Andrew Sharo",
+   "affiliation": "Undiagnosed-1 hackathon, 2019",
+   "url": "",
+   "github": "andrewSharo",
+   "project": "undiagnosed-1",
+   "commits": 3,
+   "first": "2019-06-09",
+   "last": "2019-06-09"
+  },
+  {
+   "name": "Masha",
+   "affiliation": "Undiagnosed-1 hackathon, 2019",
+   "url": "",
+   "github": "MashaAseeva",
+   "project": "undiagnosed-1",
+   "commits": 3,
+   "first": "2019-06-09",
+   "last": "2019-06-09"
+  },
+  {
+   "name": "Lydia",
+   "affiliation": "Undiagnosed-1 hackathon, 2019",
+   "url": "",
+   "github": "xxu26",
+   "project": "undiagnosed-1",
+   "commits": 3,
+   "first": "2019-06-09",
+   "last": "2019-06-11"
+  },
+  {
+   "name": "Eugene Klyshko",
+   "affiliation": "Undiagnosed-1 hackathon, 2019",
+   "url": "",
+   "github": "klyshko",
+   "project": "undiagnosed-1",
+   "commits": 3,
+   "first": "2019-06-09",
+   "last": "2019-06-09"
+  },
+  {
+   "name": "manasa-surakala",
+   "affiliation": "Undiagnosed-1 hackathon, 2019",
+   "url": "",
+   "github": "manasa-surakala",
+   "project": "undiagnosed-1",
+   "commits": 2,
+   "first": "2019-06-10",
+   "last": "2019-06-10"
+  },
+  {
+   "name": "Rilson",
+   "affiliation": "Undiagnosed-1 hackathon, 2019",
+   "url": "",
+   "github": "",
+   "project": "undiagnosed-1",
+   "commits": 2,
+   "first": "2019-06-09",
+   "last": "2019-06-09"
+  },
+  {
+   "name": "Arkarachai Fungtammasan",
+   "affiliation": "Undiagnosed-1 hackathon, 2019",
+   "url": "",
+   "github": "Arkarachai",
+   "project": "undiagnosed-1",
+   "commits": 2,
+   "first": "2019-06-09",
+   "last": "2019-06-09"
+  },
+  {
+   "name": "Anil Kemisetti",
+   "affiliation": "Undiagnosed-1 hackathon, 2019",
+   "url": "",
+   "github": "akemisetti",
+   "project": "undiagnosed-1",
+   "commits": 2,
+   "first": "2019-06-09",
+   "last": "2019-06-09"
+  },
+  {
+   "name": "Alex Li",
+   "affiliation": "Undiagnosed-1 hackathon, 2019",
+   "url": "",
+   "github": "findalexli",
+   "project": "undiagnosed-1",
+   "commits": 1,
+   "first": "2019-06-09",
+   "last": "2019-06-09"
+  },
+  {
+   "name": "Jiajia Chen",
+   "affiliation": "Undiagnosed-1 hackathon, 2019",
+   "url": "",
+   "github": "JiajiaChen1",
+   "project": "undiagnosed-1",
+   "commits": 1,
+   "first": "2019-06-09",
+   "last": "2019-06-09"
+  },
+  {
+   "name": "Jared Bennett",
+   "affiliation": "Undiagnosed-1 hackathon, 2019",
+   "url": "",
+   "github": "GilChrist19",
+   "project": "undiagnosed-1",
+   "commits": 1,
+   "first": "2019-06-09",
+   "last": "2019-06-09"
+  },
+  {
+   "name": "Fernando Avalos",
+   "affiliation": "Undiagnosed-1 hackathon, 2019",
+   "url": "",
+   "github": "favalos",
+   "project": "undiagnosed-1",
+   "commits": 1,
+   "first": "2019-06-09",
+   "last": "2019-06-09"
+  },
+  {
+   "name": "Daniel Uribe",
+   "affiliation": "Undiagnosed-1 hackathon, 2019",
+   "url": "",
+   "github": "duribebe",
+   "project": "undiagnosed-1",
+   "commits": 1,
+   "first": "2019-06-09",
+   "last": "2019-06-09"
+  },
+  {
+   "name": "Aryan Jagani",
+   "affiliation": "MS Information Systems, UMBC",
+   "url": "https://www.linkedin.com/in/aryan-jagani/",
+   "github": "ARYANJAGANI",
+   "project": "hospital-price-transparency",
+   "commits": 0,
+   "issues": 2,
+   "prs": 1,
+   "first": "2026-12-04",
+   "last": "2026-12-04"
+  },
+  {
+   "name": "Farhad V. Farahani",
+   "affiliation": "University of South Florida",
+   "url": "https://www.linkedin.com/in/farhad-v-farahani-73a109182/",
+   "github": "farhadvf",
+   "project": "hospital-price-transparency",
+   "commits": 0,
+   "issues": 1,
+   "prs": 0,
+   "first": "2026-12-04",
+   "last": "2026-12-04"
+  },
+  {
+   "name": "Jordan Manoj Cheruvathoor",
+   "affiliation": "Leibniz Universität Hannover",
+   "url": "https://www.linkedin.com/in/ACoAADiUE_IBIn4I4WSGdfIPpPg0EEJqaXimRQ8",
+   "github": "JordanManoj",
+   "project": "aidogood-platform",
+   "commits": 0,
+   "issues": 1,
+   "prs": 0,
+   "first": "2026-12-04",
+   "last": "2026-12-04"
+  },
+  {
+   "name": "Ahmet Barış Emre Durak",
+   "affiliation": "METU / Nokia",
+   "url": "https://www.linkedin.com/in/ACoAADJwSYcB8fl1NQbd3s1erKfY03H9yCC0Q54",
+   "github": "ahmetbarisdurak",
+   "project": "expert-wiki",
+   "commits": 0,
+   "issues": 1,
+   "prs": 0,
+   "first": "2026-12-04",
+   "last": "2026-12-04"
+  },
+  {
+   "name": "Ahmet Barış Emre Durak",
+   "affiliation": "METU / Nokia",
+   "url": "https://www.linkedin.com/in/ACoAADJwSYcB8fl1NQbd3s1erKfY03H9yCC0Q54",
+   "github": "ahmetbarisdurak",
+   "project": "biolearn",
+   "commits": 0,
+   "issues": 1,
+   "prs": 0,
+   "first": "2026-12-04",
+   "last": "2026-12-04"
+  },
+  {
+   "name": "Euge",
+   "affiliation": "GitHub contributor",
+   "url": "",
+   "github": "eugenerdiana",
+   "project": "human-aging-atlas",
+   "commits": 0,
+   "issues": 3,
+   "prs": 0,
+   "first": "2026-11-28",
+   "last": "2026-12-04"
+  }
+ ]
 }
