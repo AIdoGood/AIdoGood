@@ -122,7 +122,11 @@
       "affiliation": "Faculty, Harvard Medical School",
       "url": "https://www.linkedin.com/in/mahdi-moqri/"
     },
-    "lead": null
+    "lead": {
+      "name": "Dr. Bashit",
+      "affiliation": "",
+      "url": ""
+    }
   },
   {
     "id": "alzheimers-literature",
