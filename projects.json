@@ -100,19 +100,20 @@
   },
   {
     "id": "alzheimers-literature",
-    "title": "Alzheimer's literature project",
+    "title": "Alzheimer's Disease Mechanism Map",
     "lead": "Mahdi Moqri, PhD",
-    "summary": "Use AI to organize and summarize the Alzheimer's research literature into an open, searchable resource for researchers and the public.",
+    "summary": "A literature-based causal map of every leading Alzheimer's mechanism, from genetic and non-genetic causes to dementia: 8 arms, 96 states, 182 causal steps and 31 therapies, with every arrow backed by verified abstract quotes from 227 papers.",
     "tasks": [
-      "Collect and curate Alzheimer's research papers",
-      "Build AI tools to extract and summarize key findings",
-      "Turn the results into a public, searchable resource"
+      "Curate new evidence from recent papers, especially for the 29 proposed or contested steps",
+      "Extend arms such as APOE and lipids, microglia, tau, and vascular and sleep mechanisms",
+      "Build AI tools that find and verify supporting and contradicting evidence",
+      "Improve the interactive map viewer"
     ],
     "skills": [
-      "Python",
-      "LLMs / NLP",
       "Biomedical literature",
-      "Neuroscience interest"
+      "Neuroscience / AD biology",
+      "Python",
+      "LLMs / NLP"
     ],
     "hours": "5–10",
     "remote": true,
@@ -121,6 +122,16 @@
       "Co-authorship on papers and open-source tools",
       "Recommendation letter for strong contributions"
     ],
-    "status": "open"
+    "status": "open",
+    "links": [
+      {
+        "label": "Live map",
+        "url": "https://moqri-lab.org/KnowledgeMap/ad/"
+      },
+      {
+        "label": "GitHub",
+        "url": "https://github.com/Moqri-Lab/KnowledgeMap"
+      }
+    ]
   }
 ]
