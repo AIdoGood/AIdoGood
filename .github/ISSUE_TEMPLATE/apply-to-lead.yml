@@ -1,0 +1,71 @@
+name: Apply to lead a project
+description: Apply to become a project lead on an AIdoGood project.
+title: "[Lead application] "
+labels: ["lead application"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for applying. Project leads keep a project moving: they triage issues, review pull requests and welcome new volunteers.
+        **This application is a public GitHub issue.** Don't include your email, phone number or other private details; we'll reply here.
+  - type: input
+    id: project
+    attributes: {label: Project, description: The project you'd like to lead.}
+    validations: {required: true}
+  - type: input
+    id: name
+    attributes: {label: Your name}
+    validations: {required: true}
+  - type: input
+    id: role
+    attributes: {label: Current role and institution or company}
+  - type: input
+    id: profile
+    attributes: {label: LinkedIn or portfolio link}
+  - type: input
+    id: timezone
+    attributes: {label: Country and time zone}
+  - type: dropdown
+    id: hours
+    attributes:
+      label: Hours per week you can commit
+      options: ["3–5", "5–10", "10+"]
+    validations: {required: true}
+  - type: dropdown
+    id: duration
+    attributes:
+      label: How long you can commit
+      options: ["1–3 months", "3–6 months", "6+ months"]
+    validations: {required: true}
+  - type: textarea
+    id: contributions
+    attributes:
+      label: Your contributions to this project
+      description: Links to the issues you reported, the issues you voted on or commented on, and your pull requests.
+    validations: {required: true}
+  - type: textarea
+    id: experience
+    attributes:
+      label: Relevant experience
+      description: A project you built or contributed to that's most relevant here, with a link and your role. Have you reviewed others' code or coordinated a team?
+    validations: {required: true}
+  - type: textarea
+    id: priority
+    attributes:
+      label: What would you do first?
+      description: The most important problem with this project right now, and what you'd do about it in your first month.
+    validations: {required: true}
+  - type: textarea
+    id: onboarding
+    attributes:
+      label: Helping new volunteers
+      description: How would you get a new volunteer to their first merged pull request?
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Checks
+      options:
+        - label: I will follow the AIdoGood code of conduct.
+          required: true
+        - label: I understand this application is public and contains no private contact details.
+          required: true

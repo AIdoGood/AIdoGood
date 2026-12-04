@@ -41,5 +41,5 @@ body:
       options:
         - label: The project's outputs will be open (open-source code, open data or open-access writing) where possible.
           required: true
-        - label: I will follow the AIdoGood code of conduct and respond to volunteers within a week.
+        - label: I will follow the AIdoGood code of conduct.
           required: true

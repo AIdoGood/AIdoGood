@@ -1,11 +1,11 @@
 // Site settings.
-// leadFormUrl: the Google Form for project-lead applications (its "viewform" link),
-//   e.g. https://docs.google.com/forms/d/e/XXXX/viewform. One form serves every project.
-// leadProjectEntry: the entry ID of the form's "Project" question (e.g. "entry.123456789"),
-//   from the form's "Get pre-filled link", so each project's button fills in its name.
+// leadFormUrl: the form for project-lead applications. One form serves every project.
+//   Either a GitHub issue form (…/issues/new?template=apply-to-lead.yml) or a Google Form "viewform" link.
+// leadProjectEntry: the field that receives the project name: "project" for the GitHub form,
+//   or the Google Form question's entry ID (e.g. "entry.123456789").
 window.SITE = {
-  leadFormUrl: "",
-  leadProjectEntry: "",
+  leadFormUrl: "https://github.com/AIdoGood/AIdoGood/issues/new?template=apply-to-lead.yml",
+  leadProjectEntry: "project",
   // Where people can reach the team (no email address is shown on the site).
   contactUrl: "https://github.com/AIdoGood/AIdoGood/issues"
 };

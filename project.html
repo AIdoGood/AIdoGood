@@ -68,9 +68,9 @@ footer{border-top:1px solid var(--line);padding:14px max(3vw,14px);font-size:14p
 
 <section class="box" id="apply">
 <h2>Apply to lead this project</h2>
-<p style="margin:0 0 8px">Project leads coordinate volunteers day to day with the mentor: they triage issues, review pull requests and keep the project moving. Most leads are volunteers who did good work on the steps above, so do those first and link them in your application.</p>
+<p style="margin:0 0 8px">Project leads keep a project moving: they triage issues, review pull requests and welcome new volunteers. Most leads are volunteers who did good work on the steps above, so do those first and link them in your application.</p>
 <div id="applyBtn"></div>
-<p class="note">One short form for all projects. Your answers go only to the mentor and current leads.</p>
+<p class="note">One short form for all projects, on GitHub. Applications are public, so don't include private contact details.</p>
 </section>
 </div>
 
@@ -101,7 +101,7 @@ const TAGS={aging:'Aging',alzheimers:"Alzheimer's",health:'Health'};const tagHtm
 function leadUrl(title){
   if(!ok(cfg.leadFormUrl))return '';
   const u=new URL(cfg.leadFormUrl);
-  if(title&&cfg.leadProjectEntry){u.searchParams.set('usp','pp_url');u.searchParams.set(cfg.leadProjectEntry,title)}
+  if(title&&cfg.leadProjectEntry){if(u.hostname.endsWith('google.com'))u.searchParams.set('usp','pp_url');u.searchParams.set(cfg.leadProjectEntry,title);if(u.hostname==='github.com')u.searchParams.set('title','[Lead application] '+title)}
   return u.toString();
 }
 function show(){

@@ -25,5 +25,5 @@ body:
     attributes:
       label: Commitments
       options:
-        - label: I can give volunteers a few hours a month and will follow the AIdoGood code of conduct.
+        - label: I will follow the AIdoGood code of conduct.
           required: true

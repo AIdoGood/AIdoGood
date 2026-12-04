@@ -1,6 +1,6 @@
 # Code of Conduct
 
-AIdoGood brings together volunteers and mentors from many countries, backgrounds and career stages. We want it to be a welcoming, respectful and safe place for all of them.
+AIdoGood brings together contributors from many countries, backgrounds and career stages. We want it to be a welcoming, respectful and safe place for all of them.
 
 ## We expect everyone to
 
@@ -15,10 +15,6 @@ AIdoGood brings together volunteers and mentors from many countries, backgrounds
 - Harassment, discrimination or insults of any kind.
 - Taking credit for someone else's work, or pressuring volunteers into unpaid work beyond what they agreed to.
 - Sharing private or confidential information without permission.
-
-## Mentors
-
-Mentors agree to set clear tasks, give regular feedback, and credit volunteers fairly for their contributions.
 
 ## Reporting
 
