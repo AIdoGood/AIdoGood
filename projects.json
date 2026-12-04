@@ -3,26 +3,37 @@
     "id": "aidogood-platform",
     "title": "Build the AIdoGood volunteer–mentor platform",
     "lead": "Mahdi Moqri, PhD",
-    "summary": "Help build the platform you're looking at: a simple, open site that matches volunteers with mentors and AI-for-good projects.",
+    "summary": "AIdoGood connects volunteers with mentors on open AI-for-good projects in health and science. Hundreds of people from over 40 countries answered our first call. Help turn this simple site into a real open-source platform that matches each volunteer with the right project and mentor, and shows the impact of their work.",
     "tasks": [
-      "Improve the project listing and sign-up flow",
-      "Build tools to match volunteers with projects and mentors",
-      "Write documentation and onboarding guides for new volunteers"
+      "Project pages: let mentors post and update their own projects, with goals, starter tasks and links",
+      "Volunteer profiles and matching: skills, time zone and hours, and AI-assisted suggestions of the best-fit projects",
+      "Applicant review: a simple dashboard for mentors to shortlist, accept and onboard volunteers",
+      "Onboarding: starter issues, a contributor guide and a code of conduct so volunteers can start in their first week",
+      "Impact page: track contributions, papers, tools and dashboards each project produces",
+      "Accessibility, mobile design and translations for a global volunteer community"
     ],
     "skills": [
-      "Web development",
       "JavaScript / HTML / CSS",
-      "GitHub",
-      "UX design"
+      "GitHub and GitHub Pages",
+      "UX and product design",
+      "LLMs for matching (a plus)",
+      "Writing and community building"
     ],
     "hours": "5–10",
     "remote": true,
     "benefits": [
+      "Build a product used by volunteers and mentors worldwide",
       "Mentorship from a Harvard Medical School researcher",
-      "Credit as a contributor to an open-source platform",
+      "Credit as a core contributor to an open-source platform",
       "Recommendation letter for strong contributions"
     ],
-    "status": "open"
+    "status": "open",
+    "links": [
+      {
+        "label": "GitHub",
+        "url": "https://github.com/AIdoGood"
+      }
+    ]
   },
   {
     "id": "hospital-price-transparency",
