@@ -8,7 +8,7 @@ AIdoGood brings together volunteers and mentors from many countries, backgrounds
 - Give credit for others' work, and give clear, kind feedback.
 - Respect people's time: respond within a reasonable time, and say so if you need to step back.
 - Protect privacy. Never share someone's personal information, and never share sensitive or protected data (such as patient data) through AIdoGood projects.
-- Be honest about results, limitations and authorship.
+- Be honest about results, limitations and who did what.
 
 ## Not acceptable
 
