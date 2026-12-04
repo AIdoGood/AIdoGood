@@ -97,8 +97,7 @@ function render(){
     <td class="c-shot">${/^img\/[\w-]+\.webp$/.test(p.snapshot||'')?`<a class="shot" href="project.html#${esc(p.id)}"><img src="${esc(p.snapshot)}" alt="Screenshot of ${esc(p.title)}" loading="lazy" width="480" height="300"></a>`:''}</td>
     <td class="c-proj">${(p.tags||[]).length?`<div class="tags">${tagHtml(p.tags)}</div>`:''}<h3 class="pt"><a href="project.html#${esc(p.id)}" style="color:inherit;text-decoration:none">${esc(p.title)}</a>${p.status==='closed'?'<span class="tag">Closed</span>':''}</h3>
       <p class="sum">${esc(p.summary)}</p>
-      ${(p.links||[]).filter(L).length?`<div class="links">${p.links.filter(L).map(l=>`<a href="${esc(l.url)}" target="_blank" rel="noopener">${esc(l.label)}</a>`).join('')}</div>`:''}
-      ${(p.benefits||[]).length?`<details><summary>What you'll get</summary><ul>${p.benefits.map(t=>`<li>${esc(t)}</li>`).join('')}</ul></details>`:''}</td>
+      ${(p.links||[]).filter(L).length?`<div class="links">${p.links.filter(L).map(l=>`<a href="${esc(l.url)}" target="_blank" rel="noopener">${esc(l.label)}</a>`).join('')}</div>`:''}</td>
     <td class="c-tasks" data-l="What you'll do">${(p.tasks||[]).length?`<ul>${p.tasks.map(t=>`<li>${esc(t)}</li>`).join('')}</ul>`:''}</td>
     <td class="c-skill" data-l="Skills and time"><div class="chips">${(p.skills||[]).map(x=>`<button type="button" class="chip sk" data-skill="${esc(x)}" aria-pressed="${skill===x}" title="Show projects needing ${esc(x)}">${esc(x)}</button>`).join('')}</div><div class="time">${p.hours?`${esc(p.hours)} h/week`:''}${p.remote?' · Remote':''}</div></td>
     <td class="c-ment" data-l="Mentor"><div class="lead">${/^https:\/\//.test(m.url||'')?`<a href="${esc(m.url)}" target="_blank" rel="noopener">${esc(m.name)}</a>`:esc(m.name||'')}${m.affiliation?`<small>${esc(m.affiliation)}</small>`:''}</div></td>

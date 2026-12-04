@@ -29,10 +29,6 @@
         "url": "https://github.com/bio-learn/biolearn"
       }
     ],
-    "benefits": [
-      "Contributions to a public open-source project, recorded on GitHub",
-      "Hands-on experience with a widely used aging-biomarker library"
-    ],
     "mentor": {
       "name": "Mahdi Moqri, PhD",
       "affiliation": "Faculty, Harvard Medical School",
@@ -88,10 +84,6 @@
         "url": "https://github.com/Moqri-Lab/Human-Aging-Atlas"
       }
     ],
-    "benefits": [
-      "Contributions to a public open-source project, recorded on GitHub",
-      "Hands-on experience with multi-omics aging data"
-    ],
     "status": "open",
     "mentor": {
       "name": "Mahdi Moqri, PhD",
@@ -133,10 +125,6 @@
     ],
     "hours": "5–10",
     "remote": true,
-    "benefits": [
-      "Contributions to a public open-source project, recorded on GitHub",
-      "Build a product used by volunteers and mentors worldwide"
-    ],
     "status": "open",
     "links": [
       {
@@ -191,10 +179,6 @@
         "url": "https://github.com/Moqri-Lab/hospitals"
       }
     ],
-    "benefits": [
-      "Contributions to a public open-source project, recorded on GitHub",
-      "Hands-on experience with real public-health data"
-    ],
     "status": "open",
     "mentor": {
       "name": "Mahdi Moqri, PhD",
@@ -238,10 +222,6 @@
         "label": "GitHub",
         "url": "https://github.com/Moqri-Lab/AlzPrevention"
       }
-    ],
-    "benefits": [
-      "Contributions to a public open-source project, recorded on GitHub",
-      "Experience in evidence-based health communication"
     ],
     "mentor": {
       "name": "Mahdi Moqri, PhD",
@@ -287,10 +267,6 @@
         "url": "https://github.com/Moqri-Lab/APOE4.science"
       }
     ],
-    "benefits": [
-      "Contributions to a public open-source project, recorded on GitHub",
-      "Experience in evidence-based health communication"
-    ],
     "mentor": {
       "name": "Mahdi Moqri, PhD",
       "affiliation": "Faculty, Harvard Medical School",
@@ -325,10 +301,6 @@
     ],
     "hours": "5–10",
     "remote": true,
-    "benefits": [
-      "Contributions to a public open-source project, recorded on GitHub",
-      "Hands-on research experience"
-    ],
     "status": "open",
     "links": [
       {
@@ -382,10 +354,6 @@
         "url": "https://github.com/Moqri-Lab/grants"
       }
     ],
-    "benefits": [
-      "Contributions to a public open-source project, recorded on GitHub",
-      "Hands-on experience with real research-funding data"
-    ],
     "status": "open",
     "mentor": {
       "name": "Mahdi Moqri, PhD",
@@ -438,10 +406,6 @@
         "label": "Toronto team's page",
         "url": "https://hlml-toronto.github.io/projects/undiagnosed"
       }
-    ],
-    "benefits": [
-      "Contributions to a public open-source project, recorded on GitHub",
-      "Hands-on experience with rare-disease genomics"
     ],
     "mentor": {
       "name": "Mahdi Moqri, PhD",

@@ -80,7 +80,6 @@ footer{border-top:1px solid var(--line);padding:14px max(3vw,14px);font-size:14p
 <div class="lbl">Project leads</div><div id="leads"></div>
 <div class="lbl">Skills</div><div class="chips" id="skills"></div>
 <div class="lbl">Time</div><div id="time"></div>
-<div class="lbl">What you'll get</div><ul id="benefits"></ul>
 </section>
 </aside>
 </main>
@@ -139,7 +138,6 @@ function show(){
   $('#leads').innerHTML=L.length?L.map(person).join(''):'<span class="open">Open role</span><a href="#" data-apply>Apply to lead</a>';
   $('#skills').innerHTML=(p.skills||[]).map(x=>`<a class="chip" href="./?skill=${encodeURIComponent(x)}" title="All projects needing ${esc(x)}">${esc(x)}</a>`).join('');
   $('#time').textContent=[p.hours?p.hours+' h/week':'',p.remote?'Remote':''].filter(Boolean).join(' · ');
-  $('#benefits').innerHTML=(p.benefits||[]).map(x=>`<li>${esc(x)}</li>`).join('');
   const lu=leadUrl(p.title);
   $('#applyBtn').innerHTML=lu?ext(lu,'Apply to lead','btn p'):'<p style="margin:0"><b>Lead applications open soon.</b> Start with step 1 above in the meantime.</p>';
 }
