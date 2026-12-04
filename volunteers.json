@@ -2,26 +2,6 @@
   "asOf": "December 3, 2026",
   "volunteers": [
     {
-      "name": "Seth Paulson",
-      "affiliation": "Biolearn Lead",
-      "url": "https://www.linkedin.com/in/seth-paulson-6ba80226/",
-      "github": "sarudak",
-      "project": "biolearn",
-      "commits": 347,
-      "first": "2023-06-19",
-      "last": "2026-07-06"
-    },
-    {
-      "name": "Marc Balestreri",
-      "affiliation": "Biolearn Contributor",
-      "url": "https://www.linkedin.com/in/marcbal/",
-      "github": "",
-      "project": "biolearn",
-      "commits": 86,
-      "first": "2025-05-12",
-      "last": "2026-07-11"
-    },
-    {
       "name": "Chancen Law",
       "affiliation": "Harvard University",
       "url": "https://www.linkedin.com/in/chancenlaw/",
@@ -165,16 +145,6 @@
       "name": "Dayoon Kwon",
       "affiliation": "University of California",
       "url": "https://scholar.google.com/citations?user=5L9djqsAAAAJ",
-      "github": "",
-      "project": "biolearn",
-      "commits": 0,
-      "first": "",
-      "last": ""
-    },
-    {
-      "name": "Mehrnoosh Emamifar",
-      "affiliation": "Northeastern University",
-      "url": "https://www.linkedin.com/in/mehrnoosh-emamifar/",
       "github": "",
       "project": "biolearn",
       "commits": 0,
