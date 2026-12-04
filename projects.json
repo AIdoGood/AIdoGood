@@ -133,5 +133,41 @@
         "url": "https://github.com/Moqri-Lab/KnowledgeMap"
       }
     ]
+  },
+  {
+    "id": "ad-funding-dashboard",
+    "title": "Alzheimer's Disease Funding Dashboard",
+    "lead": "Mahdi Moqri, PhD",
+    "summary": "An open dashboard of who funds Alzheimer's and dementia research worldwide: about 48,000 awards from the OpenAlex snapshot, explorable by year, funder, country, mechanism and research area, with CSV downloads.",
+    "tasks": [
+      "Improve how awards are matched to Alzheimer's and other dementias, beyond simple text matching",
+      "Add funders and better currency handling, and clean up missing amounts",
+      "Analyze funding trends: which mechanisms, countries and research areas get funded, and how that is changing",
+      "Link awards to the papers and trials they produced"
+    ],
+    "skills": [
+      "Python",
+      "Large datasets",
+      "Data visualization",
+      "Research funding interest"
+    ],
+    "hours": "5–10",
+    "remote": true,
+    "links": [
+      {
+        "label": "Live dashboard",
+        "url": "https://moqri-lab.org/grants/"
+      },
+      {
+        "label": "GitHub",
+        "url": "https://github.com/Moqri-Lab/grants"
+      }
+    ],
+    "benefits": [
+      "Hands-on experience with real research-funding data",
+      "Co-authorship on papers and open-source tools",
+      "Recommendation letter for strong contributions"
+    ],
+    "status": "open"
   }
 ]
