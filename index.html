@@ -51,7 +51,7 @@ ul{margin:0;padding-left:16px;font-size:14px;line-height:1.4}li{margin:1px 0}
 .closed{opacity:.65}tr.hl td{background:var(--teal2)}tr[id]{scroll-margin-top:12px}.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}.tag{font-size:12px;font-weight:600;padding:2px 8px;border-radius:6px;background:var(--line);margin-left:8px;vertical-align:middle}
 #contribute,#roles{margin-top:22px;scroll-margin-top:16px}
 #contribute h2,#roles h2{font-size:clamp(22px,3vw,28px)}
-.ways{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:10px;margin-top:10px}.way{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px}.way h3{font:600 16px Archivo,Inter,sans-serif;margin:0 0 4px}.way p{margin:0 0 8px;font-size:14px}
+.ways{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:10px;margin-top:10px}.way{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px}.way h3{font:600 16px Archivo,Inter,sans-serif;margin:0 0 4px}.way p{margin:0 0 8px;font-size:14px}.roles .way{display:flex;flex-direction:column}.roles .way .btn{margin-top:auto;align-self:flex-start}.roles ul,.roles ol{margin:0 0 12px;padding-left:18px}.roles li{margin:3px 0}.kick{font-size:12px;font-weight:600;letter-spacing:.04em;text-transform:uppercase;color:var(--mut)}.way.hi{border-color:var(--acc);box-shadow:0 0 0 1px var(--acc) inset}.intro{margin:4px 0 0}
 .soon{padding:28px}
 footer{border-top:1px solid var(--line);padding:14px max(3vw,14px);font-size:14px;color:var(--mut)}
 footer .in{max-width:1400px;margin:auto}
@@ -61,11 +61,11 @@ html{scroll-behavior:smooth}
 <header><div class="in">
 <nav class="nav"><a class="brand" href="./">AIdoGood</a><span><a href="./">Projects</a><a href="volunteers.html">Volunteers</a><a href="mentors.html">Mentors</a></span></nav>
 <h1>Volunteer on AI projects that do good</h1>
-<p>AIdoGood is an open, community-run directory of AI-for-good projects in health, science and open data. Anyone can volunteer, and any researcher can list a project or join as a mentor.</p>
+<p>AIdoGood is an open, community-run directory of AI-for-good projects in health, science and open data. Anyone can volunteer, and any researcher can list a project or join as a mentor. <a href="#roles" style="color:#fff">How it works</a></p>
 
 </div></header>
 
-<main>
+<main id="top">
 <div class="bar"><input id="q" type="search" placeholder="Search projects, tasks or skills" aria-label="Search projects"><div class="filters" id="filters" role="group" aria-label="Filter by topic"></div></div>
 <div class="tbl"><table>
 <thead><tr><th class="c-shot"><span class="sr">Snapshot</span></th><th class="c-proj">Project</th><th class="c-tasks">How you can help</th><th class="c-skill">Skills and time</th><th class="c-ment">Mentor</th><th class="c-lead">Project leads</th></tr></thead>
@@ -73,11 +73,18 @@ html{scroll-behavior:smooth}
 </table></div>
 
 <section id="roles">
-<h2>Three ways to take part</h2>
-<div class="ways">
-<div class="way"><h3>Mentors</h3><p>Mentors are domain experts. They propose projects, set their scientific and strategic direction, and choose project leads from among the project's volunteers. They work closely with those leads.</p></div>
-<div class="way"><h3>Project leads</h3><p>Project leads bring the technical expertise. They triage issues, review and merge pull requests, guide the build, and grow the project's community of volunteers. Leads are usually the most active volunteers on a project.</p></div>
-<div class="way"><h3>Volunteers</h3><p>Volunteers are the heart of AIdoGood, and anyone, anywhere in the world, is welcome. To start, <a href="https://github.com/signup" target="_blank" rel="noopener">create a free GitHub account</a>, agree to our <a href="https://github.com/AIdoGood/AIdoGood/blob/main/CODE_OF_CONDUCT.md" target="_blank" rel="noopener">principles</a>, read the <a href="https://github.com/AIdoGood/AIdoGood/blob/main/CONTRIBUTING.md" target="_blank" rel="noopener">contributor guidelines</a>, then pick a project above and follow the four steps on its page.</p></div>
+<h2>How AIdoGood works</h2>
+<p class="intro">Every project has three roles. Most people start as volunteers.</p>
+<div class="ways roles">
+<div class="way"><span class="kick">Set the direction</span><h3>Mentors</h3><p>Domain experts who shape each project.</p>
+<ul><li>Propose projects</li><li>Set the scientific and strategic direction</li><li>Choose project leads from among the project's volunteers</li><li>Work closely with project leads</li></ul>
+<a class="btn" href="https://github.com/AIdoGood/AIdoGood/issues/new?template=become-mentor.yml" target="_blank" rel="noopener">Become a mentor</a></div>
+<div class="way"><span class="kick">Run the build</span><h3>Project leads</h3><p>Usually the most active volunteers on a project.</p>
+<ul><li>Bring the technical expertise</li><li>Triage issues and review and merge pull requests</li><li>Guide the build day to day</li><li>Grow the project's community of volunteers</li></ul>
+<a class="btn" href="https://github.com/AIdoGood/AIdoGood/issues/new?template=apply-to-lead.yml" target="_blank" rel="noopener">Apply to lead</a></div>
+<div class="way hi"><span class="kick">Do the work</span><h3>Volunteers</h3><p>The heart of AIdoGood. Anyone, anywhere in the world, is welcome.</p>
+<ol><li><a href="https://github.com/signup" target="_blank" rel="noopener">Create a free GitHub account</a></li><li>Agree to our <a href="https://github.com/AIdoGood/AIdoGood/blob/main/CODE_OF_CONDUCT.md" target="_blank" rel="noopener">principles</a></li><li>Read the <a href="https://github.com/AIdoGood/AIdoGood/blob/main/CONTRIBUTING.md" target="_blank" rel="noopener">contributor guidelines</a></li><li>Pick a project and follow the four steps on its page</li></ol>
+<a class="btn p" href="#top">Find a project</a></div>
 </div>
 </section>
 <section id="contribute">
@@ -85,7 +92,6 @@ html{scroll-behavior:smooth}
 <p style="margin:4px 0 0">AIdoGood is maintained by its community on GitHub. Everything here, from projects to mentors to the site itself, is open to contributions.</p>
 <div class="ways">
 <div class="way"><h3>List a project</h3><p>Have an AI-for-good project that volunteers could help with? Propose it and we'll add it to the table.</p><a class="btn" href="https://github.com/AIdoGood/AIdoGood/issues/new?template=propose-project.yml" target="_blank" rel="noopener">Propose a project</a></div>
-<div class="way"><h3>Become a mentor</h3><p>Bring your own project or support an existing one.</p><a class="btn" href="https://github.com/AIdoGood/AIdoGood/issues/new?template=become-mentor.yml" target="_blank" rel="noopener">Join as a mentor</a></div>
 <div class="way"><h3>Improve the site</h3><p>Fix a bug, add a feature or improve the wording. Read the contributor guide and code of conduct.</p><a class="btn" href="https://github.com/AIdoGood/AIdoGood/blob/main/CONTRIBUTING.md" target="_blank" rel="noopener">Contributor guide</a></div>
 </div>
 </section>
