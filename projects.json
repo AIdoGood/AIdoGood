@@ -21,7 +21,7 @@
     "remote": true,
     "links": [
       {
-        "label": "Docs",
+        "label": "Live site",
         "url": "https://bio-learn.github.io/"
       },
       {
@@ -312,7 +312,7 @@
     "status": "open",
     "links": [
       {
-        "label": "Live map",
+        "label": "Live site",
         "url": "https://moqri-lab.org/KnowledgeMap/ad/"
       },
       {
@@ -356,7 +356,7 @@
     "remote": true,
     "links": [
       {
-        "label": "Live dashboard",
+        "label": "Live site",
         "url": "https://moqri-lab.org/grants/"
       },
       {
@@ -403,8 +403,8 @@
     "remote": true,
     "links": [
       {
-        "label": "Team code on GitHub",
-        "url": "https://github.com/SVAI/Undiagnosed-1"
+        "label": "GitHub",
+        "url": "https://github.com/patient-hackathons/Undiagnosed-1"
       },
       {
         "label": "Event listing",
@@ -432,8 +432,8 @@
       }
     ],
     "status": "open",
-    "site": "https://github.com/SVAI/Undiagnosed-1",
-    "repo": "SVAI/Undiagnosed-1",
+    "site": "https://github.com/patient-hackathons/Undiagnosed-1",
+    "repo": "patient-hackathons/Undiagnosed-1",
     "snapshot": "img/undiagnosed-1.webp",
     "tags": [
       "health"

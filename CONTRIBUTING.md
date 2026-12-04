@@ -25,7 +25,7 @@ Please don't put email addresses, phone numbers or other personal contact detail
 
 ## Issue and pull request templates
 
-This repo includes ready-made forms you can copy into any AIdoGood project's repo: `.github/ISSUE_TEMPLATE/report-issue.yml` (report a problem, including source-data problems), `.github/ISSUE_TEMPLATE/suggest-data.yml` (suggest a dataset) and `.github/pull_request_template.md` (fix an issue). Once a project's repo has them, set `issueForm` and `dataForm` for that project in `projects.json` so the site opens the right form.
+This repo includes ready-made forms, already added to each Moqri-Lab project repo and ready to copy into new ones: `.github/ISSUE_TEMPLATE/report-issue.yml` (report a problem, including source-data problems), `.github/ISSUE_TEMPLATE/suggest-data.yml` (suggest a dataset) and `.github/pull_request_template.md` (fix an issue). Once a project's repo has them, set `issueForm` and `dataForm` for that project in `projects.json` so the site opens the right form.
 
 ## Pull requests
 
