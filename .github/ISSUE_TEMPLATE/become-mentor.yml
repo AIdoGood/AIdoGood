@@ -1,0 +1,29 @@
+name: Become a mentor
+description: Join AIdoGood as a mentor for one or more projects.
+title: "[Mentor] "
+labels: ["new mentor"]
+body:
+  - type: input
+    id: name
+    attributes: {label: Name}
+    validations: {required: true}
+  - type: input
+    id: title
+    attributes: {label: Title and affiliation}
+    validations: {required: true}
+  - type: input
+    id: url
+    attributes: {label: Profile link, description: LinkedIn, lab or personal page (https)}
+  - type: input
+    id: expertise
+    attributes: {label: Expertise, description: Comma-separated}
+  - type: textarea
+    id: projects
+    attributes: {label: Projects you'd mentor, description: Existing AIdoGood projects, or a new one (please also open a "Propose a project" issue).}
+  - type: checkboxes
+    id: agree
+    attributes:
+      label: Commitments
+      options:
+        - label: I can give volunteers a few hours a month and will follow the AIdoGood code of conduct.
+          required: true

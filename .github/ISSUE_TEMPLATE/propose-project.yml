@@ -1,0 +1,45 @@
+name: Propose a project
+description: List an AI-for-good project that volunteers can join.
+title: "[Project] "
+labels: ["new project"]
+body:
+  - type: markdown
+    attributes:
+      value: Thanks for adding a project to AIdoGood. A maintainer will review it and add it to the site, or you can open a pull request that edits `projects.json` yourself.
+  - type: input
+    id: title
+    attributes: {label: Project title}
+    validations: {required: true}
+  - type: textarea
+    id: summary
+    attributes: {label: Summary, description: Two or three sentences on what the project does and why it matters.}
+    validations: {required: true}
+  - type: textarea
+    id: tasks
+    attributes: {label: What volunteers will do, description: One task per line.}
+    validations: {required: true}
+  - type: input
+    id: skills
+    attributes: {label: Skills, description: Comma-separated, e.g. Python, data cleaning, UX design}
+  - type: input
+    id: hours
+    attributes: {label: Hours per week, placeholder: "5–10"}
+  - type: input
+    id: links
+    attributes: {label: Links, description: Live site, GitHub repo or paper (https only)}
+  - type: input
+    id: mentor
+    attributes: {label: Mentor name and affiliation}
+    validations: {required: true}
+  - type: input
+    id: mentor_url
+    attributes: {label: Mentor profile link, description: LinkedIn, lab or personal page}
+  - type: checkboxes
+    id: agree
+    attributes:
+      label: Commitments
+      options:
+        - label: The project's outputs will be open (open-source code, open data or open-access writing) where possible.
+          required: true
+        - label: I will follow the AIdoGood code of conduct and respond to volunteers within a week.
+          required: true

@@ -39,7 +39,8 @@
       "name": "Mahdi Moqri, PhD",
       "affiliation": "Faculty, Harvard Medical School",
       "url": "https://www.linkedin.com/in/mahdi-moqri/"
-    }
+    },
+    "lead": null
   },
   {
     "id": "hospital-price-transparency",
@@ -71,15 +72,15 @@
       }
     ],
     "benefits": [
-      "Hands-on experience with real public-health data",
-      "Co-authorship on papers and open-source tools"
+      "Hands-on experience with real public-health data"
     ],
     "status": "open",
     "mentor": {
       "name": "Mahdi Moqri, PhD",
       "affiliation": "Faculty, Harvard Medical School",
       "url": "https://www.linkedin.com/in/mahdi-moqri/"
-    }
+    },
+    "lead": null
   },
   {
     "id": "human-aging-atlas",
@@ -111,15 +112,15 @@
       }
     ],
     "benefits": [
-      "Hands-on experience with multi-omics aging data and mentorship",
-      "Co-authorship on papers and open-source tools"
+      "Hands-on experience with multi-omics aging data and mentorship"
     ],
     "status": "open",
     "mentor": {
       "name": "Mahdi Moqri, PhD",
       "affiliation": "Faculty, Harvard Medical School",
       "url": "https://www.linkedin.com/in/mahdi-moqri/"
-    }
+    },
+    "lead": null
   },
   {
     "id": "alzheimers-literature",
@@ -140,8 +141,7 @@
     "hours": "5–10",
     "remote": true,
     "benefits": [
-      "Hands-on research experience and mentorship",
-      "Co-authorship on papers and open-source tools"
+      "Hands-on research experience and mentorship"
     ],
     "status": "open",
     "links": [
@@ -158,7 +158,8 @@
       "name": "Mahdi Moqri, PhD",
       "affiliation": "Faculty, Harvard Medical School",
       "url": "https://www.linkedin.com/in/mahdi-moqri/"
-    }
+    },
+    "lead": null
   },
   {
     "id": "ad-funding-dashboard",
@@ -189,14 +190,14 @@
       }
     ],
     "benefits": [
-      "Hands-on experience with real research-funding data",
-      "Co-authorship on papers and open-source tools"
+      "Hands-on experience with real research-funding data"
     ],
     "status": "open",
     "mentor": {
       "name": "Mahdi Moqri, PhD",
       "affiliation": "Faculty, Harvard Medical School",
       "url": "https://www.linkedin.com/in/mahdi-moqri/"
-    }
+    },
+    "lead": null
   }
 ]
