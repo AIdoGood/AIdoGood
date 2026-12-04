@@ -3,7 +3,7 @@
     "id": "aidogood-platform",
     "title": "Build the AIdoGood volunteer–mentor platform",
     "lead": "Mahdi Moqri, PhD",
-    "summary": "AIdoGood connects volunteers with mentors on open AI-for-good projects in health and science. Hundreds of people from over 40 countries answered our first call. Help turn this simple site into a real open-source platform that matches each volunteer with the right project and mentor, and shows the impact of their work.",
+    "summary": "AIdoGood connects volunteers with mentors on open AI-for-good projects in health and science. Hundreds of people from over 40 countries answered our first call. Help turn this site into a real open-source platform that matches each volunteer with the right project and mentor, and shows the impact of their work.",
     "tasks": [
       "Project pages: let mentors post and update their own projects, with goals, starter tasks and links",
       "Volunteer profiles and matching: skills, time zone and hours, and AI-assisted suggestions of the best-fit projects",
@@ -30,7 +30,11 @@
     "status": "open",
     "links": [
       {
-        "label": "GitHub",
+        "label": "This site's code",
+        "url": "https://github.com/AIdoGood/AIdoGood.github.io"
+      },
+      {
+        "label": "AIdoGood on GitHub",
         "url": "https://github.com/AIdoGood"
       }
     ]

@@ -1,6 +1,6 @@
-# AIdoGood Volunteer Projects
+# AIdoGood
 
-A static site (GitHub Pages) listing mentored AI-for-good volunteer projects, with a direct sign-up form.
+AIdoGood connects volunteers with mentors on open AI-for-good projects. This repo is the site itself, and building it is one of the projects ("Build the AIdoGood volunteer–mentor platform"). It is a static site (GitHub Pages) listing mentored AI-for-good volunteer projects, with a direct sign-up form.
 
 ## Add or edit a project
 Edit `projects.json`. Each project has: `id`, `title`, `lead`, `summary`, `tasks`, `skills`, `hours`, `remote`, `links`, `benefits`, `status` (`open` or `closed`). Commit, and the site updates in about a minute.
