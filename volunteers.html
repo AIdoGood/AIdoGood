@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Volunteers · AIdoGood</title>
+<meta name="description" content="AIdoGood volunteers and their public contributions on GitHub.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@600;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#f4f6f5,#0c1414);--card:light-dark(#fff,#142020);--ink:light-dark(#13202b,#e6eeec);--mut:light-dark(#5a6a70,#9aadab);--line:light-dark(#dfe6e4,#24403e);--teal:#0f5c5a;--teal2:light-dark(#e3efed,#173332);--acc:#ff6b4a;--lnk:light-dark(#0f5c5a,#6fd1c9)}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.5 Inter,system-ui,sans-serif;overflow-x:clip}
+h1{font-family:Archivo,Inter,sans-serif;line-height:1.15;margin:0}
+a{color:var(--lnk)}
+header{background:var(--teal);color:#fff;padding:14px max(3vw,14px) 18px}
+header .in,main,footer .in{max-width:1100px;margin:auto}
+.nav{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:10px;margin-bottom:12px}.nav a{color:#fff;text-decoration:none}.nav span{display:flex;gap:18px;font-weight:600;font-size:15px}.nav span a{opacity:.85}.nav span a:hover,.nav span a[aria-current]{opacity:1;text-decoration:underline}.brand{font:800 20px Archivo}
+header h1{font-size:clamp(24px,3vw,32px)}header p{margin:6px 0 0;max-width:90ch;opacity:.92;font-size:15px}
+.stats{display:flex;flex-wrap:wrap;gap:18px;margin-top:10px;font-size:14px;opacity:.92}.stats b{font:800 16px Archivo;margin-right:4px}
+main{padding:14px max(3vw,14px) 28px}
+.bar{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:10px}
+.bar input,.bar select{min-height:42px;padding:8px 12px;border:1px solid var(--line);border-radius:10px;background:var(--card);color:var(--ink);font-size:16px}
+.bar input{flex:1 1 240px}
+.tbl{background:var(--card);border:1px solid var(--line);border-radius:12px;overflow:hidden}
+table{width:100%;border-collapse:collapse;font-size:14.5px}
+th,td{text-align:left;padding:9px 12px;border-bottom:1px solid var(--line);vertical-align:middle}
+th{font-size:12.5px;font-weight:600;color:var(--mut);background:var(--teal2);white-space:nowrap}
+tbody tr:last-child td{border-bottom:0}
+.rk{width:44px;color:var(--mut);font-variant-numeric:tabular-nums}
+.nm{font-weight:600}.nm small{display:block;font-weight:400;color:var(--mut);font-size:12.5px}
+.num{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+.meter{display:flex;align-items:center;gap:8px;min-width:150px}.meter span{flex:1;height:8px;border-radius:4px;background:var(--teal2);overflow:hidden}.meter i{display:block;height:100%;background:var(--teal)}
+.meter b{font-weight:600;min-width:2.5em;text-align:right;font-variant-numeric:tabular-nums}
+.nw{white-space:nowrap}.muted{color:var(--mut)}
+.chip{font-size:12.5px;padding:2px 8px;border-radius:999px;background:var(--teal2);white-space:nowrap;text-decoration:none;color:var(--ink)}
+.note{font-size:13px;color:var(--mut);margin:10px 2px 0}
+footer{border-top:1px solid var(--line);padding:14px max(3vw,14px);font-size:14px;color:var(--mut)}
+@media(max-width:760px){thead{display:none}tr{display:grid;grid-template-columns:auto 1fr;padding:8px 0;border-bottom:1px solid var(--line)}tbody tr:last-child{border-bottom:0}td{border:0;padding:2px 12px}td.rk{grid-row:span 4;padding-top:4px}td[data-l]::before{content:attr(data-l)": ";color:var(--mut);font-size:12.5px}.meter{min-width:0}}
+</style></head><body>
+<header><div class="in">
+<nav class="nav"><a class="brand" href="./">AIdoGood</a><span><a href="./">Projects</a><a href="mentors.html">Mentors</a><a href="volunteers.html" aria-current="page">Volunteers</a></span></nav>
+<h1>Volunteers</h1>
+<p>The people building AIdoGood projects, ranked by their public contributions on GitHub. Want to be on this list? <a href="./" style="color:#fff">Pick a project</a> and start with its first three tasks.</p>
+<div class="stats" id="stats"></div>
+</div></header>
+
+<main>
+<div class="bar"><input id="q" type="search" placeholder="Search volunteers" aria-label="Search volunteers"><select id="proj" aria-label="Filter by project"><option value="">All projects</option></select></div>
+<div class="tbl"><table>
+<thead><tr><th class="rk">#</th><th>Volunteer</th><th>Project</th><th>Commits</th><th>Active</th><th>Profiles</th></tr></thead>
+<tbody id="rows"><tr><td colspan="6">Loading volunteers…</td></tr></tbody>
+</table></div>
+<p class="note" id="note"></p>
+</main>
+
+<footer><div class="in"><a href="./">All projects</a> · <a href="mentors.html">Mentors</a></div></footer>
+
+<script>
+{
+const $=s=>document.querySelector(s);
+const esc=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const ok=u=>/^https:\/\//.test(u||'');
+const fmt=d=>{if(!d)return '';const [y,m]=d.split('-');return new Date(+y,+m-1,1).toLocaleDateString('en-US',{month:'short',year:'numeric'})};
+let vols=[],titles={},repos={},asOf='';
+function render(){
+  const q=$('#q').value.trim().toLowerCase(),pf=$('#proj').value;
+  const list=vols.filter(v=>(!pf||v.project===pf)&&(!q||[v.name,v.affiliation,v.github,titles[v.project]].join(' ').toLowerCase().includes(q)));
+  const max=Math.max(1,...vols.map(v=>v.commits||0));
+  $('#rows').innerHTML=list.length?list.map((v,i)=>{
+    const prof=[ok(v.url)?`<a class="chip" href="${esc(v.url)}" target="_blank" rel="noopener">Profile</a>`:'',/^[\w-]+$/.test(v.github||'')?`<a class="chip" href="https://github.com/${esc(v.github)}" target="_blank" rel="noopener">GitHub</a>`:''].join(' ');
+    const repo=repos[v.project];
+    const commits=v.commits?`<a href="${esc(repo&&v.github?`https://github.com/${repo}/commits?author=${v.github}`:repo?`https://github.com/${repo}/graphs/contributors`:'#')}" target="_blank" rel="noopener" style="color:inherit;text-decoration:none"><div class="meter"><span><i style="width:${Math.max(2,Math.round(100*v.commits/max))}%"></i></span><b>${v.commits}</b></div></a>`:'<span class="muted">Non-code</span>';
+    return `<tr><td class="rk">${i+1}</td>
+     <td class="nm">${esc(v.name)}${v.affiliation?`<small>${esc(v.affiliation)}</small>`:''}</td>
+     <td data-l="Project"><a href="project.html#${esc(v.project)}">${esc(titles[v.project]||v.project)}</a></td>
+     <td data-l="Commits">${commits}</td>
+     <td data-l="Active" class="nw">${v.first?(fmt(v.first)===fmt(v.last)?fmt(v.first):`${fmt(v.first)} – ${fmt(v.last)}`):'<span class="muted">—</span>'}</td>
+     <td data-l="Profiles">${prof||'<span class="muted">—</span>'}</td></tr>`}).join(''):'<tr><td colspan="6">No volunteers match.</td></tr>';
+}
+Promise.all([fetch('volunteers.json',{cache:'no-store'}).then(r=>r.json()),fetch('projects.json',{cache:'no-store'}).then(r=>r.json()).catch(()=>[])])
+ .then(([v,p])=>{
+   vols=(v.volunteers||v).slice().sort((a,b)=>(b.commits||0)-(a.commits||0)||a.name.localeCompare(b.name));asOf=v.asOf||'';
+   p.forEach(x=>{titles[x.id]=x.title;repos[x.id]=x.repo});
+   const used=[...new Set(vols.map(x=>x.project))];
+   $('#proj').insertAdjacentHTML('beforeend',used.map(id=>`<option value="${esc(id)}">${esc(titles[id]||id)}</option>`).join(''));
+   const total=vols.reduce((s,x)=>s+(x.commits||0),0);
+   $('#stats').innerHTML=`<span><b>${vols.length}</b>volunteers</span><span><b>${total.toLocaleString()}</b>commits</span><span><b>${used.length}</b>project${used.length>1?'s':''}</span>`;
+   $('#note').textContent=`Commits are counted from each project's public GitHub history${asOf?` as of ${asOf}`:''}. "Non-code" means the person is credited by the project but has no commits under a name or email we could match; their work may be in data, testing, writing or review.`;
+   render()})
+ .catch(()=>{$('#rows').innerHTML='<tr><td colspan="6">Could not load volunteers.</td></tr>'});
+$('#q').addEventListener('input',render);$('#proj').addEventListener('change',render);
+}
+</script>
+</body></html>
