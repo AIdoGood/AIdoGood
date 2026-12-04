@@ -21,8 +21,8 @@
     "hours": "5–10",
     "remote": true,
     "benefits": [
-      "Build a product used by volunteers and mentors worldwide",
-      "Credit as a core contributor to an open-source platform"
+      "Contributions to a public open-source project, recorded on GitHub",
+      "Build a product used by volunteers and mentors worldwide"
     ],
     "status": "open",
     "links": [
@@ -72,6 +72,7 @@
       }
     ],
     "benefits": [
+      "Contributions to a public open-source project, recorded on GitHub",
       "Hands-on experience with real public-health data"
     ],
     "status": "open",
@@ -112,6 +113,7 @@
       }
     ],
     "benefits": [
+      "Contributions to a public open-source project, recorded on GitHub",
       "Hands-on experience with multi-omics aging data and mentorship"
     ],
     "status": "open",
@@ -141,6 +143,7 @@
     "hours": "5–10",
     "remote": true,
     "benefits": [
+      "Contributions to a public open-source project, recorded on GitHub",
       "Hands-on research experience and mentorship"
     ],
     "status": "open",
@@ -190,6 +193,7 @@
       }
     ],
     "benefits": [
+      "Contributions to a public open-source project, recorded on GitHub",
       "Hands-on experience with real research-funding data"
     ],
     "status": "open",
