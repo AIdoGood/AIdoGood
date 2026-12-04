@@ -102,7 +102,9 @@
     "snapshot": "img/human-aging-atlas.webp",
     "tags": [
       "aging"
-    ]
+    ],
+    "issueForm": "report-issue.yml",
+    "dataForm": "suggest-data.yml"
   },
   {
     "id": "aidogood-platform",
@@ -191,7 +193,9 @@
     "snapshot": "img/hospital-price-transparency.webp",
     "tags": [
       "health"
-    ]
+    ],
+    "issueForm": "report-issue.yml",
+    "dataForm": "suggest-data.yml"
   },
   {
     "id": "alzprevent",
@@ -236,7 +240,9 @@
     "tags": [
       "alzheimers",
       "health"
-    ]
+    ],
+    "issueForm": "report-issue.yml",
+    "dataForm": "suggest-data.yml"
   },
   {
     "id": "apoe4-science",
@@ -280,7 +286,9 @@
     "tags": [
       "alzheimers",
       "health"
-    ]
+    ],
+    "issueForm": "report-issue.yml",
+    "dataForm": "suggest-data.yml"
   },
   {
     "id": "alzheimers-literature",
@@ -323,7 +331,9 @@
     "snapshot": "img/alzheimers-literature.webp",
     "tags": [
       "alzheimers"
-    ]
+    ],
+    "issueForm": "report-issue.yml",
+    "dataForm": "suggest-data.yml"
   },
   {
     "id": "ad-funding-dashboard",
@@ -366,7 +376,9 @@
     "snapshot": "img/ad-funding-dashboard.webp",
     "tags": [
       "alzheimers"
-    ]
+    ],
+    "issueForm": "report-issue.yml",
+    "dataForm": "suggest-data.yml"
   },
   {
     "id": "undiagnosed-1",
