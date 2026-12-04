@@ -159,6 +159,68 @@
     ]
   },
   {
+    "id": "undiagnosed-1",
+    "title": "Undiagnosed-1: John's undiagnosed disease",
+    "summary": "A community effort to help find a diagnosis for John, a patient with a rare disease that has never been diagnosed. It builds on the open code from the 2019 SVAI Undiagnosed-1 hackathon, where a dozen teams combined genome sequencing and machine learning to look for a cause.",
+    "tasks": [
+      "Review the 2019 team analyses and summarize what each tried and found",
+      "Reproduce one team's variant-prioritization pipeline from its public code",
+      "Update the approaches with current tools and reference databases (for example ClinVar and gnomAD)",
+      "Write up open questions and candidate leads for clinicians and geneticists to review"
+    ],
+    "skills": [
+      "Genomics",
+      "Bioinformatics",
+      "Python",
+      "R",
+      "Variant interpretation",
+      "Rare disease"
+    ],
+    "hours": "5–10",
+    "remote": true,
+    "links": [
+      {
+        "label": "Team code on GitHub",
+        "url": "https://github.com/SVAI/Undiagnosed-1"
+      },
+      {
+        "label": "Event listing",
+        "url": "https://www.meetup.com/silicon-valley-artificial-intelligence/events/261312637"
+      },
+      {
+        "label": "DNAnexus write-up",
+        "url": "https://blog.dnanexus.com/2019-07-12-dnanexus-detectives"
+      },
+      {
+        "label": "Toronto team's page",
+        "url": "https://hlml-toronto.github.io/projects/undiagnosed"
+      }
+    ],
+    "benefits": [
+      "Contributions to a public open-source project, recorded on GitHub",
+      "Hands-on experience with rare-disease genomics"
+    ],
+    "mentor": {
+      "name": "Mahdi Moqri, PhD",
+      "affiliation": "Faculty, Harvard Medical School",
+      "url": "https://www.linkedin.com/in/mahdi-moqri/"
+    },
+    "leads": [
+      {
+        "name": "Mehrnoosh Emamifar",
+        "affiliation": "Northeastern University",
+        "url": "https://www.linkedin.com/in/mehrnoosh-emamifar/"
+      }
+    ],
+    "status": "open",
+    "site": "https://github.com/SVAI/Undiagnosed-1",
+    "repo": "SVAI/Undiagnosed-1",
+    "snapshot": "img/undiagnosed-1.webp",
+    "tags": [
+      "health"
+    ]
+  },
+  {
     "id": "hospital-price-transparency",
     "title": "Hospital Price Transparency Hub",
     "summary": "An open catalog of where every US hospital publishes its price transparency files: 6,166 Medicare-certified hospitals, each with its cms-hpt.txt entries, direct price-file links, and a compliance map. Help close the gaps and turn the catalog into research.",
@@ -389,62 +451,6 @@
     "snapshot": "img/alzprevent.webp",
     "tags": [
       "alzheimers",
-      "health"
-    ]
-  },
-  {
-    "id": "undiagnosed-1",
-    "title": "Undiagnosed-1: John's undiagnosed disease",
-    "summary": "A community effort to help find a diagnosis for John, a patient with a rare disease that has never been diagnosed. It builds on the open code from the 2019 SVAI Undiagnosed-1 hackathon, where a dozen teams combined genome sequencing and machine learning to look for a cause.",
-    "tasks": [
-      "Review the 2019 team analyses and summarize what each tried and found",
-      "Reproduce one team's variant-prioritization pipeline from its public code",
-      "Update the approaches with current tools and reference databases (for example ClinVar and gnomAD)",
-      "Write up open questions and candidate leads for clinicians and geneticists to review"
-    ],
-    "skills": [
-      "Genomics",
-      "Bioinformatics",
-      "Python",
-      "R",
-      "Variant interpretation",
-      "Rare disease"
-    ],
-    "hours": "5–10",
-    "remote": true,
-    "links": [
-      {
-        "label": "Team code on GitHub",
-        "url": "https://github.com/SVAI/Undiagnosed-1"
-      },
-      {
-        "label": "Event listing",
-        "url": "https://www.meetup.com/silicon-valley-artificial-intelligence/events/261312637"
-      },
-      {
-        "label": "DNAnexus write-up",
-        "url": "https://blog.dnanexus.com/2019-07-12-dnanexus-detectives"
-      },
-      {
-        "label": "Toronto team's page",
-        "url": "https://hlml-toronto.github.io/projects/undiagnosed"
-      }
-    ],
-    "benefits": [
-      "Contributions to a public open-source project, recorded on GitHub",
-      "Hands-on experience with rare-disease genomics"
-    ],
-    "mentor": {
-      "name": "Mahdi Moqri, PhD",
-      "affiliation": "Faculty, Harvard Medical School",
-      "url": "https://www.linkedin.com/in/mahdi-moqri/"
-    },
-    "leads": [],
-    "status": "open",
-    "site": "https://github.com/SVAI/Undiagnosed-1",
-    "repo": "SVAI/Undiagnosed-1",
-    "snapshot": "img/undiagnosed-1.webp",
-    "tags": [
       "health"
     ]
   }
