@@ -88,7 +88,7 @@ function render(){
   $('#sOpen').textContent=projects.filter(p=>p.status!=='closed').length;
   $('#grid').innerHTML=list.length?list.map(p=>`<article class="card ${p.status==='closed'?'closed':''}">
     <h3>${esc(p.title)}${p.status==='closed'?'<span class="tag">Closed</span>':''}</h3>
-    ${p.lead?`<div class="lead">Led by ${esc(p.lead)}</div>`:''}
+    ${p.mentor?`<div class="lead">Mentor: ${/^https:\/\//.test(p.mentor.url||'')?`<a href="${esc(p.mentor.url)}" target="_blank" rel="noopener">${esc(p.mentor.name)}</a>`:esc(p.mentor.name)}${p.mentor.affiliation?` · ${esc(p.mentor.affiliation)}`:''}</div>`:''}
     <p>${esc(p.summary)}</p>
     ${(p.tasks||[]).length?`<div><div class="lbl">What you'll do</div><ul>${p.tasks.map(t=>`<li>${esc(t)}</li>`).join('')}</ul></div>`:''}
     ${(p.benefits||[]).length?`<div><div class="lbl">What you'll get</div><ul>${p.benefits.map(t=>`<li>${esc(t)}</li>`).join('')}</ul></div>`:''}

@@ -2,7 +2,6 @@
   {
     "id": "aidogood-platform",
     "title": "Build the AIdoGood volunteer–mentor platform",
-    "lead": "Mahdi Moqri, PhD",
     "summary": "AIdoGood connects volunteers with mentors on open AI-for-good projects in health and science. Hundreds of people from over 40 countries answered our first call. Help turn this site into a real open-source platform that matches each volunteer with the right project and mentor, and shows the impact of their work.",
     "tasks": [
       "Project pages: let mentors post and update their own projects, with goals, starter tasks and links",
@@ -37,12 +36,16 @@
         "label": "AIdoGood on GitHub",
         "url": "https://github.com/AIdoGood"
       }
-    ]
+    ],
+    "mentor": {
+      "name": "Mahdi Moqri, PhD",
+      "affiliation": "Instructor in Medicine, Harvard Medical School",
+      "url": "https://moqri-lab.org/"
+    }
   },
   {
     "id": "hospital-price-transparency",
     "title": "Hospital Price Transparency Hub",
-    "lead": "Mahdi Moqri, PhD",
     "summary": "An open catalog of where every US hospital publishes its price transparency files: 6,166 Medicare-certified hospitals, each with its cms-hpt.txt entries, direct price-file links, and a compliance map. Help close the gaps and turn the catalog into research.",
     "tasks": [
       "Find and verify missing hospital websites (about 140 have no known domain) via pull requests to the registry",
@@ -74,12 +77,16 @@
       "Co-authorship on papers and open-source tools",
       "Recommendation letter for strong contributions"
     ],
-    "status": "open"
+    "status": "open",
+    "mentor": {
+      "name": "Mahdi Moqri, PhD",
+      "affiliation": "Instructor in Medicine, Harvard Medical School",
+      "url": "https://moqri-lab.org/"
+    }
   },
   {
     "id": "human-aging-atlas",
     "title": "Human Aging Atlas",
-    "lead": "Mahdi Moqri, PhD",
     "summary": "A source-traceable reference for human aging evidence across biological layers: about 2,000 genes, 984 CpG sites, 575 proteins, 270 metabolites and 1,154 Reactome pathways in one searchable site, with the source behind every record.",
     "tasks": [
       "Add new aging evidence sources while keeping every record traceable to its source",
@@ -111,12 +118,16 @@
       "Co-authorship on papers and open-source tools",
       "Recommendation letter for strong contributions"
     ],
-    "status": "open"
+    "status": "open",
+    "mentor": {
+      "name": "Mahdi Moqri, PhD",
+      "affiliation": "Instructor in Medicine, Harvard Medical School",
+      "url": "https://moqri-lab.org/"
+    }
   },
   {
     "id": "alzheimers-literature",
     "title": "Alzheimer's Disease Mechanism Map",
-    "lead": "Mahdi Moqri, PhD",
     "summary": "A literature-based causal map of every leading Alzheimer's mechanism, from genetic and non-genetic causes to dementia: 8 arms, 96 states, 182 causal steps and 31 therapies, with every arrow backed by verified abstract quotes from 227 papers.",
     "tasks": [
       "Curate new evidence from recent papers, especially for the 29 proposed or contested steps",
@@ -147,12 +158,16 @@
         "label": "GitHub",
         "url": "https://github.com/Moqri-Lab/KnowledgeMap"
       }
-    ]
+    ],
+    "mentor": {
+      "name": "Mahdi Moqri, PhD",
+      "affiliation": "Instructor in Medicine, Harvard Medical School",
+      "url": "https://moqri-lab.org/"
+    }
   },
   {
     "id": "ad-funding-dashboard",
     "title": "Alzheimer's Disease Funding Dashboard",
-    "lead": "Mahdi Moqri, PhD",
     "summary": "An open dashboard of who funds Alzheimer's and dementia research worldwide: about 48,000 awards from the OpenAlex snapshot, explorable by year, funder, country, mechanism and research area, with CSV downloads.",
     "tasks": [
       "Improve how awards are matched to Alzheimer's and other dementias, beyond simple text matching",
@@ -183,6 +198,11 @@
       "Co-authorship on papers and open-source tools",
       "Recommendation letter for strong contributions"
     ],
-    "status": "open"
+    "status": "open",
+    "mentor": {
+      "name": "Mahdi Moqri, PhD",
+      "affiliation": "Instructor in Medicine, Harvard Medical School",
+      "url": "https://moqri-lab.org/"
+    }
   }
 ]
