@@ -386,6 +386,91 @@
     "dataForm": "suggest-data.yml"
   },
   {
+    "id": "expert-wiki",
+    "title": "expert.wiki",
+    "summary": "Plain-language summaries of leading researchers' published work in aging and Alzheimer's disease, starting with 32 researchers. Visitors can ask an expert's papers a question and get answers that cite their sources, or have an abstract reviewed by a panel of experts.",
+    "tasks": [
+      "Check each expert's key findings and summaries against their papers",
+      "Test the Ask box and panel review, and report wrong or unsupported answers",
+      "Find broken links, missing papers and outdated profiles",
+      "Improve search, sorting and the mobile layout",
+      "Add new researchers and topics"
+    ],
+    "skills": [
+      "Python",
+      "Biomedical literature",
+      "LLMs / NLP",
+      "HTML / CSS"
+    ],
+    "hours": "5–10",
+    "remote": true,
+    "links": [
+      {
+        "label": "Live site",
+        "url": "https://expert.wiki/"
+      },
+      {
+        "label": "GitHub",
+        "url": "https://github.com/moqri/expert-wiki"
+      }
+    ],
+    "mentor": {
+      "name": "Mahdi Moqri, PhD",
+      "affiliation": "Faculty, Harvard Medical School",
+      "url": "https://www.linkedin.com/in/mahdi-moqri/"
+    },
+    "leads": [],
+    "status": "open",
+    "site": "https://expert.wiki/",
+    "repo": "moqri/expert-wiki",
+    "snapshot": "img/expert-wiki.webp",
+    "tags": [
+      "aging",
+      "alzheimers"
+    ]
+  },
+  {
+    "id": "simplelaw-wiki",
+    "title": "simplelaw.wiki",
+    "summary": "U.S. law in plain language: every provision of the Constitution and every federal crime in Title 18, plus Massachusetts, California and New York crimes, with each section color-coded to show the act, mental state and penalty, and every citation linked to its official source.",
+    "tasks": [
+      "Check plain-language summaries and crime breakdowns against the official text",
+      "Find broken citations, missing sections and outdated amendments",
+      "Improve search, filters and readability on phones",
+      "Add plain-language explainers for common legal terms",
+      "Add more states and chapters"
+    ],
+    "skills": [
+      "Python",
+      "Law or policy interest",
+      "Writing",
+      "HTML / CSS"
+    ],
+    "hours": "3–5",
+    "remote": true,
+    "links": [
+      {
+        "label": "Live site",
+        "url": "https://simplelaw.wiki/"
+      },
+      {
+        "label": "GitHub",
+        "url": "https://github.com/moqri/crimes-explained"
+      }
+    ],
+    "mentor": {
+      "name": "Mahdi Moqri, PhD",
+      "affiliation": "Faculty, Harvard Medical School",
+      "url": "https://www.linkedin.com/in/mahdi-moqri/"
+    },
+    "leads": [],
+    "status": "open",
+    "site": "https://simplelaw.wiki/",
+    "repo": "moqri/crimes-explained",
+    "snapshot": "img/simplelaw-wiki.webp",
+    "tags": []
+  },
+  {
     "id": "undiagnosed-1",
     "title": "Undiagnosed-1: John's undiagnosed disease",
     "summary": "A community effort to help find a diagnosis for John, a patient with a rare disease that has never been diagnosed. It builds on the open code from the 2019 SVAI Undiagnosed-1 hackathon, where a dozen teams combined genome sequencing and machine learning to look for a cause.",
