@@ -268,6 +268,101 @@
     ]
   },
   {
+    "id": "alzprevent",
+    "title": "Alzheimer's Prevention (alzprevent.org)",
+    "summary": "A community resource on preventing Alzheimer's disease: the 14 modifiable risk factors, what randomized trials show, drugs tested for prevention, and prevention trials, with every figure linked to its source.",
+    "tasks": [
+      "Add new prevention trials and results as they are published",
+      "Check every figure and claim against its source",
+      "Write plain-language summaries of key trials",
+      "Improve accessibility, search and mobile layout"
+    ],
+    "skills": [
+      "Science writing",
+      "Epidemiology",
+      "Clinical trials",
+      "Python",
+      "HTML / CSS"
+    ],
+    "hours": "3–5",
+    "remote": true,
+    "links": [
+      {
+        "label": "Live site",
+        "url": "https://alzprevent.org/"
+      },
+      {
+        "label": "GitHub",
+        "url": "https://github.com/Moqri-Lab/AlzPrevention"
+      }
+    ],
+    "benefits": [
+      "Contributions to a public open-source project, recorded on GitHub",
+      "Experience in evidence-based health communication"
+    ],
+    "mentor": {
+      "name": "Mahdi Moqri, PhD",
+      "affiliation": "Faculty, Harvard Medical School",
+      "url": "https://www.linkedin.com/in/mahdi-moqri/"
+    },
+    "leads": [],
+    "status": "open",
+    "site": "https://alzprevent.org/",
+    "repo": "Moqri-Lab/AlzPrevention",
+    "snapshot": "img/alzprevent.webp",
+    "tags": [
+      "alzheimers",
+      "health"
+    ]
+  },
+  {
+    "id": "apoe4-science",
+    "title": "APOE4.science",
+    "summary": "A community resource for people with two copies of APOE4, the highest-risk common genotype for Alzheimer's: what it means, plus evidence, drugs, trials, data resources and papers in one place, with every figure linked to its source.",
+    "tasks": [
+      "Track new trials, drugs and papers for APOE4 carriers and keep pages current",
+      "Check every figure and claim against its source",
+      "Make the site clearer for people who just learned they are ε4/ε4",
+      "Improve accessibility, search and mobile layout"
+    ],
+    "skills": [
+      "Science writing",
+      "Biomedical literature",
+      "Python",
+      "HTML / CSS"
+    ],
+    "hours": "3–5",
+    "remote": true,
+    "links": [
+      {
+        "label": "Live site",
+        "url": "https://apoe4.science/"
+      },
+      {
+        "label": "GitHub",
+        "url": "https://github.com/Moqri-Lab/APOE4.science"
+      }
+    ],
+    "benefits": [
+      "Contributions to a public open-source project, recorded on GitHub",
+      "Experience in evidence-based health communication"
+    ],
+    "mentor": {
+      "name": "Mahdi Moqri, PhD",
+      "affiliation": "Faculty, Harvard Medical School",
+      "url": "https://www.linkedin.com/in/mahdi-moqri/"
+    },
+    "leads": [],
+    "status": "open",
+    "site": "https://apoe4.science/",
+    "repo": "Moqri-Lab/APOE4.science",
+    "snapshot": "img/apoe4-science.webp",
+    "tags": [
+      "alzheimers",
+      "health"
+    ]
+  },
+  {
     "id": "alzheimers-literature",
     "title": "Alzheimer's Disease Mechanism Map",
     "summary": "A literature-based causal map of every leading Alzheimer's mechanism, from genetic and non-genetic causes to dementia: 8 arms, 96 states, 182 causal steps and 31 therapies, with every arrow backed by verified abstract quotes from 227 papers.",
@@ -357,101 +452,6 @@
     "snapshot": "img/ad-funding-dashboard.webp",
     "tags": [
       "alzheimers"
-    ]
-  },
-  {
-    "id": "apoe4-science",
-    "title": "APOE4.science",
-    "summary": "A community resource for people with two copies of APOE4, the highest-risk common genotype for Alzheimer's: what it means, plus evidence, drugs, trials, data resources and papers in one place, with every figure linked to its source.",
-    "tasks": [
-      "Track new trials, drugs and papers for APOE4 carriers and keep pages current",
-      "Check every figure and claim against its source",
-      "Make the site clearer for people who just learned they are ε4/ε4",
-      "Improve accessibility, search and mobile layout"
-    ],
-    "skills": [
-      "Science writing",
-      "Biomedical literature",
-      "Python",
-      "HTML / CSS"
-    ],
-    "hours": "3–5",
-    "remote": true,
-    "links": [
-      {
-        "label": "Live site",
-        "url": "https://apoe4.science/"
-      },
-      {
-        "label": "GitHub",
-        "url": "https://github.com/Moqri-Lab/APOE4.science"
-      }
-    ],
-    "benefits": [
-      "Contributions to a public open-source project, recorded on GitHub",
-      "Experience in evidence-based health communication"
-    ],
-    "mentor": {
-      "name": "Mahdi Moqri, PhD",
-      "affiliation": "Faculty, Harvard Medical School",
-      "url": "https://www.linkedin.com/in/mahdi-moqri/"
-    },
-    "leads": [],
-    "status": "open",
-    "site": "https://apoe4.science/",
-    "repo": "Moqri-Lab/APOE4.science",
-    "snapshot": "img/apoe4-science.webp",
-    "tags": [
-      "alzheimers",
-      "health"
-    ]
-  },
-  {
-    "id": "alzprevent",
-    "title": "Alzheimer's Prevention (alzprevent.org)",
-    "summary": "A community resource on preventing Alzheimer's disease: the 14 modifiable risk factors, what randomized trials show, drugs tested for prevention, and prevention trials, with every figure linked to its source.",
-    "tasks": [
-      "Add new prevention trials and results as they are published",
-      "Check every figure and claim against its source",
-      "Write plain-language summaries of key trials",
-      "Improve accessibility, search and mobile layout"
-    ],
-    "skills": [
-      "Science writing",
-      "Epidemiology",
-      "Clinical trials",
-      "Python",
-      "HTML / CSS"
-    ],
-    "hours": "3–5",
-    "remote": true,
-    "links": [
-      {
-        "label": "Live site",
-        "url": "https://alzprevent.org/"
-      },
-      {
-        "label": "GitHub",
-        "url": "https://github.com/Moqri-Lab/AlzPrevention"
-      }
-    ],
-    "benefits": [
-      "Contributions to a public open-source project, recorded on GitHub",
-      "Experience in evidence-based health communication"
-    ],
-    "mentor": {
-      "name": "Mahdi Moqri, PhD",
-      "affiliation": "Faculty, Harvard Medical School",
-      "url": "https://www.linkedin.com/in/mahdi-moqri/"
-    },
-    "leads": [],
-    "status": "open",
-    "site": "https://alzprevent.org/",
-    "repo": "Moqri-Lab/AlzPrevention",
-    "snapshot": "img/alzprevent.webp",
-    "tags": [
-      "alzheimers",
-      "health"
     ]
   }
 ]
