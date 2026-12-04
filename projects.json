@@ -39,7 +39,7 @@
       "affiliation": "Faculty, Harvard Medical School",
       "url": "https://www.linkedin.com/in/mahdi-moqri/"
     },
-    "lead": null
+    "leads": []
   },
   {
     "id": "biolearn",
@@ -78,12 +78,19 @@
       "affiliation": "Faculty, Harvard Medical School",
       "url": "https://www.linkedin.com/in/mahdi-moqri/"
     },
-    "lead": {
-      "name": "Seth Paulson",
-      "affiliation": "Biolearn Lead",
-      "url": "https://www.linkedin.com/in/seth-paulson-6ba80226/"
-    },
-    "status": "open"
+    "status": "open",
+    "leads": [
+      {
+        "name": "Seth Paulson",
+        "affiliation": "Biolearn Lead",
+        "url": "https://www.linkedin.com/in/seth-paulson-6ba80226/"
+      },
+      {
+        "name": "Marc Balestreri",
+        "affiliation": "Biolearn Contributor",
+        "url": "https://www.linkedin.com/in/marcbal/"
+      }
+    ]
   },
   {
     "id": "hospital-price-transparency",
@@ -124,7 +131,7 @@
       "affiliation": "Faculty, Harvard Medical School",
       "url": "https://www.linkedin.com/in/mahdi-moqri/"
     },
-    "lead": null
+    "leads": []
   },
   {
     "id": "human-aging-atlas",
@@ -165,11 +172,13 @@
       "affiliation": "Faculty, Harvard Medical School",
       "url": "https://www.linkedin.com/in/mahdi-moqri/"
     },
-    "lead": {
-      "name": "Dr. Bashit",
-      "affiliation": "",
-      "url": ""
-    }
+    "leads": [
+      {
+        "name": "Dr. Bashit",
+        "affiliation": "",
+        "url": ""
+      }
+    ]
   },
   {
     "id": "alzheimers-literature",
@@ -209,7 +218,7 @@
       "affiliation": "Faculty, Harvard Medical School",
       "url": "https://www.linkedin.com/in/mahdi-moqri/"
     },
-    "lead": null
+    "leads": []
   },
   {
     "id": "ad-funding-dashboard",
@@ -249,6 +258,6 @@
       "affiliation": "Faculty, Harvard Medical School",
       "url": "https://www.linkedin.com/in/mahdi-moqri/"
     },
-    "lead": null
+    "leads": []
   }
 ]
