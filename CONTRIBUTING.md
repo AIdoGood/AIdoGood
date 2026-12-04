@@ -6,7 +6,7 @@ AIdoGood is a community resource: an open directory of AI-for-good projects wher
 
 - **List a project.** Fill in the [Propose a project](https://github.com/AIdoGood/AIdoGood/issues/new?template=propose-project.yml) form on GitHub.
 - **Become a mentor.** Fill in the [Become a mentor](https://github.com/AIdoGood/AIdoGood/issues/new?template=become-mentor.yml) form on GitHub.
-- **Volunteer on a project.** Pick one on the site and follow the four steps on its page: report an issue, vote on issues, fix one with a pull request, then propose an improvement.
+- **Volunteer on a project.** Pick one on the site and follow the five steps on its page: report an issue, vote on issues, suggest the best fix, fix one with a pull request, then propose an improvement.
 - **Lead a project.** Each project has a project lead who coordinates volunteers day to day with the mentor. Open lead roles are marked on the site; apply with the "Apply to lead" form on each project's page.
 - **Improve the site.** Building this platform is itself a project. Look for issues labeled `good first issue`, or propose your own idea.
 

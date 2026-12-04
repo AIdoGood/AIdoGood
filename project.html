@@ -57,7 +57,7 @@ footer{border-top:1px solid var(--line);padding:14px max(3vw,14px);font-size:14p
 <a class="snap" id="snap" target="_blank" rel="noopener" hidden><img id="snapImg" alt="" width="960" height="600"><span>Open the site ↗</span></a>
 <section class="box">
 <h2>How to contribute</h2>
-<p class="note" style="margin:0 0 8px">Four steps, in order. Each happens on the project's GitHub, so your work is public and credited to you. You'll need a free GitHub account.</p>
+<p class="note" style="margin:0 0 8px">Five steps, in order. Each happens on the project's GitHub, so your work is public and credited to you. You'll need a free GitHub account.</p>
 <ol class="steps" id="steps"></ol>
 </section>
 
@@ -126,8 +126,11 @@ function show(){
    <li><h3>Vote on issues</h3>
      <p>Read the open issues and add a 👍 to the ones that matter most to users. Comment when you can add something useful: steps to reproduce it, another example, or a suggested fix. Votes decide what gets fixed first.</p>
      ${ext(vote,'Open issues, most voted first','btn p')}${ext(issues,'All open issues')}</li>
+   <li><h3>Suggest the best fix</h3>
+     <p>Pick a highly voted issue and comment with how you'd fix it: the likely cause, the change you'd make, and any trade-offs or alternatives. Read other people's suggestions too and add a 👍 to the best one. A clear plan agreed in the comments makes the pull request quick to review.</p>
+     ${ext(vote,'Top-voted issues','btn p')}</li>
    <li><h3>Fix an issue: submit a pull request</h3>
-     <p>Pick an open issue, ideally a highly voted one, and comment that you're taking it. Fork the repository, make a small focused change, and open a pull request that says <code>Fixes&nbsp;#123</code> with the issue number. Explain what you changed and how you checked it. A lead will review it with you.</p>
+     <p>Pick an issue with an agreed fix and comment that you're taking it. Fork the repository, make a small focused change, and open a pull request that says <code>Fixes&nbsp;#123</code> with the issue number. Explain what you changed and how you checked it. A lead will review it with you.</p>
      ${ext(pulls,'Pull requests','btn p')}${ext(contrib,'Repository and setup')}</li>
    <li><h3>Think and improve</h3>
      <p>Step back and ask what would make this project more useful: a new feature, a better data source, a clearer explanation, or a faster workflow. Write it up as a proposal: the problem, your idea, why it matters, and how you'd build it. Discuss it with the leads, then build it.</p>
