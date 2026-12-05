@@ -497,32 +497,12 @@
     "remote": true,
     "links": [
       {
-        "label": "GitHub",
-        "url": "https://github.com/AIdoGood/john"
-      },
-      {
-        "label": "John's case page",
+        "label": "Live site",
         "url": "https://researchtothepeople.notion.site/john"
       },
       {
-        "label": "Sundai Hack 152 (Dec 6, 2026)",
-        "url": "https://www.sundai.club/events/boston/sundai-hack-152-solving-john-s-undiagnosed-medical-case"
-      },
-      {
-        "label": "2019 hackathon code",
-        "url": "https://github.com/patient-hackathons/Undiagnosed-1"
-      },
-      {
-        "label": "2019 event listing",
-        "url": "https://www.meetup.com/silicon-valley-artificial-intelligence/events/261312637"
-      },
-      {
-        "label": "DNAnexus write-up",
-        "url": "https://blog.dnanexus.com/2019-07-12-dnanexus-detectives"
-      },
-      {
-        "label": "Toronto team's page",
-        "url": "https://hlml-toronto.github.io/projects/undiagnosed"
+        "label": "GitHub",
+        "url": "https://github.com/AIdoGood/john"
       }
     ],
     "mentor": {
@@ -538,7 +518,7 @@
       }
     ],
     "status": "open",
-    "site": "https://github.com/AIdoGood/john",
+    "site": "https://researchtothepeople.notion.site/john",
     "repo": "AIdoGood/john",
     "snapshot": "img/undiagnosed-1.webp",
     "tags": [
