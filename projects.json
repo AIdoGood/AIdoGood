@@ -1,5 +1,50 @@
 [
   {
+    "id": "aidogood-platform",
+    "title": "AIdoGood volunteer–mentor platform",
+    "summary": "AIdoGood is an open, community-run directory of AI-for-good projects in health and science. Hundreds of people from over 40 countries answered our first call. Help make this site clear, reliable and easy to contribute to.",
+    "tasks": [
+      "Test the site on phones, browsers and screen readers, and report problems",
+      "Check project details, links and volunteer counts for errors",
+      "Improve accessibility, mobile design and translations",
+      "Write onboarding guides and starter issues",
+      "Add new features that help volunteers find and start on projects"
+    ],
+    "skills": [
+      "JavaScript",
+      "HTML / CSS",
+      "GitHub",
+      "UX design",
+      "Writing",
+      "Community building"
+    ],
+    "hours": "5–10",
+    "remote": true,
+    "status": "open",
+    "links": [
+      {
+        "label": "Live site",
+        "url": "https://aidogood.github.io/AIdoGood/"
+      },
+      {
+        "label": "GitHub",
+        "url": "https://github.com/AIdoGood/AIdoGood"
+      }
+    ],
+    "mentor": {
+      "name": "Mahdi Moqri, PhD",
+      "affiliation": "Faculty, Harvard Medical School",
+      "url": "https://www.linkedin.com/in/mahdi-moqri/"
+    },
+    "leads": [],
+    "site": "https://aidogood.github.io/AIdoGood/",
+    "repo": "AIdoGood/AIdoGood",
+    "snapshot": "img/aidogood-platform.webp",
+    "tags": [],
+    "issueForm": "report-issue.yml",
+    "dataForm": "suggest-data.yml"
+  },
+  {
     "id": "human-aging-atlas",
     "title": "Human Aging Atlas",
     "summary": "A source-traceable reference for human aging evidence across biological layers: about 2,000 genes, 984 CpG sites, 575 proteins, 270 metabolites and 1,154 Reactome pathways in one searchable site, with the source behind every record.",
@@ -110,51 +155,6 @@
     "tags": [
       "aging"
     ]
-  },
-  {
-    "id": "aidogood-platform",
-    "title": "AIdoGood volunteer–mentor platform",
-    "summary": "AIdoGood is an open, community-run directory of AI-for-good projects in health and science. Hundreds of people from over 40 countries answered our first call. Help make this site clear, reliable and easy to contribute to.",
-    "tasks": [
-      "Test the site on phones, browsers and screen readers, and report problems",
-      "Check project details, links and volunteer counts for errors",
-      "Improve accessibility, mobile design and translations",
-      "Write onboarding guides and starter issues",
-      "Add new features that help volunteers find and start on projects"
-    ],
-    "skills": [
-      "JavaScript",
-      "HTML / CSS",
-      "GitHub",
-      "UX design",
-      "Writing",
-      "Community building"
-    ],
-    "hours": "5–10",
-    "remote": true,
-    "status": "open",
-    "links": [
-      {
-        "label": "Live site",
-        "url": "https://aidogood.github.io/AIdoGood/"
-      },
-      {
-        "label": "GitHub",
-        "url": "https://github.com/AIdoGood/AIdoGood"
-      }
-    ],
-    "mentor": {
-      "name": "Mahdi Moqri, PhD",
-      "affiliation": "Faculty, Harvard Medical School",
-      "url": "https://www.linkedin.com/in/mahdi-moqri/"
-    },
-    "leads": [],
-    "site": "https://aidogood.github.io/AIdoGood/",
-    "repo": "AIdoGood/AIdoGood",
-    "snapshot": "img/aidogood-platform.webp",
-    "tags": [],
-    "issueForm": "report-issue.yml",
-    "dataForm": "suggest-data.yml"
   },
   {
     "id": "hospital-price-transparency",
