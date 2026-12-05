@@ -1,8 +1,8 @@
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
-<title>Mentors · AIdoGood</title>
-<meta name="description" content="AIdoGood mentors and the projects they oversee.">
+<title>Mentors and project leads · AIdoGood</title>
+<meta name="description" content="AIdoGood mentors and project leads, and the projects they work on.">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@600;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
@@ -29,27 +29,33 @@ tr:last-child td{border-bottom:0}
 ul{margin:0;padding-left:16px;line-height:1.35;font-size:14px}li{margin:0}
 .chips{display:flex;flex-wrap:wrap;gap:4px}.chip{font-size:12.5px;padding:2px 8px;border-radius:999px;background:var(--teal2)}
 .plist{display:flex;flex-direction:column;gap:4px}.proj{display:block;padding:5px 10px;border:1px solid var(--line);border-left:3px solid var(--teal);border-radius:6px;font-size:13.5px;font-weight:500;line-height:1.3;text-decoration:none;color:var(--ink);background:var(--bg)}.proj:hover{border-color:var(--teal);color:var(--lnk)}
-.join{margin-top:12px;padding:14px 16px;background:var(--card);border:1px solid var(--line);border-radius:14px}
+.sec{font-size:20px;margin:16px 0 8px}.sec:first-of-type{margin-top:4px}.join{margin-top:12px;padding:14px 16px;background:var(--card);border:1px solid var(--line);border-radius:14px}
 .join h2{font-size:20px;margin-bottom:4px}.join p{margin:0}
 footer{border-top:1px solid var(--line);padding:14px max(3vw,14px);font-size:14px;color:var(--mut)}
 @media(max-width:700px){table{font-size:14px}thead{display:none}tr{display:grid;padding:12px 0;border-bottom:1px solid var(--line)}tr:last-child{border-bottom:0}td{border:0;padding:4px 16px}td::before{content:attr(data-l);display:block;font-size:12px;font-weight:600;color:var(--mut)}td:first-child::before{display:none}}
 </style></head><body>
 <header><div class="in">
-<nav class="nav"><a class="brand" href="./">AIdoGood</a><span><a href="./">Projects</a><a href="volunteers.html">Volunteers</a><a href="mentors.html" aria-current="page">Mentors</a></span></nav>
-<h1>Mentors</h1>
-<p>The people behind AIdoGood projects, with their expertise and the projects they oversee. Anyone can join.</p>
+<nav class="nav"><a class="brand" href="./">AIdoGood</a><span><a href="./">Projects</a><a href="volunteers.html">Volunteers</a><a href="mentors.html" aria-current="page">Mentors &amp; leads</a></span></nav>
+<h1>Mentors and project leads</h1>
+<p>Mentors are domain experts who propose projects and set their direction. Project leads run the build day to day. Anyone can join.</p>
 </div></header>
 
 <main>
-<div class="bar"><input id="q" type="search" placeholder="Search by name, expertise or project" aria-label="Search mentors"></div>
+<div class="bar"><input id="q" type="search" placeholder="Search by name, expertise or project" aria-label="Search mentors and leads"></div>
+<h2 class="sec">Mentors</h2>
 <div class="tbl"><table>
 <thead><tr><th style="width:24%">Mentor</th><th style="width:24%">Roles</th><th style="width:28%">Expertise</th><th>Projects</th></tr></thead>
 <tbody id="rows"><tr><td colspan="4">Loading mentors…</td></tr></tbody>
 </table></div>
 
+<h2 class="sec">Project leads</h2>
+<div class="tbl"><table>
+<thead><tr><th style="width:30%">Project lead</th><th>Leads</th></tr></thead>
+<tbody id="leads"><tr><td colspan="2">Loading project leads…</td></tr></tbody>
+</table></div>
 <section class="join">
-<h2>Become a mentor</h2>
-<p>Have an AI-for-good project, or want to support one? <a href="https://github.com/AIdoGood/AIdoGood/issues/new?template=become-mentor.yml" target="_blank" rel="noopener">Join as a mentor on GitHub</a>. Have a project too? <a href="https://github.com/AIdoGood/AIdoGood/issues/new?template=propose-project.yml" target="_blank" rel="noopener">Propose it</a>.</p>
+<h2>Join as a mentor or lead</h2>
+<p>Want to lead a project? <a href="https://github.com/AIdoGood/AIdoGood/issues/new?template=apply-to-lead.yml" target="_blank" rel="noopener">Apply to lead</a>. Have an AI-for-good project, or want to support one? <a href="https://github.com/AIdoGood/AIdoGood/issues/new?template=become-mentor.yml" target="_blank" rel="noopener">Join as a mentor on GitHub</a>. Have a project too? <a href="https://github.com/AIdoGood/AIdoGood/issues/new?template=propose-project.yml" target="_blank" rel="noopener">Propose it</a>.</p>
 </section>
 </main>
 
@@ -61,7 +67,7 @@ footer{border-top:1px solid var(--line);padding:14px max(3vw,14px);font-size:14p
 const $=s=>document.querySelector(s);
 const esc=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 
-let mentors=[],titles={};
+let mentors=[],titles={},leads=[];
 function render(){
   const q=$('#q').value.trim().toLowerCase();
   const list=mentors.filter(m=>!q||[m.name,m.title,(m.roles||[]).join(' '),(m.expertise||[]).join(' '),(m.projects||[]).map(id=>titles[id]||id).join(' ')].join(' ').toLowerCase().includes(q));
@@ -70,10 +76,14 @@ function render(){
     <td data-l="Roles">${(m.roles||[]).length?`<ul>${m.roles.map(r=>`<li>${esc(r)}</li>`).join('')}</ul>`:''}</td>
     <td data-l="Expertise"><div class="chips">${(m.expertise||[]).map(e=>`<span class="chip">${esc(e)}</span>`).join('')}</div></td>
     <td data-l="Projects"><div class="plist">${(m.projects||[]).map(id=>`<a class="proj" href="project.html#${esc(id)}">${esc(titles[id]||id)}</a>`).join('')}</div></td></tr>`}).join(''):'<tr><td colspan="4">No mentors match.</td></tr>';
+  const ll=leads.filter(l=>!q||[l.name,l.affiliation,l.projects.map(id=>titles[id]||id).join(' ')].join(' ').toLowerCase().includes(q));
+  $('#leads').innerHTML=ll.length?ll.map(l=>{const u=/^https:\/\//.test(l.url||'')?l.url:'';
+    return `<tr><td><div class="name">${u?`<a href="${esc(u)}" target="_blank" rel="noopener">${esc(l.name)}</a>`:esc(l.name)}</div>${l.affiliation?`<div class="sub">${esc(l.affiliation)}</div>`:''}</td>
+    <td data-l="Leads"><div class="plist">${l.projects.map(id=>`<a class="proj" href="project.html#${esc(id)}">${esc(titles[id]||id)}</a>`).join('')}</div></td></tr>`}).join(''):'<tr><td colspan="2">No project leads match.</td></tr>';
 }
 $('#q').addEventListener('input',render);
 Promise.all([fetch('mentors.json',{cache:'no-store'}).then(r=>r.json()),fetch('projects.json',{cache:'no-store'}).then(r=>r.json()).catch(()=>[])])
- .then(([m,p])=>{mentors=m;p.forEach(x=>titles[x.id]=x.title);render()})
+ .then(([m,p])=>{mentors=m;const by=new Map();p.forEach(x=>{titles[x.id]=x.title;(x.leads||[]).forEach(l=>{const k=(l.url||l.name).toLowerCase();if(!by.has(k))by.set(k,{name:l.name,affiliation:l.affiliation||'',url:l.url||'',projects:[]});by.get(k).projects.push(x.id)})});leads=[...by.values()];render()})
  .catch(()=>{$('#rows').innerHTML='<tr><td colspan="4">Could not load mentors.</td></tr>'});
 }
 </script>
