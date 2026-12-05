@@ -4,6 +4,10 @@
     "title": "AIdoGood volunteer–mentor platform",
     "summary": "AIdoGood is an open, community-run directory of AI-for-good projects in health and science. Hundreds of people from over 40 countries answered our first call. Help make this site clear, reliable and easy to contribute to.",
     "tasks": [
+      {
+        "text": "Make shared project links show the project's title, summary and image (#4)",
+        "url": "https://github.com/AIdoGood/AIdoGood/issues/4"
+      },
       "Test the site on phones, browsers and screen readers, and report problems",
       "Check project details, links and volunteer counts for errors",
       "Improve accessibility, mobile design and translations",
@@ -49,6 +53,10 @@
     "title": "Human Aging Atlas",
     "summary": "A source-traceable reference for human aging evidence across biological layers: about 2,000 genes, 984 CpG sites, 575 proteins, 270 metabolites and 1,154 Reactome pathways in one searchable site, with the source behind every record.",
     "tasks": [
+      {
+        "text": "Add the 21 human GenAge genes missing from the Atlas, and a check so genes can't drop out (#3)",
+        "url": "https://github.com/Moqri-Lab/Human-Aging-Atlas/issues/3"
+      },
       "Check records against the underlying studies and report errors",
       "Validate each release and find broken links or missing sources",
       "Improve search and make filtered views shareable as links",
@@ -106,9 +114,20 @@
     "title": "Biolearn",
     "summary": "An open-source Python library for biomarkers of aging. It loads public data such as GEO, NHANES and the Framingham Heart Study, and runs reference versions of aging clocks like Horvath and DunedinPACE in a few lines of code.",
     "tasks": [
+      {
+        "text": "Review and test the open pull requests",
+        "url": "https://github.com/bio-learn/biolearn/pulls"
+      },
+      {
+        "text": "Check the PhenoAge coefficients against Levine et al. 2018 (#220)",
+        "url": "https://github.com/bio-learn/biolearn/issues/220"
+      },
+      {
+        "text": "Fix the install and Windows problems (#223, #224)",
+        "url": "https://github.com/bio-learn/biolearn/issues/224"
+      },
       "Test the aging clocks against their published results and report any that don't match",
       "Check the data loaders and fix broken or outdated sources",
-      "Fix bugs and help answer user questions on GitHub",
       "Improve documentation, examples and tutorials",
       "Add new aging clocks, biomarkers and public datasets"
     ],
@@ -161,6 +180,14 @@
     "title": "Hospital Price Transparency Hub",
     "summary": "An open catalog of where every US hospital publishes its price transparency files: 6,166 Medicare-certified hospitals, each with its cms-hpt.txt entries, direct price-file links, and a compliance map. Help close the gaps and turn the catalog into research.",
     "tasks": [
+      {
+        "text": "Read each price file's own last-updated date into the catalog (#5)",
+        "url": "https://github.com/Moqri-Lab/hospitals/issues/5"
+      },
+      {
+        "text": "Stop labeling broken price-file links as HTML (#3)",
+        "url": "https://github.com/Moqri-Lab/hospitals/issues/3"
+      },
       "Review low-confidence and blocked matches (about 900 hospitals) and fix wrong ones",
       "Find and verify missing hospital websites (about 140 have no known domain)",
       "Check compliance results and price-file links for errors",
@@ -390,6 +417,10 @@
     "title": "expert.wiki",
     "summary": "Plain-language summaries of leading researchers' published work in aging and Alzheimer's disease, starting with 32 researchers. Visitors can ask an expert's papers a question and get answers that cite their sources, or have an abstract reviewed by a panel of experts.",
     "tasks": [
+      {
+        "text": "Make the Ask box find the right papers when questions use everyday words (#89)",
+        "url": "https://github.com/moqri/expert-wiki/issues/89"
+      },
       "Check each expert's key findings and summaries against their papers",
       "Test the Ask box and panel review, and report wrong or unsupported answers",
       "Find broken links, missing papers and outdated profiles",

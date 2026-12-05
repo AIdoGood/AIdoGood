@@ -133,7 +133,7 @@ function show(){
      <p>Pick an issue with an agreed fix and comment that you're taking it. Fork the repository, make a small focused change, and open a pull request that says <code>Fixes&nbsp;#123</code> with the issue number. Explain what you changed and how you checked it, and <b>attach before-and-after screenshots</b> (you can paste them straight into the pull request). A lead will review it with you.</p>
      ${ext(pulls,'Pull requests','btn p')}${ext(contrib,'Repository and setup')}</li>`
    :'<li><p>This project has no GitHub repository listed yet.</p></li>';
-  const t=p.tasks||[];$('#moreBox').hidden=!t.length;$('#tasks').innerHTML=t.map(x=>`<li>${esc(x)}</li>`).join('');
+  const t=p.tasks||[];$('#moreBox').hidden=!t.length;$('#tasks').innerHTML=t.map(x=>`<li>${typeof x==='string'?esc(x):`<a href="${esc(x.url)}">${esc(x.text)}</a>`}</li>`).join('');
   $('#mentor').innerHTML=p.mentor&&p.mentor.name?person(p.mentor):'—';
   const L=(p.leads||[]).filter(l=>l&&l.name);
   $('#leads').innerHTML=L.length?L.map(person).join(''):'<span class="open">Open role</span><a href="#" data-apply>Apply to lead</a>';
