@@ -106,9 +106,11 @@ html{scroll-behavior:smooth}
 const $=s=>document.querySelector(s);
 const esc=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const cfg=window.SITE||{};
-let projects=[],tag='',skill=new URLSearchParams(location.search).get('skill')||'';
 const TAGS={aging:'Aging',alzheimers:"Alzheimer's",health:'Health'};const tagHtml=t=>(t||[]).filter(x=>TAGS[x]).map(x=>`<span class="tag-t t-${x}">${TAGS[x]}</span>`).join('');
+const params=new URLSearchParams(location.search);
+let projects=[],tag=TAGS[params.get('tag')]?params.get('tag'):'',skill=params.get('skill')||'';
 const contact=/^https:\/\//.test(cfg.contactUrl||'')?cfg.contactUrl:'https://github.com/AIdoGood/AIdoGood/issues';$('#mail').href=contact;
+$('#q').value=params.get('q')||'';
 
 function render(){
   const q=$('#q').value.trim().toLowerCase();
@@ -125,11 +127,12 @@ function render(){
     <td class="c-lead" data-l="Project leads">${(p.leads||[]).filter(l=>l&&l.name).map(l=>`<div class="lead">${/^https:\/\//.test(l.url||'')?`<a href="${esc(l.url)}" target="_blank" rel="noopener">${esc(l.name)}</a>`:esc(l.name)}${l.affiliation?`<small>${esc(l.affiliation)}</small>`:''}</div>`).join('')||`<div class="lead"><span class="open">Open role</span><a href="project.html#${esc(p.id)}">Apply to lead</a></div>`}</td>
   </tr>`}).join(''):'<tr><td colspan="6">No projects match.</td></tr>';
 }
-$('#q').addEventListener('input',render);
+$('#q').addEventListener('input',()=>{render();syncUrl()});
 function drawFilters(){const c=k=>k?projects.filter(p=>(p.tags||[]).includes(k)).length:projects.length;
  $('#filters').innerHTML=[['','All'],...Object.entries(TAGS)].map(([k,l])=>`<button type="button" data-tag="${k}" aria-pressed="${tag===k}">${l}<small>${c(k)}</small></button>`).join('')+(skill?`<button type="button" class="skf" data-clear-skill aria-label="Clear skill filter">Skill: ${esc(skill)} ✕</button>`:'')}
-$('#filters').addEventListener('click',e=>{const x=e.target.closest('[data-clear-skill]');if(x){setSkill('');return}const b=e.target.closest('button[data-tag]');if(!b)return;tag=b.dataset.tag;drawFilters();render()});
-function setSkill(v){skill=skill===v?'':v;try{const u=new URL(location.href);skill?u.searchParams.set('skill',skill):u.searchParams.delete('skill');history.replaceState(null,'',u)}catch(e){}drawFilters();render()}
+$('#filters').addEventListener('click',e=>{const x=e.target.closest('[data-clear-skill]');if(x){setSkill('');return}const b=e.target.closest('button[data-tag]');if(!b)return;tag=b.dataset.tag;drawFilters();render();syncUrl()});
+function syncUrl(){try{const u=new URL(location.href),q=$('#q').value.trim();tag?u.searchParams.set('tag',tag):u.searchParams.delete('tag');q?u.searchParams.set('q',q):u.searchParams.delete('q');skill?u.searchParams.set('skill',skill):u.searchParams.delete('skill');history.replaceState(null,'',u)}catch(e){}}
+function setSkill(v){skill=skill===v?'':v;syncUrl();drawFilters();render()}
 document.addEventListener('click',e=>{const b=e.target.closest('button.sk');if(b)setSkill(b.dataset.skill)});
 fetch('projects.json',{cache:'no-store'}).then(r=>r.json()).then(d=>{projects=d;drawFilters();render();if(location.hash.startsWith('#p-')){const t=document.querySelector(location.hash);if(t){t.scrollIntoView();t.classList.add('hl')}}}).catch(()=>{$('#rows').innerHTML='<tr><td colspan="6">Could not load projects.</td></tr>'});
 }
