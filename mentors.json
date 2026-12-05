@@ -4,8 +4,14 @@
     "name": "Mahdi Moqri, PhD",
     "title": "Faculty, Harvard Medical School",
     "roles": [
-      "Director, Alzheimer's Risk Study (APOE4)",
-      "Founding Director, Biomarkers of Aging Consortium"
+      {
+        "text": "Director, Alzheimer's Risk Study (APOE4)",
+        "url": "https://rally.massgeneralbrigham.org/study/FTeDisxU8VR"
+      },
+      {
+        "text": "Founding Director, Biomarkers of Aging Consortium",
+        "url": "https://agingconsortium.org"
+      }
     ],
     "expertise": [
       "Biomarkers of aging",

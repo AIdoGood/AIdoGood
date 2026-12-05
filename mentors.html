@@ -70,10 +70,10 @@ const esc=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&
 let mentors=[],titles={},leads=[];
 function render(){
   const q=$('#q').value.trim().toLowerCase();
-  const list=mentors.filter(m=>!q||[m.name,m.title,(m.roles||[]).join(' '),(m.expertise||[]).join(' '),(m.projects||[]).map(id=>titles[id]||id).join(' ')].join(' ').toLowerCase().includes(q));
+  const list=mentors.filter(m=>!q||[m.name,m.title,(m.roles||[]).map(r=>r.text||r).join(' '),(m.expertise||[]).join(' '),(m.projects||[]).map(id=>titles[id]||id).join(' ')].join(' ').toLowerCase().includes(q));
   $('#rows').innerHTML=list.length?list.map(m=>{const u=/^https:\/\//.test(m.url||'')?m.url:'';
     return `<tr><td><div class="name">${u?`<a href="${esc(u)}" target="_blank" rel="noopener">${esc(m.name)}</a>`:esc(m.name)}</div><div class="sub">${esc(m.title)}</div></td>
-    <td data-l="Roles">${(m.roles||[]).length?`<ul>${m.roles.map(r=>`<li>${esc(r)}</li>`).join('')}</ul>`:''}</td>
+    <td data-l="Roles">${(m.roles||[]).length?`<ul>${m.roles.map(r=>{const tx=typeof r==='string'?r:r.text,u=typeof r==='string'?'':r.url;return `<li>${/^https:\/\//.test(u||'')?`<a href="${esc(u)}" target="_blank" rel="noopener">${esc(tx)}</a>`:esc(tx)}</li>`}).join('')}</ul>`:''}</td>
     <td data-l="Expertise"><div class="chips">${(m.expertise||[]).map(e=>`<span class="chip">${esc(e)}</span>`).join('')}</div></td>
     <td data-l="Projects"><div class="plist">${(m.projects||[]).map(id=>`<a class="proj" href="project.html#${esc(id)}">${esc(titles[id]||id)}</a>`).join('')}</div></td></tr>`}).join(''):'<tr><td colspan="4">No mentors match.</td></tr>';
   const ll=leads.filter(l=>!q||[l.name,l.affiliation,l.projects.map(id=>titles[id]||id).join(' ')].join(' ').toLowerCase().includes(q));
