@@ -38,6 +38,7 @@ footer{border-top:1px solid var(--line);padding:14px max(3vw,14px);font-size:14p
 <nav class="nav"><a class="brand" href="./">AIdoGood</a><span><a href="./">Projects</a><a href="volunteers.html">Volunteers</a><a href="mentors.html" aria-current="page">Mentors &amp; leads</a></span></nav>
 <h1>Mentors and project leads</h1>
 <p>Mentors are domain experts who propose projects and set their direction. Project leads run the build day to day. Anyone can join.</p>
+<div class="stats" id="stats"></div>
 </div></header>
 
 <main>
@@ -87,4 +88,5 @@ Promise.all([fetch('mentors.json',{cache:'no-store'}).then(r=>r.json()),fetch('p
  .catch(()=>{$('#rows').innerHTML='<tr><td colspan="4">Could not load mentors.</td></tr>'});
 }
 </script>
+<script src="stats.js"></script>
 </body></html>

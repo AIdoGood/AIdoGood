@@ -51,6 +51,7 @@ footer{border-top:1px solid var(--line);padding:14px max(3vw,14px);font-size:14p
 <h1 id="title">Loading project…</h1>
 <p id="summary"></p>
 <div class="hlinks" id="hlinks"></div>
+<div class="stats" id="stats"></div>
 </div></header>
 
 <main id="main">
@@ -146,4 +147,5 @@ addEventListener('hashchange',show);
 document.addEventListener('click',e=>{if(e.target.closest('[data-apply]')){e.preventDefault();$('#apply').scrollIntoView({behavior:'smooth'})}});
 }
 </script>
+<script src="stats.js"></script>
 </body></html>
