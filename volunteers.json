@@ -234,10 +234,10 @@
    "project": "hospital-price-transparency",
    "commits": 4,
    "issues": 2,
-   "prs": 1,
+   "prs": 2,
    "first": "2026-12-04",
-   "last": "2026-12-04",
-   "lastAt": "2026-12-04T21:37:09Z"
+   "last": "2026-12-05",
+   "lastAt": "2026-12-05T22:50:48Z"
   },
   {
    "name": "Farhad V. Farahani",
@@ -628,6 +628,19 @@
    "first": "2023-12-20",
    "last": "2023-12-20",
    "lastAt": "2023-12-20T20:55:04Z"
+  },
+  {
+   "name": "Shehla",
+   "affiliation": "GitHub contributor",
+   "url": "",
+   "github": "shehlamushtaque",
+   "project": "aidogood-platform",
+   "commits": 0,
+   "issues": 1,
+   "prs": 1,
+   "first": "2026-12-05",
+   "last": "2026-12-05",
+   "lastAt": "2026-12-05T22:31:12Z"
   }
  ]
 }
