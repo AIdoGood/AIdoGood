@@ -49,7 +49,7 @@ The order in the file is the order on the site. Commit, and the site updates in 
 
 ## Volunteers and mentors
 
-- `volunteers.json`: `name`, `affiliation`, `url`, `github` (only when GitHub confirms the username), `project`, `commits`, `issues`, `prs`, `first`, `last`, `lastAt` (exact time of the latest activity), plus an `asOf` date. A GitHub Action (`scripts/update_volunteers.py`) refreshes them hourly from each project's public commits, issues and pull requests. Project leads and mentors are not listed as volunteers.
+- `volunteers.json`: `name`, `affiliation`, `url`, `github` (only when GitHub confirms the username), `project`, `commits`, `issues`, `prs`, `first`, `last`, `lastAt` (exact time of the latest activity), plus an `asOf` date. A GitHub Action (`scripts/update_volunteers.py`) refreshes them every 30 minutes from each project's public commits, issues and pull requests. Project leads and mentors are not listed as volunteers.
 - `mentors.json`: `name`, `title`, `roles`, `expertise`, `projects` (project ids), `url`.
 
 ## Forms
