@@ -55,16 +55,18 @@ footer{border-top:1px solid var(--line);padding:14px max(3vw,14px);font-size:14p
 <footer><div class="in"><a href="./">All projects</a> · <a href="mentors.html">Mentors &amp; leads</a></div></footer>
 
 <script>
+const rec=x=>x.lastAt||(x.last?x.last+'T00:00:00Z':'');
 {
 const $=s=>document.querySelector(s);
 const esc=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const ok=u=>/^https:\/\//.test(u||'');
+const when=v=>v.lastAt&&!v.lastAt.endsWith('T00:00:00Z')?new Date(v.lastAt).toLocaleString('en-US',{month:'short',day:'numeric',year:'numeric',hour:'numeric',minute:'2-digit',timeZoneName:'short'}):fmt(v.last);
 const fmt=d=>{if(!d)return '';const [y,m,dd]=d.split('-');return new Date(+y,+m-1,+dd||1).toLocaleDateString('en-US',dd?{month:'short',day:'numeric',year:'numeric'}:{month:'short',year:'numeric'})};
 let vols=[],titles={},repos={},asOf='';
 function render(){
   const q=$('#q').value.trim().toLowerCase(),pf=$('#proj').value;
   const tot=x=>(x.commits||0)+(x.issues||0)+(x.prs||0);
-  const list=vols.slice().sort($('#sort').value==='most'?(a,b)=>tot(b)-tot(a)||(b.last||'').localeCompare(a.last||'')||a.name.localeCompare(b.name):(a,b)=>(b.last||'').localeCompare(a.last||'')||tot(b)-tot(a)||a.name.localeCompare(b.name)).filter(v=>(!pf||v.project===pf)&&(!q||[v.name,v.affiliation,v.github,titles[v.project]].join(' ').toLowerCase().includes(q)));
+  const list=vols.slice().sort($('#sort').value==='most'?(a,b)=>tot(b)-tot(a)||rec(b).localeCompare(rec(a))||a.name.localeCompare(b.name):(a,b)=>rec(b).localeCompare(rec(a))||tot(b)-tot(a)||a.name.localeCompare(b.name)).filter(v=>(!pf||v.project===pf)&&(!q||[v.name,v.affiliation,v.github,titles[v.project]].join(' ').toLowerCase().includes(q)));
   const max=Math.max(1,...vols.map(v=>v.commits||0));
   $('#rows').innerHTML=list.length?list.map((v,i)=>{
     const prof=[ok(v.url)?`<a class="chip" href="${esc(v.url)}" target="_blank" rel="noopener">Profile</a>`:'',/^[\w-]+$/.test(v.github||'')?`<a class="chip" href="https://github.com/${esc(v.github)}" target="_blank" rel="noopener">GitHub</a>`:''].join(' ');
@@ -76,12 +78,12 @@ function render(){
      <td class="nm">${esc(v.name)}${v.affiliation?`<small>${esc(v.affiliation)}</small>`:''}</td>
      <td data-l="Project"><a href="project.html#${esc(v.project)}">${esc(titles[v.project]||v.project)}</a></td>
      <td data-l="Contributions">${commits}</td>
-     <td data-l="Last active" class="nw">${v.last?fmt(v.last):'<span class="muted">—</span>'}</td>
+     <td data-l="Last active" class="nw">${when(v)||'<span class="muted">—</span>'}</td>
      <td data-l="Profiles">${prof||'<span class="muted">—</span>'}</td></tr>`}).join(''):'<tr><td colspan="6">No volunteers match.</td></tr>';
 }
 Promise.all([fetch('volunteers.json',{cache:'no-store'}).then(r=>r.json()),fetch('projects.json',{cache:'no-store'}).then(r=>r.json()).catch(()=>[])])
  .then(([v,p])=>{
-   vols=(v.volunteers||v).slice().sort((a,b)=>(b.last||'').localeCompare(a.last||'')||((b.commits||0)+(b.issues||0)+(b.prs||0))-((a.commits||0)+(a.issues||0)+(a.prs||0))||a.name.localeCompare(b.name));asOf=v.asOf||'';
+   vols=(v.volunteers||v).slice().sort((a,b)=>rec(b).localeCompare(rec(a))||((b.commits||0)+(b.issues||0)+(b.prs||0))-((a.commits||0)+(a.issues||0)+(a.prs||0))||a.name.localeCompare(b.name));asOf=v.asOf||'';
    p.forEach(x=>{titles[x.id]=x.title;repos[x.id]=x.repo});
    const used=[...new Set(vols.map(x=>x.project))];const people=new Set(vols.map(x=>x.github||x.name)).size;
    $('#proj').insertAdjacentHTML('beforeend',used.map(id=>`<option value="${esc(id)}">${esc(titles[id]||id)}</option>`).join(''));

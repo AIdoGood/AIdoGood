@@ -14,7 +14,8 @@
     "chancenlaw"
    ],
    "issues": 5,
-   "prs": 18
+   "prs": 18,
+   "lastAt": "2025-11-15T00:00:00Z"
   },
   {
    "name": "czc3700",
@@ -26,7 +27,8 @@
    "first": "2024-06-19",
    "last": "2025-02-10",
    "issues": 0,
-   "prs": 7
+   "prs": 7,
+   "lastAt": "2025-02-10T14:30:57Z"
   },
   {
    "name": "Albert Ying",
@@ -38,7 +40,8 @@
    "first": "2023-06-25",
    "last": "2024-12-19",
    "issues": 2,
-   "prs": 8
+   "prs": 8,
+   "lastAt": "2024-12-19T16:10:32Z"
   },
   {
    "name": "Antonino Libarnes",
@@ -50,7 +53,8 @@
    "first": "2025-03-04",
    "last": "2025-08-22",
    "issues": 0,
-   "prs": 3
+   "prs": 3,
+   "lastAt": "2025-08-22T05:19:22Z"
   },
   {
    "name": "Martin Perez-Guevara",
@@ -62,7 +66,8 @@
    "first": "2023-06-15",
    "last": "2023-07-16",
    "issues": 8,
-   "prs": 1
+   "prs": 1,
+   "lastAt": "2023-07-16T12:41:28Z"
   },
   {
    "name": "lankabelgezogen",
@@ -74,7 +79,8 @@
    "first": "2025-10-03",
    "last": "2025-11-11",
    "issues": 0,
-   "prs": 2
+   "prs": 2,
+   "lastAt": "2025-11-11T17:30:11Z"
   },
   {
    "name": "Alexis Musaelyan-Blackmon",
@@ -86,7 +92,8 @@
    "first": "2025-03-03",
    "last": "2025-11-15",
    "issues": 0,
-   "prs": 3
+   "prs": 3,
+   "lastAt": "2025-11-15T00:00:00Z"
   },
   {
    "name": "Robin Grolaux",
@@ -98,7 +105,8 @@
    "first": "2024-10-27",
    "last": "2024-12-05",
    "issues": 0,
-   "prs": 1
+   "prs": 1,
+   "lastAt": "2024-12-05T00:57:20Z"
   },
   {
    "name": "Alec Eames",
@@ -110,7 +118,8 @@
    "first": "2024-03-25",
    "last": "2024-03-26",
    "issues": 0,
-   "prs": 1
+   "prs": 1,
+   "lastAt": "2024-03-26T20:24:28Z"
   },
   {
    "name": "Jerome Salignon",
@@ -122,7 +131,8 @@
    "first": "2025-08-11",
    "last": "2025-08-13",
    "issues": 0,
-   "prs": 1
+   "prs": 1,
+   "lastAt": "2025-08-13T10:53:03Z"
   },
   {
    "name": "Israel Afangideh",
@@ -134,7 +144,8 @@
    "first": "2026-06-25",
    "last": "2026-07-11",
    "issues": 3,
-   "prs": 2
+   "prs": 2,
+   "lastAt": "2026-07-11T20:43:40Z"
   },
   {
    "name": "Austin Argentieri",
@@ -146,7 +157,8 @@
    "first": "2025-06-03",
    "last": "2025-06-03",
    "issues": 0,
-   "prs": 1
+   "prs": 1,
+   "lastAt": "2025-06-03T15:23:19Z"
   },
   {
    "name": "nicolai",
@@ -158,7 +170,8 @@
    "first": "2025-12-31",
    "last": "2026-02-16",
    "issues": 0,
-   "prs": 0
+   "prs": 0,
+   "lastAt": "2026-02-16T00:00:00Z"
   },
   {
    "name": "Andy Reagan",
@@ -170,7 +183,8 @@
    "first": "2026-03-26",
    "last": "2026-03-26",
    "issues": 0,
-   "prs": 2
+   "prs": 2,
+   "lastAt": "2026-03-26T04:20:51Z"
   },
   {
    "name": "Dayoon Kwon",
@@ -516,11 +530,12 @@
    "url": "https://www.linkedin.com/in/aryan-jagani/",
    "github": "ARYANJAGANI",
    "project": "hospital-price-transparency",
-   "commits": 0,
+   "commits": 4,
    "issues": 2,
    "prs": 1,
    "first": "2026-12-04",
-   "last": "2026-12-04"
+   "last": "2026-12-04",
+   "lastAt": "2026-12-04T21:37:09Z"
   },
   {
    "name": "Farhad V. Farahani",
@@ -528,11 +543,12 @@
    "url": "https://www.linkedin.com/in/farhad-v-farahani-73a109182/",
    "github": "farhadvf",
    "project": "hospital-price-transparency",
-   "commits": 0,
-   "issues": 1,
-   "prs": 0,
+   "commits": 2,
+   "issues": 2,
+   "prs": 1,
    "first": "2026-12-04",
-   "last": "2026-12-04"
+   "last": "2026-12-04",
+   "lastAt": "2026-12-04T23:40:44Z"
   },
   {
    "name": "Jordan Manoj Cheruvathoor",
@@ -544,7 +560,8 @@
    "issues": 1,
    "prs": 0,
    "first": "2026-12-04",
-   "last": "2026-12-04"
+   "last": "2026-12-04",
+   "lastAt": "2026-12-04T22:00:19Z"
   },
   {
    "name": "Ahmet Barış Emre Durak",
@@ -556,7 +573,8 @@
    "issues": 1,
    "prs": 0,
    "first": "2026-12-04",
-   "last": "2026-12-04"
+   "last": "2026-12-04",
+   "lastAt": "2026-12-04T16:27:39Z"
   },
   {
    "name": "Ahmet Barış Emre Durak",
@@ -568,7 +586,8 @@
    "issues": 0,
    "prs": 1,
    "first": "2026-12-04",
-   "last": "2026-12-04"
+   "last": "2026-12-04",
+   "lastAt": "2026-12-04T19:14:52Z"
   },
   {
    "name": "Euge",
@@ -580,7 +599,8 @@
    "issues": 3,
    "prs": 0,
    "first": "2026-11-28",
-   "last": "2026-12-04"
+   "last": "2026-12-04",
+   "lastAt": "2026-12-04T00:10:07Z"
   },
   {
    "name": "Nabeel A.",
@@ -592,7 +612,8 @@
    "issues": 0,
    "prs": 1,
    "first": "2026-11-27",
-   "last": "2026-11-27"
+   "last": "2026-11-27",
+   "lastAt": "2026-11-27T03:57:24Z"
   },
   {
    "name": "ethan402",
@@ -604,7 +625,8 @@
    "issues": 0,
    "prs": 1,
    "first": "2026-11-23",
-   "last": "2026-11-23"
+   "last": "2026-11-23",
+   "lastAt": "2026-11-23T20:32:57Z"
   },
   {
    "name": "Euge",
@@ -616,7 +638,8 @@
    "issues": 2,
    "prs": 0,
    "first": "2026-11-22",
-   "last": "2026-11-22"
+   "last": "2026-11-22",
+   "lastAt": "2026-11-22T12:34:58Z"
   },
   {
    "name": "Rick",
@@ -628,7 +651,8 @@
    "issues": 0,
    "prs": 1,
    "first": "2026-11-15",
-   "last": "2026-11-15"
+   "last": "2026-11-15",
+   "lastAt": "2026-11-15T21:35:51Z"
   },
   {
    "name": "Benjamin",
@@ -640,7 +664,8 @@
    "issues": 1,
    "prs": 0,
    "first": "2026-10-24",
-   "last": "2026-10-24"
+   "last": "2026-10-24",
+   "lastAt": "2026-10-24T11:20:15Z"
   },
   {
    "name": "Adam",
@@ -652,7 +677,8 @@
    "issues": 1,
    "prs": 0,
    "first": "2026-10-06",
-   "last": "2026-10-06"
+   "last": "2026-10-06",
+   "lastAt": "2026-10-06T11:33:03Z"
   },
   {
    "name": "Govind Pratap Singh",
@@ -664,7 +690,8 @@
    "issues": 0,
    "prs": 1,
    "first": "2026-09-23",
-   "last": "2026-09-23"
+   "last": "2026-09-23",
+   "lastAt": "2026-09-23T18:43:55Z"
   },
   {
    "name": "daradocaj",
@@ -676,7 +703,8 @@
    "issues": 0,
    "prs": 1,
    "first": "2026-08-10",
-   "last": "2026-08-10"
+   "last": "2026-08-10",
+   "lastAt": "2026-08-10T21:24:42Z"
   },
   {
    "name": "Ilpo",
@@ -688,7 +716,8 @@
    "issues": 0,
    "prs": 1,
    "first": "2026-08-08",
-   "last": "2026-08-08"
+   "last": "2026-08-08",
+   "lastAt": "2026-08-08T13:08:04Z"
   },
   {
    "name": "Stalin",
@@ -700,7 +729,8 @@
    "issues": 0,
    "prs": 1,
    "first": "2026-08-02",
-   "last": "2026-08-02"
+   "last": "2026-08-02",
+   "lastAt": "2026-08-02T19:41:33Z"
   },
   {
    "name": "Anne Bozack",
@@ -712,7 +742,8 @@
    "issues": 1,
    "prs": 0,
    "first": "2026-04-07",
-   "last": "2026-04-07"
+   "last": "2026-04-07",
+   "lastAt": "2026-04-07T14:40:16Z"
   },
   {
    "name": "Pedro Baldoni",
@@ -724,7 +755,8 @@
    "issues": 1,
    "prs": 0,
    "first": "2026-02-19",
-   "last": "2026-02-19"
+   "last": "2026-02-19",
+   "lastAt": "2026-02-19T06:28:45Z"
   },
   {
    "name": "Ted Robertson",
@@ -736,7 +768,8 @@
    "issues": 2,
    "prs": 0,
    "first": "2026-02-04",
-   "last": "2026-02-04"
+   "last": "2026-02-04",
+   "lastAt": "2026-02-04T05:02:27Z"
   },
   {
    "name": "Sprengmeister-dev",
@@ -748,7 +781,8 @@
    "issues": 0,
    "prs": 3,
    "first": "2026-01-01",
-   "last": "2026-01-01"
+   "last": "2026-01-01",
+   "lastAt": "2026-01-01T12:30:01Z"
   },
   {
    "name": "Sanzida Akhter Anee",
@@ -760,7 +794,8 @@
    "issues": 0,
    "prs": 1,
    "first": "2025-10-04",
-   "last": "2025-10-04"
+   "last": "2025-10-04",
+   "lastAt": "2025-10-04T13:57:51Z"
   },
   {
    "name": "Audrey Kelly",
@@ -772,7 +807,8 @@
    "issues": 2,
    "prs": 0,
    "first": "2024-10-09",
-   "last": "2025-09-10"
+   "last": "2025-09-10",
+   "lastAt": "2025-09-10T21:33:34Z"
   },
   {
    "name": "Taka Yamaguchi",
@@ -784,7 +820,8 @@
    "issues": 1,
    "prs": 0,
    "first": "2025-07-13",
-   "last": "2025-07-13"
+   "last": "2025-07-13",
+   "lastAt": "2025-07-13T03:09:39Z"
   },
   {
    "name": "zhaochen-13",
@@ -796,7 +833,8 @@
    "issues": 1,
    "prs": 0,
    "first": "2025-06-02",
-   "last": "2025-06-02"
+   "last": "2025-06-02",
+   "lastAt": "2025-06-02T02:01:54Z"
   },
   {
    "name": "Michael C. Chase",
@@ -808,7 +846,8 @@
    "issues": 0,
    "prs": 1,
    "first": "2025-02-04",
-   "last": "2025-02-04"
+   "last": "2025-02-04",
+   "lastAt": "2025-02-04T21:00:43Z"
   },
   {
    "name": "yiqiansun",
@@ -820,7 +859,8 @@
    "issues": 1,
    "prs": 0,
    "first": "2024-11-22",
-   "last": "2024-11-22"
+   "last": "2024-11-22",
+   "lastAt": "2024-11-22T08:20:20Z"
   },
   {
    "name": "Kozo Nishida",
@@ -832,7 +872,8 @@
    "issues": 1,
    "prs": 0,
    "first": "2024-08-17",
-   "last": "2024-08-17"
+   "last": "2024-08-17",
+   "lastAt": "2024-08-17T10:50:49Z"
   },
   {
    "name": "Siyuan Li",
@@ -844,7 +885,8 @@
    "issues": 1,
    "prs": 0,
    "first": "2024-05-06",
-   "last": "2024-05-06"
+   "last": "2024-05-06",
+   "lastAt": "2024-05-06T10:10:33Z"
   },
   {
    "name": "jeremymchacon",
@@ -856,7 +898,8 @@
    "issues": 1,
    "prs": 0,
    "first": "2024-03-04",
-   "last": "2024-03-04"
+   "last": "2024-03-04",
+   "lastAt": "2024-03-04T20:59:52Z"
   },
   {
    "name": "RPMohanty",
@@ -868,7 +911,8 @@
    "issues": 1,
    "prs": 0,
    "first": "2024-01-21",
-   "last": "2024-01-21"
+   "last": "2024-01-21",
+   "lastAt": "2024-01-21T20:02:27Z"
   },
   {
    "name": "Julie Vaughn",
@@ -880,7 +924,8 @@
    "issues": 1,
    "prs": 0,
    "first": "2023-12-20",
-   "last": "2023-12-20"
+   "last": "2023-12-20",
+   "lastAt": "2023-12-20T20:55:04Z"
   },
   {
    "name": "MattMossCSHL",

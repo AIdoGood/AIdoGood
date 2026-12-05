@@ -1,7 +1,8 @@
 """Refresh volunteers.json from each project's public GitHub activity.
 
 For every project in projects.json that has a repo, counts each person's
-commits, issues and pull requests, and their first and last activity dates.
+commits, issues and pull requests, their first and last activity dates, and
+the exact time of their latest activity (lastAt, used to sort the page).
 Names, affiliations and profile links already in volunteers.json are kept;
 new contributors are added with their GitHub name. Leads, mentors and bots
 listed in EXCLUDE are skipped. Run: python scripts/update_volunteers.py
@@ -69,10 +70,11 @@ def main():
             return
         key = (login.lower(), project)
         s = stats.setdefault(key, {"login": login, "project": project, "commits": 0,
-                                   "issues": 0, "prs": 0, "dates": []})
+                                   "issues": 0, "prs": 0, "dates": [], "times": []})
         if kind:
             s[kind] += 1
         s["dates"].append(date[:10])
+        s["times"].append(date)
 
     for p in projects:
         repo = p.get("repo")
@@ -105,10 +107,11 @@ def main():
             vols.append(v)
             index[key] = v
             added += 1
-        m = merged.setdefault(id(v), {"v": v, "commits": 0, "issues": 0, "prs": 0, "dates": []})
+        m = merged.setdefault(id(v), {"v": v, "commits": 0, "issues": 0, "prs": 0, "dates": [], "times": []})
         for k in ("commits", "issues", "prs"):
             m[k] += s[k]
         m["dates"] += s["dates"]
+        m["times"] += s["times"]
 
     for m in merged.values():
         v = m["v"]
@@ -118,6 +121,10 @@ def main():
         d = sorted(m["dates"] + [x for x in (v.get("first"), v.get("last")) if x])
         if d:
             v["first"], v["last"] = d[0], d[-1]
+        # exact time of the latest activity; a hand-entered later date counts as that day
+        t = max(m["times"] + [v["last"] + "T00:00:00Z"] if v.get("last") else m["times"], default="")
+        if t:
+            v["lastAt"] = t
 
     data["asOf"] = dt.date.today().isoformat()
     json.dump(data, open(path, "w"), indent=1, ensure_ascii=False)
