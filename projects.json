@@ -113,7 +113,7 @@
   },
   {
     "id": "aidogood-platform",
-    "title": "Build the AIdoGood volunteer–mentor platform",
+    "title": "AIdoGood volunteer–mentor platform",
     "summary": "AIdoGood is an open, community-run directory of AI-for-good projects in health and science. Hundreds of people from over 40 countries answered our first call. Help make this site clear, reliable and easy to contribute to.",
     "tasks": [
       "Test the site on phones, browsers and screen readers, and report problems",
