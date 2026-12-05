@@ -20,7 +20,7 @@ This repo is the site itself, and improving it is one of the projects. It is a s
 | [Alzheimer's Disease Funding Dashboard](https://aidogood.github.io/AIdoGood/project.html#ad-funding-dashboard) | [moqri-lab.org/grants](https://moqri-lab.org/grants/) | [Moqri-Lab/grants](https://github.com/Moqri-Lab/grants) |
 | [expert.wiki](https://aidogood.github.io/AIdoGood/project.html#expert-wiki) | [expert.wiki](https://expert.wiki/) | [moqri/expert-wiki](https://github.com/moqri/expert-wiki) |
 | [simplelaw.wiki](https://aidogood.github.io/AIdoGood/project.html#simplelaw-wiki) | [simplelaw.wiki](https://simplelaw.wiki/) | [moqri/crimes-explained](https://github.com/moqri/crimes-explained) |
-| [Undiagnosed-1: John's undiagnosed disease](https://aidogood.github.io/AIdoGood/project.html#undiagnosed-1) | — | [patient-hackathons/Undiagnosed-1](https://github.com/patient-hackathons/Undiagnosed-1) |
+| [Undiagnosed-1: John's undiagnosed disease](https://aidogood.github.io/AIdoGood/project.html#undiagnosed-1) | [researchtothepeople.notion.site/john](https://researchtothepeople.notion.site/john) | [AIdoGood/john](https://github.com/AIdoGood/john) |
 
 ## Pages
 

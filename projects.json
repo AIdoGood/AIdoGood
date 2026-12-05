@@ -477,13 +477,13 @@
   {
     "id": "undiagnosed-1",
     "title": "Undiagnosed-1: John's undiagnosed disease",
-    "summary": "A community effort to help find a diagnosis for John, a patient with a rare disease that has never been diagnosed. It builds on the open code from the 2019 SVAI Undiagnosed-1 hackathon, where a dozen teams combined genome sequencing and machine learning to look for a cause.",
+    "summary": "Help find a diagnosis for John, who has Ehlers-Danlos syndrome and possibly other conditions that have never been diagnosed. He has shared more than 7 TB of clinical and genomic data, including a near telomere-to-telomere genome. Builds on the 2019 Undiagnosed-1 hackathon and Sundai Hack 152.",
     "tasks": [
       "Review the 2019 team analyses and summarize what each tried and found",
       "Reproduce one team's variant-prioritization pipeline and report what breaks",
-      "Re-check candidate variants with current tools and databases (for example ClinVar and gnomAD)",
-      "Write up open questions and leads for clinicians and geneticists to review",
-      "Add new analysis approaches"
+      "Re-check the 2019 candidate variants with current tools and databases (for example ClinVar and gnomAD)",
+      "Analyze the new near-T2T assembly for variants the 2019 data could miss",
+      "Write up open questions and leads for clinicians and geneticists to review"
     ],
     "skills": [
       "Genomics",
@@ -498,10 +498,22 @@
     "links": [
       {
         "label": "GitHub",
+        "url": "https://github.com/AIdoGood/john"
+      },
+      {
+        "label": "John's case page",
+        "url": "https://researchtothepeople.notion.site/john"
+      },
+      {
+        "label": "Sundai Hack 152 (Dec 6, 2026)",
+        "url": "https://www.sundai.club/events/boston/sundai-hack-152-solving-john-s-undiagnosed-medical-case"
+      },
+      {
+        "label": "2019 hackathon code",
         "url": "https://github.com/patient-hackathons/Undiagnosed-1"
       },
       {
-        "label": "Event listing",
+        "label": "2019 event listing",
         "url": "https://www.meetup.com/silicon-valley-artificial-intelligence/events/261312637"
       },
       {
@@ -526,11 +538,13 @@
       }
     ],
     "status": "open",
-    "site": "https://github.com/patient-hackathons/Undiagnosed-1",
-    "repo": "patient-hackathons/Undiagnosed-1",
+    "site": "https://github.com/AIdoGood/john",
+    "repo": "AIdoGood/john",
     "snapshot": "img/undiagnosed-1.webp",
     "tags": [
       "health"
-    ]
+    ],
+    "issueForm": "report-issue.yml",
+    "dataForm": "suggest-data.yml"
   }
 ]
