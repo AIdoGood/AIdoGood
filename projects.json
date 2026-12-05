@@ -476,7 +476,7 @@
   },
   {
     "id": "undiagnosed-1",
-    "title": "Undiagnosed-1: John's undiagnosed disease",
+    "title": "John's undiagnosed disease",
     "summary": "Help find a diagnosis for John, who has Ehlers-Danlos syndrome and possibly other conditions that have never been diagnosed. He has shared more than 7 TB of clinical and genomic data, including a near telomere-to-telomere genome. Builds on the 2019 Undiagnosed-1 hackathon and Sundai Hack 152.",
     "tasks": [
       "Review the 2019 team analyses and summarize what each tried and found",
