@@ -219,7 +219,18 @@
       "affiliation": "Faculty, Harvard Medical School",
       "url": "https://www.linkedin.com/in/mahdi-moqri/"
     },
-    "leads": [],
+    "leads": [
+      {
+        "name": "Farhad V. Farahani",
+        "affiliation": "University of South Florida",
+        "url": "https://github.com/farhadvf"
+      },
+      {
+        "name": "Aryan Jagani",
+        "affiliation": "Deloitte",
+        "url": "https://www.linkedin.com/in/aryan-jagani"
+      }
+    ],
     "site": "https://moqri-lab.org/hospitals/",
     "repo": "Moqri-Lab/hospitals",
     "snapshot": "img/hospital-price-transparency.webp",
