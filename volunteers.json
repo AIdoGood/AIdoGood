@@ -1,5 +1,5 @@
 {
- "asOf": "2026-12-05",
+ "asOf": "2026-12-06",
  "volunteers": [
   {
    "name": "Chancen Law",
@@ -273,10 +273,10 @@
    "project": "expert-wiki",
    "commits": 0,
    "issues": 1,
-   "prs": 0,
+   "prs": 1,
    "first": "2026-12-04",
-   "last": "2026-12-04",
-   "lastAt": "2026-12-04T16:27:39Z"
+   "last": "2026-12-06",
+   "lastAt": "2026-12-06T11:12:44Z"
   },
   {
    "name": "Ahmet Barış Emre Durak",
@@ -285,11 +285,11 @@
    "github": "ahmetbarisdurak",
    "project": "biolearn",
    "commits": 0,
-   "issues": 0,
-   "prs": 1,
+   "issues": 1,
+   "prs": 2,
    "first": "2026-12-04",
-   "last": "2026-12-04",
-   "lastAt": "2026-12-04T19:14:52Z"
+   "last": "2026-12-06",
+   "lastAt": "2026-12-06T12:32:10Z"
   },
   {
    "name": "Euge",
@@ -728,10 +728,10 @@
    "project": "hospital-price-transparency",
    "commits": 0,
    "issues": 1,
-   "prs": 2,
+   "prs": 3,
    "first": "2026-12-06",
    "last": "2026-12-06",
-   "lastAt": "2026-12-06T00:13:34Z"
+   "lastAt": "2026-12-06T03:56:46Z"
   },
   {
    "name": "Siddhardha Nanda",
@@ -836,6 +836,58 @@
    "first": "2026-12-06",
    "last": "2026-12-06",
    "lastAt": "2026-12-06T00:50:57Z"
+  },
+  {
+   "name": "Ahmet Barış Durak",
+   "affiliation": "GitHub contributor",
+   "url": "",
+   "github": "ahmetbarisdurak",
+   "project": "aidogood-platform",
+   "commits": 0,
+   "issues": 1,
+   "prs": 0,
+   "first": "2026-12-06",
+   "last": "2026-12-06",
+   "lastAt": "2026-12-06T11:50:14Z"
+  },
+  {
+   "name": "bindukumari68",
+   "affiliation": "GitHub contributor",
+   "url": "",
+   "github": "bindukumari68",
+   "project": "aidogood-platform",
+   "commits": 0,
+   "issues": 1,
+   "prs": 0,
+   "first": "2026-12-06",
+   "last": "2026-12-06",
+   "lastAt": "2026-12-06T06:20:36Z"
+  },
+  {
+   "name": "Mahdi Banisharif",
+   "affiliation": "GitHub contributor",
+   "url": "",
+   "github": "BanisharifM",
+   "project": "hospital-price-transparency",
+   "commits": 0,
+   "issues": 9,
+   "prs": 7,
+   "first": "2026-12-06",
+   "last": "2026-12-06",
+   "lastAt": "2026-12-06T06:53:55Z"
+  },
+  {
+   "name": "audrey",
+   "affiliation": "GitHub contributor",
+   "url": "",
+   "github": "blujaee",
+   "project": "ad-funding-dashboard",
+   "commits": 0,
+   "issues": 0,
+   "prs": 1,
+   "first": "2026-12-06",
+   "last": "2026-12-06",
+   "lastAt": "2026-12-06T06:20:31Z"
   }
  ]
 }
