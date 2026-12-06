@@ -1,1 +1,6 @@
-blank_issues_enabled: true
+# Every issue goes through one of the forms, so required fields can't be skipped.
+blank_issues_enabled: false
+contact_links:
+  - name: Ask a question or say hello
+    url: https://github.com/AIdoGood/AIdoGood/discussions
+    about: Questions that are not a bug, a project or an application.
