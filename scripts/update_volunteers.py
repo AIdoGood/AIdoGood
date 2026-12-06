@@ -117,7 +117,8 @@ def main():
         v = m["v"]
         # keep a higher hand-checked commit count (commits under unmatched emails)
         v["commits"] = max(v.get("commits") or 0, m["commits"])
-        v["issues"], v["prs"] = m["issues"], m["prs"]
+        v["issues"] = max(v.get("issues") or 0, m["issues"])
+        v["prs"] = max(v.get("prs") or 0, m["prs"])
         d = sorted(m["dates"] + [x for x in (v.get("first"), v.get("last")) if x])
         if d:
             v["first"], v["last"] = d[0], d[-1]
