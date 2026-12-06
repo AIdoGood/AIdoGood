@@ -112,9 +112,13 @@ let projects=[],tag=TAGS[params.get('tag')]?params.get('tag'):'',skill=params.ge
 const contact=/^https:\/\//.test(cfg.contactUrl||'')?cfg.contactUrl:'https://github.com/AIdoGood/AIdoGood/issues';$('#mail').href=contact;
 $('#q').value=params.get('q')||'';
 
-function render(){
+// Projects left after the skill filter and the search box; the topic buttons count and filter this list.
+function searched(){
   const q=$('#q').value.trim().toLowerCase();
-  const list=projects.filter(p=>(!tag||(p.tags||[]).includes(tag))&&(!skill||(p.skills||[]).includes(skill))).filter(p=>!q||[p.title,p.summary,(p.skills||[]).join(' '),(p.tasks||[]).map(t=>t.text||t).join(' '),(p.tags||[]).map(x=>TAGS[x]).join(' ')].join(' ').toLowerCase().includes(q));
+  return projects.filter(p=>!skill||(p.skills||[]).includes(skill)).filter(p=>!q||[p.title,p.summary,(p.skills||[]).join(' '),(p.tasks||[]).map(t=>t.text||t).join(' '),(p.tags||[]).map(x=>TAGS[x]).join(' ')].join(' ').toLowerCase().includes(q));
+}
+function render(){
+  const list=searched().filter(p=>!tag||(p.tags||[]).includes(tag));
   const L=l=>/^https:\/\//.test(l.url||'');
   $('#rows').innerHTML=list.length?list.map(p=>{const m=p.mentor||{};return `<tr id="p-${esc(p.id)}" class="${p.status==='closed'?'closed':''}">
     <td class="c-shot">${/^img\/[\w-]+\.webp$/.test(p.snapshot||'')?`<a class="shot" href="project.html#${esc(p.id)}"><img src="${esc(p.snapshot)}" alt="Screenshot of ${esc(p.title)}" loading="lazy" width="480" height="300"></a>`:''}</td>
@@ -127,8 +131,8 @@ function render(){
     <td class="c-lead" data-l="Project leads">${(p.leads||[]).filter(l=>l&&l.name).map(l=>`<div class="lead">${/^https:\/\//.test(l.url||'')?`<a href="${esc(l.url)}" target="_blank" rel="noopener">${esc(l.name)}</a>`:esc(l.name)}${l.affiliation?`<small>${esc(l.affiliation)}</small>`:''}</div>`).join('')||`<div class="lead"><span class="open">Open role</span><a href="project.html#${esc(p.id)}">Apply to lead</a></div>`}</td>
   </tr>`}).join(''):'<tr><td colspan="6">No projects match.</td></tr>';
 }
-$('#q').addEventListener('input',()=>{render();syncUrl()});
-function drawFilters(){const c=k=>k?projects.filter(p=>(p.tags||[]).includes(k)).length:projects.length;
+$('#q').addEventListener('input',()=>{drawFilters();render();syncUrl()});
+function drawFilters(){const s=searched(),c=k=>k?s.filter(p=>(p.tags||[]).includes(k)).length:s.length;
  $('#filters').innerHTML=[['','All'],...Object.entries(TAGS)].map(([k,l])=>`<button type="button" data-tag="${k}" aria-pressed="${tag===k}">${l}<small>${c(k)}</small></button>`).join('')+(skill?`<button type="button" class="skf" data-clear-skill aria-label="Clear skill filter">Skill: ${esc(skill)} ✕</button>`:'')}
 $('#filters').addEventListener('click',e=>{const x=e.target.closest('[data-clear-skill]');if(x){setSkill('');return}const b=e.target.closest('button[data-tag]');if(!b)return;tag=b.dataset.tag;drawFilters();render();syncUrl()});
 function syncUrl(){try{const u=new URL(location.href),q=$('#q').value.trim();tag?u.searchParams.set('tag',tag):u.searchParams.delete('tag');q?u.searchParams.set('q',q):u.searchParams.delete('q');skill?u.searchParams.set('skill',skill):u.searchParams.delete('skill');history.replaceState(null,'',u)}catch(e){}}
