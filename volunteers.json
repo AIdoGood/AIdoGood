@@ -232,12 +232,12 @@
    "url": "https://www.linkedin.com/in/aryan-jagani/",
    "github": "ARYANJAGANI",
    "project": "hospital-price-transparency",
-   "commits": 10,
-   "issues": 2,
+   "commits": 12,
+   "issues": 3,
    "prs": 2,
    "first": "2026-12-04",
-   "last": "2026-12-05",
-   "lastAt": "2026-12-05T22:50:48Z"
+   "last": "2026-12-07",
+   "lastAt": "2026-12-07T02:43:48Z"
   },
   {
    "name": "Farhad V. Farahani",
@@ -245,7 +245,7 @@
    "url": "https://www.linkedin.com/in/farhad-v-farahani-73a109182/",
    "github": "farhadvf",
    "project": "hospital-price-transparency",
-   "commits": 3,
+   "commits": 4,
    "issues": 3,
    "prs": 3,
    "first": "2026-12-04",
@@ -650,10 +650,10 @@
    "project": "aidogood-platform",
    "commits": 1,
    "issues": 1,
-   "prs": 1,
+   "prs": 2,
    "first": "2026-12-06",
-   "last": "2026-12-06",
-   "lastAt": "2026-12-06T00:44:21Z"
+   "last": "2026-12-07",
+   "lastAt": "2026-12-07T00:40:39Z"
   },
   {
    "name": "Siddhardha Nanda",
@@ -676,10 +676,10 @@
    "project": "biolearn",
    "commits": 0,
    "issues": 0,
-   "prs": 3,
+   "prs": 4,
    "first": "2026-12-06",
-   "last": "2026-12-06",
-   "lastAt": "2026-12-06T01:41:02Z"
+   "last": "2026-12-07",
+   "lastAt": "2026-12-07T00:43:48Z"
   },
   {
    "name": "Kumari Neha Priya",
@@ -700,7 +700,7 @@
    "url": "",
    "github": "blujaee",
    "project": "hospital-price-transparency",
-   "commits": 0,
+   "commits": 1,
    "issues": 0,
    "prs": 1,
    "first": "2026-12-06",
@@ -713,12 +713,12 @@
    "url": "",
    "github": "SID-6921",
    "project": "hospital-price-transparency",
-   "commits": 0,
+   "commits": 3,
    "issues": 2,
-   "prs": 0,
+   "prs": 1,
    "first": "2026-12-06",
-   "last": "2026-12-06",
-   "lastAt": "2026-12-06T00:51:04Z"
+   "last": "2026-12-07",
+   "lastAt": "2026-12-07T01:19:37Z"
   },
   {
    "name": "Rafayel Hovhannisyan",
@@ -726,12 +726,12 @@
    "url": "",
    "github": "RafayelHovhannisyan002",
    "project": "hospital-price-transparency",
-   "commits": 2,
+   "commits": 3,
    "issues": 1,
-   "prs": 3,
+   "prs": 4,
    "first": "2026-12-05",
    "last": "2026-12-06",
-   "lastAt": "2026-12-06T03:56:46Z"
+   "lastAt": "2026-12-06T22:37:49Z"
   },
   {
    "name": "Siddhardha Nanda",
@@ -754,10 +754,10 @@
    "project": "apoe4-science",
    "commits": 0,
    "issues": 0,
-   "prs": 1,
+   "prs": 2,
    "first": "2026-12-06",
-   "last": "2026-12-06",
-   "lastAt": "2026-12-06T00:52:30Z"
+   "last": "2026-12-07",
+   "lastAt": "2026-12-07T00:42:28Z"
   },
   {
    "name": "Sarwan Ali",
@@ -778,12 +778,12 @@
    "url": "",
    "github": "SID-6921",
    "project": "alzheimers-literature",
-   "commits": 0,
+   "commits": 1,
    "issues": 0,
-   "prs": 2,
+   "prs": 3,
    "first": "2026-12-06",
-   "last": "2026-12-06",
-   "lastAt": "2026-12-06T00:53:06Z"
+   "last": "2026-12-07",
+   "lastAt": "2026-12-07T00:48:59Z"
   },
   {
    "name": "Siddhardha Nanda",
@@ -793,10 +793,10 @@
    "project": "ad-funding-dashboard",
    "commits": 0,
    "issues": 1,
-   "prs": 0,
+   "prs": 1,
    "first": "2026-12-06",
-   "last": "2026-12-06",
-   "lastAt": "2026-12-06T00:42:23Z"
+   "last": "2026-12-07",
+   "lastAt": "2026-12-07T00:47:27Z"
   },
   {
    "name": "Agastya Munnangi",
@@ -804,12 +804,12 @@
    "url": "",
    "github": "Agastya191",
    "project": "expert-wiki",
-   "commits": 0,
+   "commits": 3,
    "issues": 2,
    "prs": 1,
-   "first": "2026-12-06",
+   "first": "2026-12-05",
    "last": "2026-12-06",
-   "lastAt": "2026-12-06T19:19:37Z"
+   "lastAt": "2026-12-06T19:49:21Z"
   },
   {
    "name": "Siddhardha Nanda",
@@ -819,10 +819,10 @@
    "project": "expert-wiki",
    "commits": 0,
    "issues": 1,
-   "prs": 0,
+   "prs": 1,
    "first": "2026-12-06",
-   "last": "2026-12-06",
-   "lastAt": "2026-12-06T00:51:27Z"
+   "last": "2026-12-07",
+   "lastAt": "2026-12-07T00:47:02Z"
   },
   {
    "name": "Siddhardha Nanda",
@@ -843,7 +843,7 @@
    "url": "",
    "github": "ahmetbarisdurak",
    "project": "aidogood-platform",
-   "commits": 0,
+   "commits": 1,
    "issues": 1,
    "prs": 1,
    "first": "2026-12-06",
@@ -869,12 +869,12 @@
    "url": "",
    "github": "BanisharifM",
    "project": "hospital-price-transparency",
-   "commits": 4,
+   "commits": 9,
    "issues": 9,
    "prs": 7,
    "first": "2026-12-06",
    "last": "2026-12-06",
-   "lastAt": "2026-12-06T06:53:55Z"
+   "lastAt": "2026-12-06T07:21:48Z"
   },
   {
    "name": "audrey",
@@ -882,7 +882,7 @@
    "url": "",
    "github": "blujaee",
    "project": "ad-funding-dashboard",
-   "commits": 0,
+   "commits": 1,
    "issues": 0,
    "prs": 1,
    "first": "2026-12-06",
@@ -921,7 +921,7 @@
    "url": "",
    "github": "kuseyosman",
    "project": "alzprevent",
-   "commits": 0,
+   "commits": 2,
    "issues": 1,
    "prs": 1,
    "first": "2026-12-06",
@@ -934,7 +934,7 @@
    "url": "",
    "github": "hitashikalra",
    "project": "expert-wiki",
-   "commits": 0,
+   "commits": 1,
    "issues": 1,
    "prs": 1,
    "first": "2026-12-06",
@@ -966,6 +966,45 @@
    "first": "2026-12-06",
    "last": "2026-12-06",
    "lastAt": "2026-12-06T14:28:31Z"
+  },
+  {
+   "name": "Sai Amulya Pingili",
+   "affiliation": "GitHub contributor",
+   "url": "",
+   "github": "AmulyaPingili",
+   "project": "hospital-price-transparency",
+   "commits": 0,
+   "issues": 1,
+   "prs": 0,
+   "first": "2026-12-07",
+   "last": "2026-12-07",
+   "lastAt": "2026-12-07T00:12:51Z"
+  },
+  {
+   "name": "Siddhardha Nanda",
+   "affiliation": "GitHub contributor",
+   "url": "",
+   "github": "SID-6921",
+   "project": "simplelaw-wiki",
+   "commits": 0,
+   "issues": 1,
+   "prs": 0,
+   "first": "2026-12-07",
+   "last": "2026-12-07",
+   "lastAt": "2026-12-07T00:44:15Z"
+  },
+  {
+   "name": "Aleena Iraqui",
+   "affiliation": "GitHub contributor",
+   "url": "",
+   "github": "AleenaI20",
+   "project": "undiagnosed-1",
+   "commits": 1,
+   "issues": 0,
+   "prs": 2,
+   "first": "2026-12-06",
+   "last": "2026-12-07",
+   "lastAt": "2026-12-07T02:18:19Z"
   }
  ]
 }
