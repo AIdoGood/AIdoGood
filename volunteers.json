@@ -1,5 +1,5 @@
 {
- "asOf": "2026-12-06",
+ "asOf": "2026-12-07",
  "volunteers": [
   {
    "name": "Chancen Law",
@@ -232,12 +232,12 @@
    "url": "https://www.linkedin.com/in/aryan-jagani/",
    "github": "ARYANJAGANI",
    "project": "hospital-price-transparency",
-   "commits": 12,
-   "issues": 3,
+   "commits": 13,
+   "issues": 4,
    "prs": 2,
    "first": "2026-12-04",
    "last": "2026-12-07",
-   "lastAt": "2026-12-07T02:43:48Z"
+   "lastAt": "2026-12-07T03:42:24Z"
   },
   {
    "name": "Farhad V. Farahani",
@@ -285,11 +285,11 @@
    "github": "ahmetbarisdurak",
    "project": "biolearn",
    "commits": 0,
-   "issues": 1,
+   "issues": 2,
    "prs": 2,
    "first": "2026-12-04",
-   "last": "2026-12-06",
-   "lastAt": "2026-12-06T12:32:10Z"
+   "last": "2026-12-07",
+   "lastAt": "2026-12-07T12:26:38Z"
   },
   {
    "name": "Euge",
@@ -806,10 +806,10 @@
    "project": "expert-wiki",
    "commits": 3,
    "issues": 2,
-   "prs": 1,
+   "prs": 2,
    "first": "2026-12-05",
-   "last": "2026-12-06",
-   "lastAt": "2026-12-06T19:49:21Z"
+   "last": "2026-12-07",
+   "lastAt": "2026-12-07T12:09:14Z"
   },
   {
    "name": "Siddhardha Nanda",
@@ -844,11 +844,11 @@
    "github": "ahmetbarisdurak",
    "project": "aidogood-platform",
    "commits": 1,
-   "issues": 1,
+   "issues": 2,
    "prs": 1,
    "first": "2026-12-06",
-   "last": "2026-12-06",
-   "lastAt": "2026-12-06T19:25:26Z"
+   "last": "2026-12-07",
+   "lastAt": "2026-12-07T12:37:46Z"
   },
   {
    "name": "bindukumari68",
@@ -962,10 +962,10 @@
    "project": "undiagnosed-1",
    "commits": 0,
    "issues": 1,
-   "prs": 0,
+   "prs": 1,
    "first": "2026-12-06",
-   "last": "2026-12-06",
-   "lastAt": "2026-12-06T14:28:31Z"
+   "last": "2026-12-07",
+   "lastAt": "2026-12-07T08:53:36Z"
   },
   {
    "name": "Sai Amulya Pingili",
@@ -975,10 +975,10 @@
    "project": "hospital-price-transparency",
    "commits": 0,
    "issues": 1,
-   "prs": 0,
+   "prs": 1,
    "first": "2026-12-07",
    "last": "2026-12-07",
-   "lastAt": "2026-12-07T00:12:51Z"
+   "lastAt": "2026-12-07T04:18:36Z"
   },
   {
    "name": "Siddhardha Nanda",
@@ -1005,6 +1005,149 @@
    "first": "2026-12-06",
    "last": "2026-12-07",
    "lastAt": "2026-12-07T02:18:19Z"
+  },
+  {
+   "name": "Hasti Bargharariyan",
+   "affiliation": "GitHub contributor",
+   "url": "",
+   "github": "HastiB20",
+   "project": "aidogood-platform",
+   "commits": 0,
+   "issues": 8,
+   "prs": 0,
+   "first": "2026-12-07",
+   "last": "2026-12-07",
+   "lastAt": "2026-12-07T13:00:27Z"
+  },
+  {
+   "name": "Albert Lie 이영덕",
+   "affiliation": "GitHub contributor",
+   "url": "",
+   "github": "albertlieyingadrian",
+   "project": "biolearn",
+   "commits": 0,
+   "issues": 0,
+   "prs": 1,
+   "first": "2026-12-07",
+   "last": "2026-12-07",
+   "lastAt": "2026-12-07T06:56:41Z"
+  },
+  {
+   "name": "Ahmet Barış Durak",
+   "affiliation": "GitHub contributor",
+   "url": "",
+   "github": "ahmetbarisdurak",
+   "project": "hospital-price-transparency",
+   "commits": 0,
+   "issues": 1,
+   "prs": 0,
+   "first": "2026-12-07",
+   "last": "2026-12-07",
+   "lastAt": "2026-12-07T12:56:22Z"
+  },
+  {
+   "name": "Albert Lie 이영덕",
+   "affiliation": "GitHub contributor",
+   "url": "",
+   "github": "albertlieyingadrian",
+   "project": "hospital-price-transparency",
+   "commits": 0,
+   "issues": 0,
+   "prs": 1,
+   "first": "2026-12-07",
+   "last": "2026-12-07",
+   "lastAt": "2026-12-07T06:56:33Z"
+  },
+  {
+   "name": "Albert Lie 이영덕",
+   "affiliation": "GitHub contributor",
+   "url": "",
+   "github": "albertlieyingadrian",
+   "project": "alzprevent",
+   "commits": 0,
+   "issues": 0,
+   "prs": 1,
+   "first": "2026-12-07",
+   "last": "2026-12-07",
+   "lastAt": "2026-12-07T06:55:24Z"
+  },
+  {
+   "name": "Albert Lie 이영덕",
+   "affiliation": "GitHub contributor",
+   "url": "",
+   "github": "albertlieyingadrian",
+   "project": "apoe4-science",
+   "commits": 0,
+   "issues": 0,
+   "prs": 2,
+   "first": "2026-12-07",
+   "last": "2026-12-07",
+   "lastAt": "2026-12-07T06:55:40Z"
+  },
+  {
+   "name": "Albert Lie 이영덕",
+   "affiliation": "GitHub contributor",
+   "url": "",
+   "github": "albertlieyingadrian",
+   "project": "alzheimers-literature",
+   "commits": 0,
+   "issues": 0,
+   "prs": 1,
+   "first": "2026-12-07",
+   "last": "2026-12-07",
+   "lastAt": "2026-12-07T07:12:01Z"
+  },
+  {
+   "name": "Albert Lie 이영덕",
+   "affiliation": "GitHub contributor",
+   "url": "",
+   "github": "albertlieyingadrian",
+   "project": "ad-funding-dashboard",
+   "commits": 0,
+   "issues": 0,
+   "prs": 2,
+   "first": "2026-12-07",
+   "last": "2026-12-07",
+   "lastAt": "2026-12-07T07:11:54Z"
+  },
+  {
+   "name": "Albert Lie 이영덕",
+   "affiliation": "GitHub contributor",
+   "url": "",
+   "github": "albertlieyingadrian",
+   "project": "expert-wiki",
+   "commits": 0,
+   "issues": 0,
+   "prs": 1,
+   "first": "2026-12-07",
+   "last": "2026-12-07",
+   "lastAt": "2026-12-07T06:55:15Z"
+  },
+  {
+   "name": "Kutsal Ozkurt",
+   "affiliation": "GitHub contributor",
+   "url": "",
+   "github": "Goodsea",
+   "project": "undiagnosed-1",
+   "commits": 0,
+   "issues": 4,
+   "prs": 0,
+   "first": "2026-12-07",
+   "last": "2026-12-07",
+   "lastAt": "2026-12-07T10:12:16Z"
+  },
+  {
+   "name": "Albert Lie 이영덕",
+   "affiliation": "GitHub contributor",
+   "url": "",
+   "github": "albertlieyingadrian",
+   "project": "undiagnosed-1",
+   "commits": 0,
+   "issues": 0,
+   "prs": 1,
+   "first": "2026-12-07",
+   "last": "2026-12-07",
+   "lastAt": "2026-12-07T06:56:49Z"
   }
  ]
 }
