@@ -142,7 +142,8 @@ function show(){
   const lu=leadUrl(p.title);
   $('#applyBtn').innerHTML=lu?ext(lu,'Apply to lead','btn p'):'<p style="margin:0"><b>Lead applications open soon.</b> Start with step 1 above in the meantime.</p>';
 }
-fetch('projects.json',{cache:'no-store'}).then(r=>r.json()).then(d=>{projects=d;show()}).catch(()=>{$('#title').textContent='Could not load the project'});
+// A task whose GitHub issue is closed has "done": true (scripts/update_tasks.py); it is no longer listed.
+fetch('projects.json',{cache:'no-store'}).then(r=>r.json()).then(d=>{projects=d.map(p=>({...p,tasks:(p.tasks||[]).filter(t=>!t.done)}));show()}).catch(()=>{$('#title').textContent='Could not load the project'});
 addEventListener('hashchange',show);
 document.addEventListener('click',e=>{if(e.target.closest('[data-apply]')){e.preventDefault();$('#apply').scrollIntoView({behavior:'smooth'})}});
 }
