@@ -63,13 +63,14 @@ const ok=u=>/^https:\/\//.test(u||'');
 const when=v=>v.lastAt&&!v.lastAt.endsWith('T00:00:00Z')?new Date(v.lastAt).toLocaleString('en-US',{month:'short',day:'numeric',year:'numeric',hour:'numeric',minute:'2-digit',timeZoneName:'short'}):fmt(v.last);
 const fmt=d=>{if(!d)return '';const [y,m,dd]=d.split('-');return new Date(+y,+m-1,+dd||1).toLocaleDateString('en-US',dd?{month:'short',day:'numeric',year:'numeric'}:{month:'short',year:'numeric'})};
 let vols=[],titles={},repos={},asOf='';
+const reportUrl=v=>`https://github.com/AIdoGood/AIdoGood/issues/new?template=report-issue.yml&type=${encodeURIComponent('Data: source data is wrong, missing, duplicated, outdated or mismatched')}&where=${encodeURIComponent('volunteers.html, row for '+v.name)}&summary=${encodeURIComponent('Volunteer entry for '+v.name+' needs a correction')}`;
 function render(){
   const q=$('#q').value.trim().toLowerCase(),pf=$('#proj').value;
   const tot=x=>(x.commits||0)+(x.issues||0)+(x.prs||0);
   const list=vols.slice().sort($('#sort').value==='most'?(a,b)=>tot(b)-tot(a)||rec(b).localeCompare(rec(a))||a.name.localeCompare(b.name):(a,b)=>rec(b).localeCompare(rec(a))||tot(b)-tot(a)||a.name.localeCompare(b.name)).filter(v=>(!pf||v.project===pf)&&(!q||[v.name,v.affiliation,v.github,titles[v.project]].join(' ').toLowerCase().includes(q)));
   const max=Math.max(1,...vols.map(v=>v.commits||0));
   $('#rows').innerHTML=list.length?list.map((v,i)=>{
-    const prof=[ok(v.url)?`<a class="chip" href="${esc(v.url)}" target="_blank" rel="noopener">Profile</a>`:'',/^[\w-]+$/.test(v.github||'')?`<a class="chip" href="https://github.com/${esc(v.github)}" target="_blank" rel="noopener">GitHub</a>`:''].join(' ');
+    const prof=[ok(v.url)?`<a class="chip" href="${esc(v.url)}" target="_blank" rel="noopener">Profile</a>`:'',/^[\w-]+$/.test(v.github||'')?`<a class="chip" href="https://github.com/${esc(v.github)}" target="_blank" rel="noopener">GitHub</a>`:'',`<a class="chip" href="${reportUrl(v)}" target="_blank" rel="noopener">Report an issue</a>`].join(' ');
     const repo=repos[v.project];
     const ip=[v.issues?`${v.issues} issue${v.issues>1?'s':''}`:'',v.prs?`${v.prs} PR${v.prs>1?'s':''}`:''].filter(Boolean).join(' · ');
     const ipl=ip&&repo&&v.github?`<small><a href="https://github.com/${esc(repo)}/issues?q=author%3A${esc(v.github)}" target="_blank" rel="noopener">${ip}</a></small>`:ip?`<small>${ip}</small>`:'';
