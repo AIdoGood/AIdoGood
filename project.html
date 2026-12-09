@@ -47,8 +47,8 @@ ol.steps h3{font-size:16px;margin-bottom:3px}ol.steps p{margin:0 0 8px;font-size
 footer{border-top:1px solid var(--line);padding:14px max(3vw,14px);font-size:14px;color:var(--mut)}
 </style></head><body>
 <header><div class="in">
-<nav class="nav"><a class="brand" href="./">AIdoGood</a><span><a href="./">Projects</a><a href="volunteers.html">Volunteers</a><a href="mentors.html">Mentors &amp; leads</a><button type="button" class="theme-btn" data-theme-toggle>Dark mode</button></span></nav>
-<div class="crumb"><a href="./">Projects</a> /</div>
+<nav class="nav"><a class="brand" href="./">AIdoGood</a><span><a href="./">Projects</a><a href="volunteers.html">Volunteers</a><a href="mentors.html">Mentors &amp; leads</a></span></nav>
+<nav class="crumb" aria-label="Breadcrumb"><a href="./">Projects</a> / <span id="crumbName" aria-current="page"></span></nav>
 <div class="tags" id="tags"></div>
 <h1 id="title">Loading project…</h1>
 <p id="summary"></p>
@@ -109,8 +109,8 @@ function leadUrl(title){
 function show(){
   const id=decodeURIComponent((location.hash||'').slice(1))||new URLSearchParams(location.search).get('id')||'';
   const p=projects.find(x=>x.id===id);
-  if(!p){$('#title').textContent='Project not found';$('#summary').innerHTML='<a href="./" style="color:#fff">See all projects</a>';$('#main').innerHTML='<p class="missing">This project isn\'t listed. <a href="./">Back to all projects</a>.</p>';return}
-  document.title=p.title+' · AIdoGood';
+  if(!p){$('#crumbName').textContent='Not found';$('#title').textContent='Project not found';$('#summary').innerHTML='<a href="./" style="color:#fff">See all projects</a>';$('#main').innerHTML='<p class="missing">This project isn\'t listed. <a href="./">Back to all projects</a>.</p>';return}
+  document.title=p.title+' · AIdoGood';$('#crumbName').textContent=p.title;
   $('#tags').innerHTML=tagHtml(p.tags);
   $('#title').textContent=p.title;$('#summary').textContent=p.summary||'';
   const repo=/^[\w.-]+\/[\w.-]+$/.test(p.repo||'')?'https://github.com/'+p.repo:'';

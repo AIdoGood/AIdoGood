@@ -16,6 +16,7 @@
     var people=new Set(v.map(function(x){return x.github||x.name})).size;
     var commits=v.reduce(function(s,x){return s+(x.commits||0)},0);
     function item(n,one,many,href){return '<a href="'+href+'"><b>'+n.toLocaleString()+'</b>'+(n===1?one:many)+'</a>'}
-    el.innerHTML=item(np,'project','projects','./')+item(people,'volunteer','volunteers','volunteers.html')+item(commits,'commit','commits','volunteers.html');
+    function plain(n,one,many){return '<span><b>'+n.toLocaleString()+'</b>'+(n===1?one:many)+'</span>'}
+    el.innerHTML=item(np,'project','projects','./')+item(people,'volunteer','volunteers','volunteers.html')+plain(commits,'commit','commits');
   });
 })();
