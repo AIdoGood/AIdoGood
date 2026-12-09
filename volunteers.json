@@ -232,12 +232,12 @@
    "url": "https://www.linkedin.com/in/aryan-jagani/",
    "github": "ARYANJAGANI",
    "project": "hospital-price-transparency",
-   "commits": 17,
-   "issues": 4,
-   "prs": 2,
+   "commits": 21,
+   "issues": 6,
+   "prs": 3,
    "first": "2026-12-04",
-   "last": "2026-12-08",
-   "lastAt": "2026-12-08T03:32:28Z"
+   "last": "2026-12-09",
+   "lastAt": "2026-12-09T00:26:36Z"
   },
   {
    "name": "Farhad V. Farahani",
@@ -650,10 +650,10 @@
    "project": "aidogood-platform",
    "commits": 2,
    "issues": 1,
-   "prs": 5,
+   "prs": 6,
    "first": "2026-12-06",
    "last": "2026-12-08",
-   "lastAt": "2026-12-08T03:58:16Z"
+   "lastAt": "2026-12-08T18:18:22Z"
   },
   {
    "name": "Siddhardha Nanda",
@@ -663,10 +663,10 @@
    "project": "human-aging-atlas",
    "commits": 0,
    "issues": 0,
-   "prs": 2,
+   "prs": 3,
    "first": "2026-12-06",
-   "last": "2026-12-06",
-   "lastAt": "2026-12-06T00:51:12Z"
+   "last": "2026-12-08",
+   "lastAt": "2026-12-08T18:11:24Z"
   },
   {
    "name": "Siddhardha Nanda",
@@ -676,10 +676,10 @@
    "project": "biolearn",
    "commits": 0,
    "issues": 0,
-   "prs": 5,
+   "prs": 6,
    "first": "2026-12-06",
-   "last": "2026-12-07",
-   "lastAt": "2026-12-07T20:26:32Z"
+   "last": "2026-12-08",
+   "lastAt": "2026-12-08T18:35:04Z"
   },
   {
    "name": "Kumari Neha Priya",
@@ -713,12 +713,12 @@
    "url": "",
    "github": "SID-6921",
    "project": "hospital-price-transparency",
-   "commits": 6,
+   "commits": 8,
    "issues": 3,
-   "prs": 3,
+   "prs": 5,
    "first": "2026-12-06",
    "last": "2026-12-08",
-   "lastAt": "2026-12-08T01:04:07Z"
+   "lastAt": "2026-12-08T18:38:42Z"
   },
   {
    "name": "Rafayel Hovhannisyan",
@@ -779,11 +779,11 @@
    "github": "SID-6921",
    "project": "alzheimers-literature",
    "commits": 1,
-   "issues": 0,
-   "prs": 4,
+   "issues": 1,
+   "prs": 5,
    "first": "2026-12-06",
-   "last": "2026-12-07",
-   "lastAt": "2026-12-07T20:15:32Z"
+   "last": "2026-12-08",
+   "lastAt": "2026-12-08T18:20:07Z"
   },
   {
    "name": "Siddhardha Nanda",
@@ -793,10 +793,10 @@
    "project": "ad-funding-dashboard",
    "commits": 0,
    "issues": 1,
-   "prs": 2,
+   "prs": 3,
    "first": "2026-12-06",
-   "last": "2026-12-07",
-   "lastAt": "2026-12-07T20:16:50Z"
+   "last": "2026-12-08",
+   "lastAt": "2026-12-08T18:14:33Z"
   },
   {
    "name": "Agastya Munnangi",
@@ -805,11 +805,11 @@
    "github": "Agastya191",
    "project": "expert-wiki",
    "commits": 3,
-   "issues": 3,
-   "prs": 3,
+   "issues": 5,
+   "prs": 5,
    "first": "2026-12-05",
    "last": "2026-12-08",
-   "lastAt": "2026-12-08T12:05:57Z"
+   "lastAt": "2026-12-08T22:25:01Z"
   },
   {
    "name": "Siddhardha Nanda",
@@ -819,10 +819,10 @@
    "project": "expert-wiki",
    "commits": 0,
    "issues": 1,
-   "prs": 2,
+   "prs": 3,
    "first": "2026-12-06",
-   "last": "2026-12-07",
-   "lastAt": "2026-12-07T20:15:43Z"
+   "last": "2026-12-08",
+   "lastAt": "2026-12-08T18:13:22Z"
   },
   {
    "name": "Siddhardha Nanda",
@@ -844,11 +844,11 @@
    "github": "ahmetbarisdurak",
    "project": "aidogood-platform",
    "commits": 1,
-   "issues": 2,
-   "prs": 1,
+   "issues": 3,
+   "prs": 3,
    "first": "2026-12-06",
-   "last": "2026-12-07",
-   "lastAt": "2026-12-07T12:37:46Z"
+   "last": "2026-12-08",
+   "lastAt": "2026-12-08T21:51:10Z"
   },
   {
    "name": "bindukumari68",
@@ -871,10 +871,10 @@
    "project": "hospital-price-transparency",
    "commits": 9,
    "issues": 9,
-   "prs": 7,
+   "prs": 20,
    "first": "2026-12-06",
-   "last": "2026-12-06",
-   "lastAt": "2026-12-06T07:21:48Z"
+   "last": "2026-12-09",
+   "lastAt": "2026-12-09T00:41:02Z"
   },
   {
    "name": "audrey",
@@ -1174,6 +1174,19 @@
    "first": "2026-12-07",
    "last": "2026-12-07",
    "lastAt": "2026-12-07T18:32:58Z"
+  },
+  {
+   "name": "Samriddhi Gusain",
+   "affiliation": "GitHub contributor",
+   "url": "",
+   "github": "samriddhiusa",
+   "project": "alzheimers-literature",
+   "commits": 0,
+   "issues": 1,
+   "prs": 0,
+   "first": "2026-12-09",
+   "last": "2026-12-09",
+   "lastAt": "2026-12-09T00:26:41Z"
   }
  ]
 }
