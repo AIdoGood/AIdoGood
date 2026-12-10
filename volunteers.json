@@ -232,12 +232,12 @@
    "url": "https://www.linkedin.com/in/aryan-jagani/",
    "github": "ARYANJAGANI",
    "project": "hospital-price-transparency",
-   "commits": 21,
+   "commits": 26,
    "issues": 6,
    "prs": 3,
    "first": "2026-12-04",
-   "last": "2026-12-09",
-   "lastAt": "2026-12-09T00:26:36Z"
+   "last": "2026-12-10",
+   "lastAt": "2026-12-10T00:52:26Z"
   },
   {
    "name": "Farhad V. Farahani",
@@ -676,10 +676,10 @@
    "project": "biolearn",
    "commits": 0,
    "issues": 0,
-   "prs": 6,
+   "prs": 7,
    "first": "2026-12-06",
-   "last": "2026-12-08",
-   "lastAt": "2026-12-08T18:35:04Z"
+   "last": "2026-12-10",
+   "lastAt": "2026-12-10T01:17:56Z"
   },
   {
    "name": "Kumari Neha Priya",
@@ -702,10 +702,10 @@
    "project": "hospital-price-transparency",
    "commits": 2,
    "issues": 0,
-   "prs": 2,
+   "prs": 4,
    "first": "2026-12-06",
-   "last": "2026-12-07",
-   "lastAt": "2026-12-07T21:04:15Z"
+   "last": "2026-12-10",
+   "lastAt": "2026-12-10T02:29:52Z"
   },
   {
    "name": "Siddhardha Nanda",
@@ -715,10 +715,10 @@
    "project": "hospital-price-transparency",
    "commits": 8,
    "issues": 3,
-   "prs": 5,
+   "prs": 7,
    "first": "2026-12-06",
-   "last": "2026-12-08",
-   "lastAt": "2026-12-08T18:38:42Z"
+   "last": "2026-12-10",
+   "lastAt": "2026-12-10T01:26:56Z"
   },
   {
    "name": "Rafayel Hovhannisyan",
@@ -727,11 +727,11 @@
    "github": "RafayelHovhannisyan002",
    "project": "hospital-price-transparency",
    "commits": 3,
-   "issues": 2,
-   "prs": 4,
+   "issues": 3,
+   "prs": 6,
    "first": "2026-12-05",
-   "last": "2026-12-07",
-   "lastAt": "2026-12-07T21:42:15Z"
+   "last": "2026-12-10",
+   "lastAt": "2026-12-10T01:56:31Z"
   },
   {
    "name": "Siddhardha Nanda",
@@ -858,10 +858,10 @@
    "project": "aidogood-platform",
    "commits": 0,
    "issues": 1,
-   "prs": 0,
+   "prs": 1,
    "first": "2026-12-06",
-   "last": "2026-12-06",
-   "lastAt": "2026-12-06T06:20:36Z"
+   "last": "2026-12-09",
+   "lastAt": "2026-12-09T19:51:49Z"
   },
   {
    "name": "Mahdi Banisharif",
@@ -869,7 +869,7 @@
    "url": "",
    "github": "BanisharifM",
    "project": "hospital-price-transparency",
-   "commits": 9,
+   "commits": 14,
    "issues": 11,
    "prs": 20,
    "first": "2026-12-06",
@@ -1200,6 +1200,19 @@
    "first": "2026-12-09",
    "last": "2026-12-09",
    "lastAt": "2026-12-09T04:31:24Z"
+  },
+  {
+   "name": "Samriddhi Gusain",
+   "affiliation": "GitHub contributor",
+   "url": "",
+   "github": "samriddhiusa",
+   "project": "apoe4-science",
+   "commits": 0,
+   "issues": 1,
+   "prs": 1,
+   "first": "2026-12-09",
+   "last": "2026-12-09",
+   "lastAt": "2026-12-09T15:51:19Z"
   }
  ]
 }
