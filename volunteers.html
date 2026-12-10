@@ -46,7 +46,7 @@ footer{border-top:1px solid var(--line);padding:14px max(3vw,14px);font-size:14p
 <main>
 <div class="bar"><input id="q" type="search" placeholder="Search volunteers" aria-label="Search volunteers"><select id="proj" aria-label="Filter by project"><option value="">All projects</option></select><select id="sort" aria-label="Sort volunteers"><option value="recent">Most recent first</option><option value="most">Most contributions first</option></select></div>
 <div class="tbl"><table>
-<thead><tr><th class="rk">#</th><th>Volunteer</th><th>Project</th><th>Contributions</th><th>Last active</th><th>Profiles</th></tr></thead>
+<thead><tr><th class="rk">#</th><th>Volunteer</th><th>Project</th><th>Contributions <a href="#note" aria-label="What contributions counts, explained below the table">*</a></th><th>Last active</th><th>Profiles</th></tr></thead>
 <tbody id="rows"><tr><td colspan="6">Loading volunteers…</td></tr></tbody>
 </table></div>
 <p class="note" id="note"></p>
@@ -89,7 +89,7 @@ Promise.all([fetch('volunteers.json',{cache:'no-store'}).then(r=>r.json()),fetch
    $('#proj').insertAdjacentHTML('beforeend',used.map(id=>`<option value="${esc(id)}">${esc(titles[id]||id)}</option>`).join(''));
 
    
-   $('#note').textContent=`Contributions (commits, issues and pull requests) are counted from each project's public GitHub history${asOf?` as of ${asOf}`:''}. Project leads and mentors are listed on their project pages. "Non-code" means the person is credited by the project but has no commits under a name or email we could match; their work may be in data, testing, writing or review.`;
+   $('#note').textContent=`* Contributions (commits, issues and pull requests) are counted from each project's public GitHub history${asOf?` as of ${asOf}`:''}. Project leads and mentors are listed on their project pages. "Non-code" means the person is credited by the project but has no commits under a name or email we could match; their work may be in data, testing, writing or review.`;
    render()})
  .catch(()=>{$('#rows').innerHTML='<tr><td colspan="6">Could not load volunteers.</td></tr>'});
 $('#q').addEventListener('input',render);$('#proj').addEventListener('change',render);$('#sort').addEventListener('change',render);
