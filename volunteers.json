@@ -1,5 +1,5 @@
 {
- "asOf": "2026-12-09",
+ "asOf": "2026-12-10",
  "volunteers": [
   {
    "name": "Chancen Law",
@@ -232,12 +232,12 @@
    "url": "https://www.linkedin.com/in/aryan-jagani/",
    "github": "ARYANJAGANI",
    "project": "hospital-price-transparency",
-   "commits": 26,
+   "commits": 27,
    "issues": 6,
    "prs": 3,
    "first": "2026-12-04",
    "last": "2026-12-10",
-   "lastAt": "2026-12-10T00:52:26Z"
+   "lastAt": "2026-12-10T04:05:48Z"
   },
   {
    "name": "Farhad V. Farahani",
@@ -245,12 +245,12 @@
    "url": "https://www.linkedin.com/in/farhad-v-farahani-73a109182/",
    "github": "farhadvf",
    "project": "hospital-price-transparency",
-   "commits": 5,
+   "commits": 7,
    "issues": 4,
    "prs": 3,
    "first": "2026-12-04",
-   "last": "2026-12-09",
-   "lastAt": "2026-12-09T01:57:38Z"
+   "last": "2026-12-10",
+   "lastAt": "2026-12-10T17:51:04Z"
   },
   {
    "name": "Jordan Manoj Cheruvathoor",
@@ -650,10 +650,10 @@
    "project": "aidogood-platform",
    "commits": 2,
    "issues": 1,
-   "prs": 6,
+   "prs": 7,
    "first": "2026-12-06",
-   "last": "2026-12-08",
-   "lastAt": "2026-12-08T18:18:22Z"
+   "last": "2026-12-10",
+   "lastAt": "2026-12-10T15:46:29Z"
   },
   {
    "name": "Siddhardha Nanda",
@@ -663,10 +663,10 @@
    "project": "human-aging-atlas",
    "commits": 0,
    "issues": 0,
-   "prs": 3,
+   "prs": 4,
    "first": "2026-12-06",
-   "last": "2026-12-08",
-   "lastAt": "2026-12-08T18:11:24Z"
+   "last": "2026-12-10",
+   "lastAt": "2026-12-10T15:50:25Z"
   },
   {
    "name": "Siddhardha Nanda",
@@ -675,11 +675,11 @@
    "github": "SID-6921",
    "project": "biolearn",
    "commits": 0,
-   "issues": 0,
-   "prs": 7,
+   "issues": 1,
+   "prs": 8,
    "first": "2026-12-06",
    "last": "2026-12-10",
-   "lastAt": "2026-12-10T01:17:56Z"
+   "lastAt": "2026-12-10T18:50:56Z"
   },
   {
    "name": "Kumari Neha Priya",
@@ -726,12 +726,12 @@
    "url": "",
    "github": "RafayelHovhannisyan002",
    "project": "hospital-price-transparency",
-   "commits": 3,
+   "commits": 6,
    "issues": 3,
-   "prs": 6,
+   "prs": 7,
    "first": "2026-12-05",
    "last": "2026-12-10",
-   "lastAt": "2026-12-10T01:56:31Z"
+   "lastAt": "2026-12-10T17:39:18Z"
   },
   {
    "name": "Siddhardha Nanda",
@@ -741,10 +741,10 @@
    "project": "alzprevent",
    "commits": 0,
    "issues": 0,
-   "prs": 2,
+   "prs": 3,
    "first": "2026-12-06",
-   "last": "2026-12-07",
-   "lastAt": "2026-12-07T20:16:21Z"
+   "last": "2026-12-10",
+   "lastAt": "2026-12-10T18:48:59Z"
   },
   {
    "name": "Siddhardha Nanda",
@@ -754,10 +754,10 @@
    "project": "apoe4-science",
    "commits": 3,
    "issues": 0,
-   "prs": 2,
+   "prs": 4,
    "first": "2026-12-06",
-   "last": "2026-12-07",
-   "lastAt": "2026-12-07T00:42:28Z"
+   "last": "2026-12-10",
+   "lastAt": "2026-12-10T18:48:38Z"
   },
   {
    "name": "Sarwan Ali",
@@ -780,10 +780,10 @@
    "project": "alzheimers-literature",
    "commits": 1,
    "issues": 1,
-   "prs": 5,
+   "prs": 6,
    "first": "2026-12-06",
-   "last": "2026-12-08",
-   "lastAt": "2026-12-08T18:20:07Z"
+   "last": "2026-12-10",
+   "lastAt": "2026-12-10T18:50:19Z"
   },
   {
    "name": "Siddhardha Nanda",
@@ -793,10 +793,10 @@
    "project": "ad-funding-dashboard",
    "commits": 0,
    "issues": 1,
-   "prs": 3,
+   "prs": 5,
    "first": "2026-12-06",
-   "last": "2026-12-08",
-   "lastAt": "2026-12-08T18:14:33Z"
+   "last": "2026-12-10",
+   "lastAt": "2026-12-10T18:49:23Z"
   },
   {
    "name": "Agastya Munnangi",
@@ -819,10 +819,10 @@
    "project": "expert-wiki",
    "commits": 0,
    "issues": 1,
-   "prs": 3,
+   "prs": 4,
    "first": "2026-12-06",
-   "last": "2026-12-08",
-   "lastAt": "2026-12-08T18:13:22Z"
+   "last": "2026-12-10",
+   "lastAt": "2026-12-10T15:50:09Z"
   },
   {
    "name": "Siddhardha Nanda",
@@ -832,10 +832,10 @@
    "project": "undiagnosed-1",
    "commits": 1,
    "issues": 0,
-   "prs": 1,
+   "prs": 3,
    "first": "2026-12-06",
-   "last": "2026-12-06",
-   "lastAt": "2026-12-06T00:50:57Z"
+   "last": "2026-12-10",
+   "lastAt": "2026-12-10T18:49:34Z"
   },
   {
    "name": "Ahmet Barış Durak",
@@ -869,7 +869,7 @@
    "url": "",
    "github": "BanisharifM",
    "project": "hospital-price-transparency",
-   "commits": 14,
+   "commits": 16,
    "issues": 11,
    "prs": 20,
    "first": "2026-12-06",
@@ -988,10 +988,10 @@
    "project": "simplelaw-wiki",
    "commits": 0,
    "issues": 1,
-   "prs": 0,
+   "prs": 2,
    "first": "2026-12-07",
-   "last": "2026-12-07",
-   "lastAt": "2026-12-07T00:44:15Z"
+   "last": "2026-12-10",
+   "lastAt": "2026-12-10T18:50:14Z"
   },
   {
    "name": "Aleena Iraqui",
@@ -1213,6 +1213,32 @@
    "first": "2026-12-09",
    "last": "2026-12-09",
    "lastAt": "2026-12-09T15:51:19Z"
+  },
+  {
+   "name": "Karandeep Nanda",
+   "affiliation": "GitHub contributor",
+   "url": "",
+   "github": "karan-nanda",
+   "project": "biolearn",
+   "commits": 0,
+   "issues": 1,
+   "prs": 1,
+   "first": "2026-12-10",
+   "last": "2026-12-10",
+   "lastAt": "2026-12-10T04:22:18Z"
+  },
+  {
+   "name": "Sai Amulya Pingili",
+   "affiliation": "GitHub contributor",
+   "url": "",
+   "github": "AmulyaPingili",
+   "project": "apoe4-science",
+   "commits": 0,
+   "issues": 1,
+   "prs": 0,
+   "first": "2026-12-10",
+   "last": "2026-12-10",
+   "lastAt": "2026-12-10T04:57:22Z"
   }
  ]
 }
