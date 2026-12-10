@@ -11,6 +11,8 @@
 <meta name="description" content="AIdoGood: an open, community-run directory of AI-for-good projects. Volunteer, list a project or become a mentor.">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@600;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<script src="theme.js"></script>
+<link rel="stylesheet" href="theme.css">
 <style>
 :root{color-scheme:light dark;--bg:light-dark(#f4f6f5,#0c1414);--card:light-dark(#fff,#142020);--ink:light-dark(#13202b,#e6eeec);--mut:light-dark(#5a6a70,#9aadab);--line:light-dark(#dfe6e4,#24403e);--teal:#0f5c5a;--teal2:light-dark(#e3efed,#173332);--acc:#ff6b4a;--lnk:light-dark(#0f5c5a,#6fd1c9)}
 *{box-sizing:border-box;min-width:0}
@@ -59,7 +61,7 @@ footer .in{max-width:1400px;margin:auto}
 html{scroll-behavior:smooth}
 </style></head><body>
 <header><div class="in">
-<nav class="nav"><a class="brand" href="./">AIdoGood</a><span><a href="./">Projects</a><a href="volunteers.html">Volunteers</a><a href="mentors.html">Mentors &amp; leads</a></span></nav>
+<nav class="nav"><a class="brand" href="./">AIdoGood</a><span><a href="./">Projects</a><a href="volunteers.html">Volunteers</a><a href="mentors.html">Mentors &amp; leads</a><button type="button" class="theme-btn" data-theme-toggle>Dark mode</button></span></nav>
 <h1>Volunteer on AI projects that do good</h1>
 <p>AIdoGood is an open, community-run directory of AI-for-good projects in health, science and open data. Anyone can volunteer, and any researcher can list a project or join as a mentor. <a href="#roles" style="color:#fff">How it works</a></p>
 <div class="stats" id="stats"></div>
@@ -99,7 +101,6 @@ html{scroll-behavior:smooth}
 </main>
 
 <footer><div class="in">Questions? <a id="mail" href="https://github.com/AIdoGood/AIdoGood/issues" target="_blank" rel="noopener">Ask on GitHub</a>. AIdoGood is a community resource: <a href="https://github.com/AIdoGood/AIdoGood/blob/main/CONTRIBUTING.md" target="_blank" rel="noopener">contribute on GitHub</a>.</div></footer>
-
 <script src="config.js"></script>
 <script>
 {

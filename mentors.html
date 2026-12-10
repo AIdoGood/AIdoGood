@@ -5,6 +5,8 @@
 <meta name="description" content="AIdoGood mentors and project leads, and the projects they work on.">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@600;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<script src="theme.js"></script>
+<link rel="stylesheet" href="theme.css">
 <style>
 :root{color-scheme:light dark;--bg:light-dark(#f4f6f5,#0c1414);--card:light-dark(#fff,#142020);--ink:light-dark(#13202b,#e6eeec);--mut:light-dark(#5a6a70,#9aadab);--line:light-dark(#dfe6e4,#24403e);--teal:#0f5c5a;--teal2:light-dark(#e3efed,#173332);--acc:#ff6b4a;--lnk:light-dark(#0f5c5a,#6fd1c9)}
 *{box-sizing:border-box;min-width:0}
@@ -35,7 +37,7 @@ footer{border-top:1px solid var(--line);padding:14px max(3vw,14px);font-size:14p
 @media(max-width:700px){table{font-size:14px}thead{display:none}tr{display:grid;padding:12px 0;border-bottom:1px solid var(--line)}tr:last-child{border-bottom:0}td{border:0;padding:4px 16px}td::before{content:attr(data-l);display:block;font-size:12px;font-weight:600;color:var(--mut)}td:first-child::before{display:none}}
 </style></head><body>
 <header><div class="in">
-<nav class="nav"><a class="brand" href="./">AIdoGood</a><span><a href="./">Projects</a><a href="volunteers.html">Volunteers</a><a href="mentors.html" aria-current="page">Mentors &amp; leads</a></span></nav>
+<nav class="nav"><a class="brand" href="./">AIdoGood</a><span><a href="./">Projects</a><a href="volunteers.html">Volunteers</a><a href="mentors.html" aria-current="page">Mentors &amp; leads</a><button type="button" class="theme-btn" data-theme-toggle>Dark mode</button></span></nav>
 <h1>Mentors and project leads</h1>
 <p>Mentors are domain experts who propose projects and set their direction. Project leads run the build day to day. Anyone can join.</p>
 <div class="stats" id="stats"></div>
@@ -61,7 +63,6 @@ footer{border-top:1px solid var(--line);padding:14px max(3vw,14px);font-size:14p
 </main>
 
 <footer><div class="in"><a href="./">Back to projects</a></div></footer>
-
 <script src="config.js"></script>
 <script>
 {
