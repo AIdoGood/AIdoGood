@@ -92,17 +92,30 @@ def main():
             print(f"skip {repo}: HTTP {e.code}", file=sys.stderr)
             continue
 
+    # a login's saved name, affiliation and profile link, from whichever of
+    # their existing rows (on another project) set them first
+    by_login = {}
+    for v in vols:
+        for login in [v.get("github")] + v.get("aliases", []):
+            if login:
+                by_login.setdefault(login.lower(), v)
+
     added = 0
     merged = {}
     for key, s in stats.items():
         v = index.get(key)
         if v is None:
-            try:
-                u = get(f"users/{s['login']}")
-                name = u.get("name") or s["login"]
-            except urllib.error.HTTPError:
-                name = s["login"]
-            v = {"name": name, "affiliation": "GitHub contributor", "url": "", "github": s["login"],
+            saved = by_login.get(s["login"].lower())
+            if saved:
+                name, affiliation, url = saved["name"], saved["affiliation"], saved["url"]
+            else:
+                try:
+                    u = get(f"users/{s['login']}")
+                    name = u.get("name") or s["login"]
+                except urllib.error.HTTPError:
+                    name = s["login"]
+                affiliation, url = "GitHub contributor", ""
+            v = {"name": name, "affiliation": affiliation, "url": url, "github": s["login"],
                  "project": s["project"], "commits": 0}
             vols.append(v)
             index[key] = v
