@@ -232,12 +232,12 @@
    "url": "https://www.linkedin.com/in/aryan-jagani/",
    "github": "ARYANJAGANI",
    "project": "hospital-price-transparency",
-   "commits": 27,
+   "commits": 28,
    "issues": 6,
    "prs": 3,
    "first": "2026-12-04",
-   "last": "2026-12-10",
-   "lastAt": "2026-12-10T04:05:48Z"
+   "last": "2026-12-11",
+   "lastAt": "2026-12-11T16:43:22Z"
   },
   {
    "name": "Farhad V. Farahani",
@@ -245,12 +245,12 @@
    "url": "https://www.linkedin.com/in/farhad-v-farahani-73a109182/",
    "github": "farhadvf",
    "project": "hospital-price-transparency",
-   "commits": 7,
+   "commits": 8,
    "issues": 4,
    "prs": 3,
    "first": "2026-12-04",
-   "last": "2026-12-10",
-   "lastAt": "2026-12-10T17:51:04Z"
+   "last": "2026-12-11",
+   "lastAt": "2026-12-11T17:06:31Z"
   },
   {
    "name": "Jordan Manoj Cheruvathoor",
@@ -700,12 +700,12 @@
    "url": "",
    "github": "blujaee",
    "project": "hospital-price-transparency",
-   "commits": 2,
+   "commits": 5,
    "issues": 0,
    "prs": 4,
    "first": "2026-12-06",
-   "last": "2026-12-10",
-   "lastAt": "2026-12-10T02:29:52Z"
+   "last": "2026-12-11",
+   "lastAt": "2026-12-11T01:26:32Z"
   },
   {
    "name": "Siddhardha Nanda",
@@ -1239,6 +1239,45 @@
    "first": "2026-12-10",
    "last": "2026-12-10",
    "lastAt": "2026-12-10T04:57:22Z"
+  },
+  {
+   "name": "Mohammad Maghsoudloo",
+   "affiliation": "GitHub contributor",
+   "url": "",
+   "github": "maqsoudloo",
+   "project": "aidogood-platform",
+   "commits": 0,
+   "issues": 1,
+   "prs": 0,
+   "first": "2026-12-11",
+   "last": "2026-12-11",
+   "lastAt": "2026-12-11T15:26:55Z"
+  },
+  {
+   "name": "Aastha",
+   "affiliation": "GitHub contributor",
+   "url": "",
+   "github": "aasthagidwani",
+   "project": "hospital-price-transparency",
+   "commits": 0,
+   "issues": 1,
+   "prs": 0,
+   "first": "2026-12-11",
+   "last": "2026-12-11",
+   "lastAt": "2026-12-11T20:28:03Z"
+  },
+  {
+   "name": "saanvi cheruku",
+   "affiliation": "GitHub contributor",
+   "url": "",
+   "github": "strawvivishortcake",
+   "project": "apoe4-science",
+   "commits": 0,
+   "issues": 11,
+   "prs": 1,
+   "first": "2026-12-11",
+   "last": "2026-12-11",
+   "lastAt": "2026-12-11T20:48:03Z"
   }
  ]
 }
