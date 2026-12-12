@@ -127,6 +127,20 @@ def main():
         if t:
             v["lastAt"] = t
 
+    # A row this script made (GitHub name, "GitHub contributor", no link) takes the
+    # name, affiliation and link the same person already has on another project's row.
+    # Run on every row, so rows made before the profile was saved are fixed too.
+    saved = {}
+    for v in vols:
+        if v.get("url") or v.get("affiliation") not in ("", "GitHub contributor"):
+            for login in [v.get("github")] + v.get("aliases", []):
+                if login:
+                    saved.setdefault(login.lower(), v)
+    for v in vols:
+        s = saved.get((v.get("github") or "").lower())
+        if s and s is not v and v.get("affiliation") == "GitHub contributor" and not v.get("url"):
+            v["name"], v["affiliation"], v["url"] = s["name"], s["affiliation"], s.get("url", "")
+
     data["asOf"] = dt.date.today().isoformat()
     json.dump(data, open(path, "w"), indent=1, ensure_ascii=False)
     open(path, "a").write("\n")
