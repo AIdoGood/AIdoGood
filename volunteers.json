@@ -1,5 +1,5 @@
 {
- "asOf": "2026-12-11",
+ "asOf": "2026-12-12",
  "volunteers": [
   {
    "name": "Chancen Law",
@@ -727,11 +727,11 @@
    "github": "RafayelHovhannisyan002",
    "project": "hospital-price-transparency",
    "commits": 6,
-   "issues": 3,
+   "issues": 4,
    "prs": 7,
    "first": "2026-12-05",
-   "last": "2026-12-10",
-   "lastAt": "2026-12-10T17:39:18Z"
+   "last": "2026-12-12",
+   "lastAt": "2026-12-12T16:21:41Z"
   },
   {
    "name": "Siddhardha Nanda",
@@ -1278,6 +1278,19 @@
    "first": "2026-12-11",
    "last": "2026-12-11",
    "lastAt": "2026-12-11T20:48:03Z"
+  },
+  {
+   "name": "Apurbo5057",
+   "affiliation": "GitHub contributor",
+   "url": "",
+   "github": "Apurbo5057",
+   "project": "biolearn",
+   "commits": 0,
+   "issues": 3,
+   "prs": 1,
+   "first": "2026-12-12",
+   "last": "2026-12-12",
+   "lastAt": "2026-12-12T11:56:35Z"
   }
  ]
 }
