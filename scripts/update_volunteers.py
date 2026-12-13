@@ -52,6 +52,26 @@ def get(path):
     return out
 
 
+def merge_into(v, m):
+    """Merge a volunteer's live GitHub stats into their stored entry.
+
+    issues and prs come only from the API, so the live recount always wins.
+    commits can also be hand-checked (commits under an unmatched email), so
+    a higher stored value is kept rather than overwritten by an undercount.
+    """
+    v["commits"] = max(v.get("commits") or 0, m["commits"])
+    v["issues"] = m["issues"]
+    v["prs"] = m["prs"]
+    d = sorted(m["dates"] + [x for x in (v.get("first"), v.get("last")) if x])
+    if d:
+        v["first"], v["last"] = d[0], d[-1]
+    # exact time of the latest activity; a hand-entered later date counts as that day
+    t = max(m["times"] + [v["last"] + "T00:00:00Z"] if v.get("last") else m["times"], default="")
+    if t:
+        v["lastAt"] = t
+    return v
+
+
 def main():
     projects = json.load(open(os.path.join(ROOT, "projects.json")))
     path = os.path.join(ROOT, "volunteers.json")
@@ -114,18 +134,7 @@ def main():
         m["times"] += s["times"]
 
     for m in merged.values():
-        v = m["v"]
-        # keep a higher hand-checked commit count (commits under unmatched emails)
-        v["commits"] = max(v.get("commits") or 0, m["commits"])
-        v["issues"] = max(v.get("issues") or 0, m["issues"])
-        v["prs"] = max(v.get("prs") or 0, m["prs"])
-        d = sorted(m["dates"] + [x for x in (v.get("first"), v.get("last")) if x])
-        if d:
-            v["first"], v["last"] = d[0], d[-1]
-        # exact time of the latest activity; a hand-entered later date counts as that day
-        t = max(m["times"] + [v["last"] + "T00:00:00Z"] if v.get("last") else m["times"], default="")
-        if t:
-            v["lastAt"] = t
+        merge_into(m["v"], m)
 
     data["asOf"] = dt.date.today().isoformat()
     json.dump(data, open(path, "w"), indent=1, ensure_ascii=False)
