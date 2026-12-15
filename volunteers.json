@@ -1,5 +1,5 @@
 {
- "asOf": "2026-12-14",
+ "asOf": "2026-12-15",
  "volunteers": [
   {
    "name": "Chancen Law",
@@ -727,11 +727,11 @@
    "github": "RafayelHovhannisyan002",
    "project": "hospital-price-transparency",
    "commits": 11,
-   "issues": 4,
+   "issues": 5,
    "prs": 8,
    "first": "2026-12-05",
    "last": "2026-12-14",
-   "lastAt": "2026-12-14T01:53:05Z"
+   "lastAt": "2026-12-14T15:50:33Z"
   },
   {
    "name": "Siddhardha Nanda",
@@ -869,12 +869,12 @@
    "url": "",
    "github": "BanisharifM",
    "project": "hospital-price-transparency",
-   "commits": 19,
+   "commits": 20,
    "issues": 37,
    "prs": 21,
    "first": "2026-12-06",
    "last": "2026-12-14",
-   "lastAt": "2026-12-14T11:24:51Z"
+   "lastAt": "2026-12-14T23:51:07Z"
   },
   {
    "name": "audrey",
@@ -1313,10 +1313,36 @@
    "project": "biolearn",
    "commits": 0,
    "issues": 0,
-   "prs": 1,
+   "prs": 2,
    "first": "2026-12-14",
    "last": "2026-12-14",
-   "lastAt": "2026-12-14T13:38:40Z"
+   "lastAt": "2026-12-14T15:27:32Z"
+  },
+  {
+   "name": "Bernardo Araújo Iannini",
+   "affiliation": "GitHub contributor",
+   "url": "",
+   "github": "iannini25",
+   "project": "hospital-price-transparency",
+   "commits": 0,
+   "issues": 0,
+   "prs": 5,
+   "first": "2026-12-15",
+   "last": "2026-12-15",
+   "lastAt": "2026-12-15T02:06:18Z"
+  },
+  {
+   "name": "Abubakar",
+   "affiliation": "GitHub contributor",
+   "url": "",
+   "github": "Abubakarjutt",
+   "project": "expert-wiki",
+   "commits": 0,
+   "issues": 0,
+   "prs": 1,
+   "first": "2026-12-15",
+   "last": "2026-12-15",
+   "lastAt": "2026-12-15T07:01:20Z"
   }
  ]
 }
