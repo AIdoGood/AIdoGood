@@ -233,11 +233,11 @@
    "github": "ARYANJAGANI",
    "project": "hospital-price-transparency",
    "commits": 33,
-   "issues": 6,
+   "issues": 7,
    "prs": 3,
    "first": "2026-12-04",
-   "last": "2026-12-14",
-   "lastAt": "2026-12-14T00:20:49Z"
+   "last": "2026-12-17",
+   "lastAt": "2026-12-17T17:51:27Z"
   },
   {
    "name": "Farhad V. Farahani",
@@ -245,12 +245,12 @@
    "url": "https://www.linkedin.com/in/farhad-v-farahani-73a109182/",
    "github": "farhadvf",
    "project": "hospital-price-transparency",
-   "commits": 21,
+   "commits": 22,
    "issues": 5,
-   "prs": 5,
+   "prs": 6,
    "first": "2026-12-04",
-   "last": "2026-12-16",
-   "lastAt": "2026-12-16T21:28:18Z"
+   "last": "2026-12-17",
+   "lastAt": "2026-12-17T17:47:00Z"
   },
   {
    "name": "Jordan Manoj Cheruvathoor",
@@ -1343,6 +1343,19 @@
    "first": "2026-12-15",
    "last": "2026-12-15",
    "lastAt": "2026-12-15T07:01:20Z"
+  },
+  {
+   "name": "Jenifer Nguyen",
+   "affiliation": "GitHub contributor",
+   "url": "",
+   "github": "jwinn19464",
+   "project": "hospital-price-transparency",
+   "commits": 0,
+   "issues": 1,
+   "prs": 0,
+   "first": "2026-12-17",
+   "last": "2026-12-17",
+   "lastAt": "2026-12-17T20:44:43Z"
   }
  ]
 }
