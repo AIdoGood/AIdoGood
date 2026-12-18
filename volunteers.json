@@ -1,5 +1,5 @@
 {
- "asOf": "2026-12-17",
+ "asOf": "2026-12-18",
  "volunteers": [
   {
    "name": "Chancen Law",
@@ -650,10 +650,10 @@
    "project": "aidogood-platform",
    "commits": 2,
    "issues": 1,
-   "prs": 10,
+   "prs": 11,
    "first": "2026-12-06",
-   "last": "2026-12-13",
-   "lastAt": "2026-12-13T02:37:32Z"
+   "last": "2026-12-18",
+   "lastAt": "2026-12-18T04:17:41Z"
   },
   {
    "name": "Siddhardha Nanda",
@@ -715,10 +715,10 @@
    "project": "hospital-price-transparency",
    "commits": 15,
    "issues": 3,
-   "prs": 8,
+   "prs": 9,
    "first": "2026-12-06",
-   "last": "2026-12-14",
-   "lastAt": "2026-12-14T00:33:33Z"
+   "last": "2026-12-18",
+   "lastAt": "2026-12-18T04:19:53Z"
   },
   {
    "name": "Rafayel Hovhannisyan",
@@ -780,10 +780,10 @@
    "project": "alzheimers-literature",
    "commits": 1,
    "issues": 1,
-   "prs": 8,
+   "prs": 9,
    "first": "2026-12-06",
-   "last": "2026-12-13",
-   "lastAt": "2026-12-13T02:37:06Z"
+   "last": "2026-12-18",
+   "lastAt": "2026-12-18T04:15:21Z"
   },
   {
    "name": "Siddhardha Nanda",
