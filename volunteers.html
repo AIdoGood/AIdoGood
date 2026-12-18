@@ -63,20 +63,35 @@ const ok=u=>/^https:\/\//.test(u||'');
 const when=v=>v.lastAt&&!v.lastAt.endsWith('T00:00:00Z')?new Date(v.lastAt).toLocaleString('en-US',{month:'short',day:'numeric',year:'numeric',hour:'numeric',minute:'2-digit',timeZoneName:'short'}):fmt(v.last);
 const fmt=d=>{if(!d)return '';const [y,m,dd]=d.split('-');return new Date(+y,+m-1,+dd||1).toLocaleDateString('en-US',dd?{month:'short',day:'numeric',year:'numeric'}:{month:'short',year:'numeric'})};
 let vols=[],titles={},repos={},asOf='';
+function mergeByPerson(list){
+  const key=v=>v.github||v.name;
+  const m=new Map();
+  for(const v of list){
+    const k=key(v);let a=m.get(k);
+    if(!a){a={...v,commits:0,issues:0,prs:0,projects:[]};m.set(k,a)}
+    a.commits+=v.commits||0;a.issues+=v.issues||0;a.prs+=v.prs||0;
+    if(!a.projects.includes(v.project))a.projects.push(v.project);
+    if(rec(v)>rec(a)){a.lastAt=v.lastAt;a.last=v.last}
+    a.url=a.url||v.url;
+  }
+  return [...m.values()];
+}
 function render(){
   const q=$('#q').value.trim().toLowerCase(),pf=$('#proj').value;
   const tot=x=>(x.commits||0)+(x.issues||0)+(x.prs||0);
-  const list=vols.slice().sort($('#sort').value==='most'?(a,b)=>tot(b)-tot(a)||rec(b).localeCompare(rec(a))||a.name.localeCompare(b.name):(a,b)=>rec(b).localeCompare(rec(a))||tot(b)-tot(a)||a.name.localeCompare(b.name)).filter(v=>(!pf||v.project===pf)&&(!q||[v.name,v.affiliation,v.github,titles[v.project]].join(' ').toLowerCase().includes(q)));
-  const max=Math.max(1,...vols.map(v=>v.commits||0));
+  const base=pf?vols:mergeByPerson(vols);
+  const list=base.slice().sort($('#sort').value==='most'?(a,b)=>tot(b)-tot(a)||rec(b).localeCompare(rec(a))||a.name.localeCompare(b.name):(a,b)=>rec(b).localeCompare(rec(a))||tot(b)-tot(a)||a.name.localeCompare(b.name)).filter(v=>(!pf||v.project===pf)&&(!q||[v.name,v.affiliation,v.github,v.projects?v.projects.map(p=>titles[p]).join(' '):titles[v.project]].join(' ').toLowerCase().includes(q)));
+  const max=Math.max(1,...base.map(v=>v.commits||0));
   $('#rows').innerHTML=list.length?list.map((v,i)=>{
     const prof=[ok(v.url)?`<a class="chip" href="${esc(v.url)}" target="_blank" rel="noopener">Profile</a>`:'',/^[\w-]+$/.test(v.github||'')?`<a class="chip" href="https://github.com/${esc(v.github)}" target="_blank" rel="noopener">GitHub</a>`:''].join(' ');
-    const repo=repos[v.project];
+    const repo=v.projects?null:repos[v.project];
     const ip=[v.issues?`${v.issues} issue${v.issues>1?'s':''}`:'',v.prs?`${v.prs} PR${v.prs>1?'s':''}`:''].filter(Boolean).join(' · ');
     const ipl=ip&&repo&&v.github?`<small><a href="https://github.com/${esc(repo)}/issues?q=author%3A${esc(v.github)}" target="_blank" rel="noopener">${ip}</a></small>`:ip?`<small>${ip}</small>`:'';
-    const commits=v.commits?`<a href="${esc(repo&&v.github?`https://github.com/${repo}/commits?author=${v.github}`:repo?`https://github.com/${repo}/graphs/contributors`:'#')}" target="_blank" rel="noopener" style="color:inherit;text-decoration:none"><div class="meter"><span><i style="width:${Math.max(2,Math.round(100*v.commits/max))}%"></i></span><b>${v.commits}</b></div></a>${ipl}`:ipl?ipl.replace('<small>','<span>').replace('</small>','</span>'):'<span class="muted">Non-code</span>';
+    const commits=v.commits?`<a href="${esc(repo&&v.github?`https://github.com/${repo}/commits?author=${v.github}`:repo?`https://github.com/${repo}/graphs/contributors`:v.github?`https://github.com/${v.github}`:'#')}" target="_blank" rel="noopener" style="color:inherit;text-decoration:none"><div class="meter"><span><i style="width:${Math.max(2,Math.round(100*v.commits/max))}%"></i></span><b>${v.commits}</b></div></a>${ipl}`:ipl?ipl.replace('<small>','<span>').replace('</small>','</span>'):'<span class="muted">Non-code</span>';
+    const proj=v.projects?`<span class="muted">${v.projects.length} project${v.projects.length>1?'s':''}</span>`:`<a href="project.html#${esc(v.project)}">${esc(titles[v.project]||v.project)}</a>`;
     return `<tr><td class="rk">${i+1}</td>
      <td class="nm">${esc(v.name)}${v.affiliation?`<small>${esc(v.affiliation)}</small>`:''}</td>
-     <td data-l="Project"><a href="project.html#${esc(v.project)}">${esc(titles[v.project]||v.project)}</a></td>
+     <td data-l="Project">${proj}</td>
      <td data-l="Contributions">${commits}</td>
      <td data-l="Last active" class="nw">${when(v)||'<span class="muted">—</span>'}</td>
      <td data-l="Profiles">${prof||'<span class="muted">—</span>'}</td></tr>`}).join(''):'<tr><td colspan="6">No volunteers match.</td></tr>';
