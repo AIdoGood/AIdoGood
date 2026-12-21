@@ -20,6 +20,11 @@ def og(html, prop):
     return m.group(1) if m else None
 
 
+def meta_description(html):
+    m = re.search(r'<meta name="description" content="([^"]*)">', html)
+    return m.group(1) if m else None
+
+
 def test_every_page_has_the_three_og_tags():
     for name in PAGES:
         html = read(name)
@@ -30,6 +35,9 @@ def test_every_page_has_the_three_og_tags():
 def test_404_does_not_reuse_another_pages_description():
     others = {og(read(n), "description") for n in PAGES if n != "404.html"}
     assert og(read("404.html"), "description") not in others
+
+    standard_others = {meta_description(read(n)) for n in PAGES if n != "404.html"}
+    assert meta_description(read("404.html")) not in standard_others
 
 
 if __name__ == "__main__":
