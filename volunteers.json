@@ -713,12 +713,12 @@
    "url": "",
    "github": "SID-6921",
    "project": "hospital-price-transparency",
-   "commits": 15,
+   "commits": 16,
    "issues": 3,
    "prs": 10,
    "first": "2026-12-06",
-   "last": "2026-12-20",
-   "lastAt": "2026-12-20T18:35:14Z"
+   "last": "2026-12-23",
+   "lastAt": "2026-12-23T19:20:42Z"
   },
   {
    "name": "Rafayel Hovhannisyan",
@@ -726,12 +726,12 @@
    "url": "",
    "github": "RafayelHovhannisyan002",
    "project": "hospital-price-transparency",
-   "commits": 11,
+   "commits": 12,
    "issues": 5,
    "prs": 9,
    "first": "2026-12-05",
-   "last": "2026-12-16",
-   "lastAt": "2026-12-16T08:00:28Z"
+   "last": "2026-12-23",
+   "lastAt": "2026-12-23T18:30:37Z"
   },
   {
    "name": "Siddhardha Nanda",
@@ -1395,6 +1395,19 @@
    "first": "2026-12-23",
    "last": "2026-12-23",
    "lastAt": "2026-12-23T10:23:51Z"
+  },
+  {
+   "name": "AtinaMoayed",
+   "affiliation": "GitHub contributor",
+   "url": "",
+   "github": "AtinaMoayed",
+   "project": "alzprevent",
+   "commits": 0,
+   "issues": 1,
+   "prs": 0,
+   "first": "2026-12-23",
+   "last": "2026-12-23",
+   "lastAt": "2026-12-23T18:29:12Z"
   }
  ]
 }
