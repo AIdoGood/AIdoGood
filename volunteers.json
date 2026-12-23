@@ -1382,6 +1382,19 @@
    "first": "2026-12-19",
    "last": "2026-12-19",
    "lastAt": "2026-12-19T15:09:54Z"
+  },
+  {
+   "name": "Hossein Ahmadi",
+   "affiliation": "GitHub contributor",
+   "url": "",
+   "github": "ahmadi-hossein",
+   "project": "aidogood-platform",
+   "commits": 0,
+   "issues": 0,
+   "prs": 1,
+   "first": "2026-12-23",
+   "last": "2026-12-23",
+   "lastAt": "2026-12-23T10:23:51Z"
   }
  ]
 }
