@@ -138,7 +138,8 @@ $('#filters').addEventListener('click',e=>{const x=e.target.closest('[data-clear
 function syncUrl(){try{const u=new URL(location.href),q=$('#q').value.trim();tag?u.searchParams.set('tag',tag):u.searchParams.delete('tag');q?u.searchParams.set('q',q):u.searchParams.delete('q');skill?u.searchParams.set('skill',skill):u.searchParams.delete('skill');history.replaceState(null,'',u)}catch(e){}}
 function setSkill(v){skill=skill===v?'':v;syncUrl();drawFilters();render()}
 document.addEventListener('click',e=>{const b=e.target.closest('button.sk');if(b)setSkill(b.dataset.skill)});
-fetch('projects.json',{cache:'no-store'}).then(r=>r.json()).then(d=>{projects=d;drawFilters();render();if(location.hash.startsWith('#p-')){const t=document.querySelector(location.hash);if(t){t.scrollIntoView();t.classList.add('hl')}}}).catch(()=>{$('#rows').innerHTML='<tr><td colspan="6">Could not load projects.</td></tr>'});
+// A task whose GitHub issue is closed has "done": true (scripts/update_tasks.py); it is no longer listed.
+fetch('projects.json',{cache:'no-store'}).then(r=>r.json()).then(d=>{projects=d.map(p=>({...p,tasks:(p.tasks||[]).filter(t=>!t.done)}));drawFilters();render();if(location.hash.startsWith('#p-')){const t=document.querySelector(location.hash);if(t){t.scrollIntoView();t.classList.add('hl')}}}).catch(()=>{$('#rows').innerHTML='<tr><td colspan="6">Could not load projects.</td></tr>'});
 }
 </script>
 <script src="stats.js"></script>
