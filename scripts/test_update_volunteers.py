@@ -34,7 +34,18 @@ def test_commits_keeps_a_higher_hand_checked_value():
     assert v["commits"] == 10
 
 
+def test_project_leads_are_excluded_from_their_own_project():
+    """Every project lead whose GitHub activity on their own project would
+    otherwise get counted must be in EXCLUDE, the same way other projects'
+    leads already are (moqri, marcbal77, rey-zafarnejad, abdullah-al-bashit).
+    hospital-price-transparency's leads were missing until now.
+    """
+    for login in ("farhadvf", "aryanjagani"):
+        assert login in update_volunteers.EXCLUDE
+
+
 if __name__ == "__main__":
     test_issues_and_prs_follow_the_live_recount_down()
     test_commits_keeps_a_higher_hand_checked_value()
+    test_project_leads_are_excluded_from_their_own_project()
     print("ok")

@@ -21,6 +21,7 @@ TOKEN = os.environ.get("GITHUB_TOKEN", "")
 # project leads, mentors, maintainers' AI agents and bots: not listed as volunteers
 EXCLUDE = {
     "moqri", "claude", "sarudak", "marcbal77", "rey-zafarnejad", "abdullah-al-bashit",
+    "farhadvf", "aryanjagani",
     "github-actions[bot]", "dependabot[bot]", "copilot", "web-flow",
 }
 APPLICATIONS = ("[Lead application]", "[Mentor]", "[Project]")
