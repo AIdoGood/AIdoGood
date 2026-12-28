@@ -234,10 +234,10 @@
    "project": "hospital-price-transparency",
    "commits": 33,
    "issues": 8,
-   "prs": 4,
+   "prs": 5,
    "first": "2026-12-04",
-   "last": "2026-12-24",
-   "lastAt": "2026-12-24T18:51:40Z"
+   "last": "2026-12-28",
+   "lastAt": "2026-12-28T18:39:15Z"
   },
   {
    "name": "Farhad V. Farahani",
@@ -674,12 +674,12 @@
    "url": "",
    "github": "SID-6921",
    "project": "biolearn",
-   "commits": 1,
+   "commits": 2,
    "issues": 1,
    "prs": 12,
    "first": "2026-12-06",
-   "last": "2026-12-24",
-   "lastAt": "2026-12-24T07:08:29Z"
+   "last": "2026-12-28",
+   "lastAt": "2026-12-28T08:10:45Z"
   },
   {
    "name": "Kumari Neha Priya",
@@ -1408,6 +1408,19 @@
    "first": "2026-12-23",
    "last": "2026-12-23",
    "lastAt": "2026-12-23T18:29:12Z"
+  },
+  {
+   "name": "Arvin",
+   "affiliation": "GitHub contributor",
+   "url": "",
+   "github": "verywaterrrr",
+   "project": "hospital-price-transparency",
+   "commits": 0,
+   "issues": 0,
+   "prs": 1,
+   "first": "2026-12-28",
+   "last": "2026-12-28",
+   "lastAt": "2026-12-28T08:09:42Z"
   }
  ]
 }
