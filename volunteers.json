@@ -1,5 +1,5 @@
 {
- "asOf": "2026-12-27",
+ "asOf": "2026-12-28",
  "volunteers": [
   {
    "name": "Chancen Law",
@@ -284,12 +284,12 @@
    "url": "https://www.linkedin.com/in/ACoAADJwSYcB8fl1NQbd3s1erKfY03H9yCC0Q54",
    "github": "ahmetbarisdurak",
    "project": "biolearn",
-   "commits": 1,
+   "commits": 4,
    "issues": 3,
    "prs": 5,
    "first": "2026-12-04",
-   "last": "2026-12-26",
-   "lastAt": "2026-12-26T15:11:37Z"
+   "last": "2026-12-28",
+   "lastAt": "2026-12-28T07:40:57Z"
   },
   {
    "name": "Euge",
@@ -870,11 +870,11 @@
    "github": "BanisharifM",
    "project": "hospital-price-transparency",
    "commits": 20,
-   "issues": 37,
-   "prs": 21,
+   "issues": 62,
+   "prs": 22,
    "first": "2026-12-06",
-   "last": "2026-12-14",
-   "lastAt": "2026-12-14T23:51:07Z"
+   "last": "2026-12-28",
+   "lastAt": "2026-12-28T06:44:07Z"
   },
   {
    "name": "audrey",
@@ -1220,12 +1220,12 @@
    "url": "",
    "github": "karan-nanda",
    "project": "biolearn",
-   "commits": 0,
+   "commits": 1,
    "issues": 2,
    "prs": 6,
    "first": "2026-12-10",
-   "last": "2026-12-13",
-   "lastAt": "2026-12-13T18:59:32Z"
+   "last": "2026-12-28",
+   "lastAt": "2026-12-28T07:51:13Z"
   },
   {
    "name": "Sai Amulya Pingili",
