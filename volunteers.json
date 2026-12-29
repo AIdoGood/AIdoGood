@@ -232,12 +232,12 @@
    "url": "https://www.linkedin.com/in/aryan-jagani/",
    "github": "ARYANJAGANI",
    "project": "hospital-price-transparency",
-   "commits": 33,
+   "commits": 35,
    "issues": 8,
    "prs": 5,
    "first": "2026-12-04",
    "last": "2026-12-28",
-   "lastAt": "2026-12-28T18:39:15Z"
+   "lastAt": "2026-12-28T19:33:36Z"
   },
   {
    "name": "Farhad V. Farahani",
@@ -871,10 +871,10 @@
    "project": "hospital-price-transparency",
    "commits": 20,
    "issues": 62,
-   "prs": 22,
+   "prs": 43,
    "first": "2026-12-06",
    "last": "2026-12-28",
-   "lastAt": "2026-12-28T06:44:07Z"
+   "lastAt": "2026-12-28T19:56:25Z"
   },
   {
    "name": "audrey",
@@ -1220,12 +1220,12 @@
    "url": "",
    "github": "karan-nanda",
    "project": "biolearn",
-   "commits": 1,
+   "commits": 2,
    "issues": 2,
    "prs": 6,
    "first": "2026-12-10",
-   "last": "2026-12-28",
-   "lastAt": "2026-12-28T07:51:13Z"
+   "last": "2026-12-29",
+   "lastAt": "2026-12-29T00:32:09Z"
   },
   {
    "name": "Sai Amulya Pingili",
@@ -1421,6 +1421,19 @@
    "first": "2026-12-28",
    "last": "2026-12-28",
    "lastAt": "2026-12-28T08:09:42Z"
+  },
+  {
+   "name": "ethanloseke",
+   "affiliation": "GitHub contributor",
+   "url": "",
+   "github": "ethanloseke",
+   "project": "biolearn",
+   "commits": 0,
+   "issues": 0,
+   "prs": 1,
+   "first": "2026-11-23",
+   "last": "2026-11-23",
+   "lastAt": "2026-11-23T20:32:57Z"
   }
  ]
 }
