@@ -1460,6 +1460,32 @@
    "first": "2026-12-31",
    "last": "2026-12-31",
    "lastAt": "2026-12-31T03:27:05Z"
+  },
+  {
+   "name": "Ssmurf",
+   "affiliation": "GitHub contributor",
+   "url": "",
+   "github": "ssmurfgg04-gif",
+   "project": "biolearn",
+   "commits": 0,
+   "issues": 0,
+   "prs": 2,
+   "first": "2026-12-31",
+   "last": "2026-12-31",
+   "lastAt": "2026-12-31T19:43:00Z"
+  },
+  {
+   "name": "Joaquín Mondéjar",
+   "affiliation": "GitHub contributor",
+   "url": "",
+   "github": "JMonde",
+   "project": "biolearn",
+   "commits": 0,
+   "issues": 0,
+   "prs": 2,
+   "first": "2026-12-31",
+   "last": "2026-12-31",
+   "lastAt": "2026-12-31T17:05:16Z"
   }
  ]
 }
