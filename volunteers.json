@@ -1,5 +1,5 @@
 {
- "asOf": "2026-12-30",
+ "asOf": "2026-12-31",
  "volunteers": [
   {
    "name": "Chancen Law",
@@ -1447,6 +1447,19 @@
    "first": "2026-12-30",
    "last": "2026-12-30",
    "lastAt": "2026-12-30T04:50:54Z"
+  },
+  {
+   "name": "smukherjee102",
+   "affiliation": "GitHub contributor",
+   "url": "",
+   "github": "smukherjee102",
+   "project": "alzheimers-literature",
+   "commits": 0,
+   "issues": 1,
+   "prs": 0,
+   "first": "2026-12-31",
+   "last": "2026-12-31",
+   "lastAt": "2026-12-31T03:27:05Z"
   }
  ]
 }
