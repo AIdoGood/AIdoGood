@@ -17,12 +17,15 @@ jobs:
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           TZ: America/New_York
+      - run: python3 scripts/update_tasks.py   # mark tasks whose issue is closed
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
       - name: Commit if changed
         run: |
-          if git diff --quiet volunteers.json; then echo "No changes"; exit 0; fi
+          if git diff --quiet volunteers.json projects.json; then echo "No changes"; exit 0; fi
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add volunteers.json
-          git commit -m "Update volunteers from GitHub activity"
+          git add volunteers.json projects.json
+          git commit -m "Update volunteers and tasks from GitHub activity"
           git pull --rebase --quiet
           git push
