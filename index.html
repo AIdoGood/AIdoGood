@@ -114,8 +114,8 @@ $('#q').value=params.get('q')||'';
 
 // Projects left after the skill filter and the search box; the topic buttons count and filter this list.
 function searched(){
-  const q=$('#q').value.trim().toLowerCase();
-  return projects.filter(p=>!skill||(p.skills||[]).includes(skill)).filter(p=>!q||[p.title,p.summary,(p.skills||[]).join(' '),(p.tasks||[]).map(t=>t.text||t).join(' '),(p.tags||[]).map(x=>TAGS[x]).join(' ')].join(' ').toLowerCase().includes(q));
+  const q=$('#q').value.trim().toLowerCase();const terms=q.split(/[\s,]+/).filter(Boolean);
+  return projects.filter(p=>!skill||(p.skills||[]).includes(skill)).filter(p=>{const text=[p.title,p.summary,(p.skills||[]).join(' '),(p.tasks||[]).map(t=>t.text||t).join(' '),(p.tags||[]).map(x=>TAGS[x]).join(' ')].join(' ').toLowerCase();return terms.every(term=>text.includes(term));});
 }
 function render(){
   const list=searched().filter(p=>!tag||(p.tags||[]).includes(tag));
